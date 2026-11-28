@@ -1,8 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-28T22:09:55+09:00",
+ "generated_at": "2026-11-29T05:59:37+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "e1e16e7586c6cc0b",
+   "url": "https://www.4gamer.net/games/144/G014484/20261127053/",
+   "title": "「フォートナイト」チャプターフィナーレイベント「タイムリミット」12月6日4：00に開催。謎の人物「キャプテンX」の正体がライブパフォーマンスで明らかに",
+   "summary": "EpicGamesは本日（2026年11月29日），バトルロイヤルゲーム「フォートナイト」において，チャプターフィナーレイベント「タイムリミット」を日本時間12月6日4：00より開催すると発表した。開場は同日3：20となる。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-11-29T05:00:00+09:00"
+  },
   {
    "id": "a327cd7e822fed74",
    "url": "https://automaton-media.com/articles/newsjp/20261128-481500/",
@@ -1685,17 +1696,6 @@
    "source_id": "4gamer",
    "category": "news",
    "published": "2026-11-25T19:18:04+09:00"
-  },
-  {
-   "id": "b4fd8897b2f8bd71",
-   "url": "https://www.4gamer.net/games/061/G106149/20261125036/",
-   "title": "5つのエリアに隠された違いを見つけるゲーム「DIFFERENCE HOUSE ― 51の違いを見つけるまで出られない」，Steamで配信開始",
-   "summary": "Makodaは本日，PC用ソフト「DIFFERENCEHOUSE―51の違いを見つけるまで出られない」の配信をSteamで開始した。本作は，まったく同じ間取りの2つの部屋を行き来して，違いを探すゲームだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-11-25T19:13:17+09:00"
   },
   {
    "id": "a127d9dbf806b175",
