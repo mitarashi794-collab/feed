@@ -1,8 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T19:35:05+09:00",
+ "generated_at": "2026-11-30T04:22:16+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "3ef29c3033c3e5ec",
+   "url": "https://www.4gamer.net/games/649/G064915/20261130001/",
+   "title": "「餓狼伝説 City of the Wolves」のシーズン4「RISE OF THE ECLIPSE」が2027年1月に開幕へ。世界大会「SWC 2027」は日本で開催決定",
+   "summary": "SNKは本日（2026年11月30日），対戦格闘ゲーム「餓狼伝説CityoftheWolves」のシーズン4を2027年1月に開始すると発表した。公開された告知映像には，SeasonPass4「RISEOFTHEECLIPSE」のロゴが登場。また，次回の「SWC2027」は日本国内で開催される。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-11-30T01:23:39+09:00"
+  },
   {
    "id": "5d7fdfff1ebb9ff3",
    "url": "https://automaton-media.com/articles/now-gaming/20261129-481564/",
@@ -1751,17 +1762,6 @@
    "source_id": "4gamer",
    "category": "news",
    "published": "2026-11-25T19:35:28+09:00"
-  },
-  {
-   "id": "1906c3d267a0605b",
-   "url": "https://www.4gamer.net/games/402/G040221/20261125047/",
-   "title": "「サカつくRTW」，日本代表選手が登場する「日本代表 LEVEL MAX SCOUT」を開催",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-11-25T19:28:16+09:00"
   },
   {
    "id": "a127d9dbf806b175",
