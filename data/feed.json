@@ -1,8 +1,85 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T11:12:25+09:00",
+ "generated_at": "2026-11-29T19:35:05+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "5d7fdfff1ebb9ff3",
+   "url": "https://automaton-media.com/articles/now-gaming/20261129-481564/",
+   "title": "『GTA6』はひたすら寄り道しちゃう。『MONOMOON』は謎解きの質が高くてかなりすごいゲーム。『NOYAKI』体験版はアイデアが秀逸。今週のゲーミング",
+   "summary": "Now Gamingは毎週日曜日、各ライターがその週にプレイしたゲームについて、ゆるく書きちらすコーナーです。572回目です。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/20261129-481564-003.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-11-29T18:33:12+09:00"
+  },
+  {
+   "id": "291d486cf0df6492",
+   "url": "https://automaton-media.com/articles/newsjp/20261129-481556/",
+   "title": "『サイバーパンク2077』が70％オフで約2600円。『SILENT HILL f』は72％オフの約2400円。『デトロイト ビカム ヒューマン』は90％オフでわずか450円。今週の高割引率PCゲーム",
+   "summary": "本稿ではSteamにてこの1週間でセールが開始されたタイトルのうち、特に割引率の高いゲームに焦点を当てて紹介する。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/20261129-481556-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-11-29T17:05:56+09:00"
+  },
+  {
+   "id": "8933cbcb7160bc79",
+   "url": "https://automaton-media.com/articles/special-column/20261129-481548/",
+   "title": "少女を救うために何を捨てるのか。「冷たい方程式」に抗い、命の重さを計算する取捨選択ローグライトADV『霜夜ゆく』を今こそ遊んでみよう",
+   "summary": "『霜夜ゆく』は、厳しい状況下での取捨選択をおこなう「方程式もの」だが、周回を組み込んだゲームプレイの中には、わずかな暖かさが宿っている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/20261129-481548-image1.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-11-29T15:25:01+09:00"
+  },
+  {
+   "id": "be67e581b6f2212d",
+   "url": "https://automaton-media.com/articles/newsjp/gta6-20261129-481538/",
+   "title": "『GTA6』主人公の家のモデル“っぽい”実在の家、「1億円超」で売られていた。別物だけどそれっぽい、ちょっとリッチな「ジェイソン宅風」ハウス",
+   "summary": "『GTA6』にて主人公のジェイソンが序盤に拠点としていた海辺の家。それとよく似た家が売りに出されていたとして、話題になっている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/gta6-20261129-481538-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-11-29T14:00:56+09:00"
+  },
+  {
+   "id": "9e38da7b385ab157",
+   "url": "https://www.4gamer.net/games/999/G999901/20261129004/",
+   "title": "クトゥルフ神話ものなど5冊のゲームブックをデジタル化するクラウドファンディングが展開中。選択肢を選ぶだけで細かな計算はお任せ，ゲームブックとデジタルのいいとこ取りだ",
+   "summary": "クトゥルフ神話やファンタジーのゲームブック5冊をデジタルで楽しめる「FoundryVTT」向けモジュールのクラウドファンディングが行われている。プレイヤーは文章を読んで選択肢を選び，ダイスを振るだけで，細かな計算や管理はシステム側が行ってくれる。ゲームブックの面白さとデジタルの便利さの両取りなのだ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-11-29T13:39:14+09:00"
+  },
+  {
+   "id": "2a371a0a05522909",
+   "url": "https://automaton-media.com/articles/columnjp/ake-20261129-481524/",
+   "title": "『アークナイツ：エンドフィールド』サービス開始10か月レビュー。まとめると、ストーリーは面白くなってきた、戦闘は楽しい、工業は問題あり",
+   "summary": "『アークナイツ：エンドフィールド』がサービス開始から何を描いてきたのか、何をプレイヤーに遊ばせてきたのかを振り返る。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/arknights-endfield-review-20261129-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-11-29T12:41:13+09:00"
+  },
+  {
+   "id": "0e21b4bb3549f98f",
+   "url": "https://www.4gamer.net/games/999/G999902/20261129001/",
+   "title": "ゲームボーイのカートリッジを差し込むと楽曲を鳴らせる不思議なスピーカーのクラウドファンディングが実施中",
+   "summary": "ゲームボーイのカートリッジを差し込むと楽曲を鳴らせるというスピーカー「RetroSongBird」のクラウドファンディングがKickstarterで行われている。ゲーム内の効果音も鳴らせるほか，懐かしの「ポケットカメラ」をPCに接続できるという。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-11-29T11:38:18+09:00"
+  },
   {
    "id": "ac361e1b4f248b25",
    "url": "https://automaton-media.com/articles/newsjp/20261129-481490/",
@@ -1687,28 +1764,6 @@
    "published": "2026-11-25T19:28:16+09:00"
   },
   {
-   "id": "d5a88009d09a1c99",
-   "url": "https://www.4gamer.net/games/004/G100451/20261125044/",
-   "title": "「にじさんじ Girls Idol Festival」のグッズが11月26日発売。会場販売限定グッズも公開",
-   "summary": "2026年11月25日，ANYCOLORは，12月19〜20日に大阪市のインテックス大阪5号館で開催予定のライブイベント「にじさんじGirlsIdolFestival〜虹をつないで、未来を見つけて〜」のグッズ全15種を，にじさんじオフィシャルストアで11月26日18：00に発売すると発表した。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-11-25T19:21:44+09:00"
-  },
-  {
-   "id": "7224f73119dd0372",
-   "url": "https://www.4gamer.net/games/202/G020261/20261125043/",
-   "title": "「ぷよクエ」と「とある科学の超電磁砲」のコラボイベントが開催",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-11-25T19:18:04+09:00"
-  },
-  {
    "id": "a127d9dbf806b175",
    "url": "https://automaton-media.com/articles/newsjp/20261125-480842/",
    "title": "『GTA6』を無理やりPC移植しようとする人々、「AIに丸投げしすぎ」とツッコまれる。“よくわからんけどミスするな”無茶ぶりダメ上司プロンプト",
@@ -2147,61 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-11-23T12:55:27+09:00"
-  },
-  {
-   "id": "98681be209b77332",
-   "url": "https://automaton-media.com/articles/columnjp/nununu-20261123-480415/",
-   "title": "なぜゲームでは「左から右」のルールが多く採用されているのか？ゲームデザイナーが考察する、ロジックがあるようでないようである、不思議な伝統",
-   "summary": "今回の記事では「ゲームと右進行の不思議な関係」について語ってみる。この話題はゲーム業界ではときおり語られていて、筆者がこれから語る内容も過去の延長線上にある。筆者なりの意見も交えて語ってみたい。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/sexdag.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-11-23T11:41:37+09:00"
-  },
-  {
-   "id": "bcff3748b0c34790",
-   "url": "https://automaton-media.com/articles/newsjp/20261123-480411/",
-   "title": "「猫撫でシミュレーター」無料公開され話題沸騰中。まるで液体、PC/スマホでモフモフし放題",
-   "summary": "個人開発者のzubu氏は11月22日、「猫撫でシミュレーター」を公開した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/20261123-480411-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-11-23T11:20:04+09:00"
-  },
-  {
-   "id": "289d45b37413215b",
-   "url": "https://automaton-media.com/articles/newsjp/20261123-480401/",
-   "title": "『GTA6』にて「恐怖の不死身NPC」目撃報告相次ぐ。スコープで狙うと“目が合う”、殺意むき出し疾走男",
-   "summary": "『グランド・セフト・オートVI』（GTA6）にて、異常な耐久力と恐るべき攻撃力を持つ謎のNPCが話題となっている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/20261123-480401-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-11-23T10:46:10+09:00"
-  },
-  {
-   "id": "dae28736f250b994",
-   "url": "https://automaton-media.com/articles/newsjp/ng-20261122-480387/",
-   "title": "『GTA6』は「善人プレイ」が楽しめるのも良い。『FFレゾナンス』グラフィックの美しさを考える会。『FM27』を初心者が遊んだら情報量がすごい。今週のゲーミング",
-   "summary": "Now Gamingは毎週日曜日、各ライターがその週にプレイしたゲームについて、ゆるく書きちらすコーナーです。571回目です。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/ng-20261122-480387-00hde-scaled.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-11-22T18:39:36+09:00"
-  },
-  {
-   "id": "a07b36af28c167c4",
-   "url": "https://automaton-media.com/articles/newsjp/withc-20261122-480377/",
-   "title": "TYPE-MOONのビジュアルノベル『魔法使いの夜』、Steamでの発売から「3年目」にして過去最高に売れている模様。劇場アニメ公開が追い風、半額で買える",
-   "summary": "劇場版の効果もあってか『魔法使いの夜』Steamの同接数が過去最高を更新するなど、原作ゲームの方にも注目が集まっているようだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/withc-20261122-480377-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-11-22T17:28:15+09:00"
   }
  ]
 }
