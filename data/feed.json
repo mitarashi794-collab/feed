@@ -1,8 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T05:59:37+09:00",
+ "generated_at": "2026-11-29T11:12:25+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "ac361e1b4f248b25",
+   "url": "https://automaton-media.com/articles/newsjp/20261129-481490/",
+   "title": "『サブノーティカ2』初の大型アプデは12月1日配信。『ホロウナイト シルクソング』の無料大型DLCは12月11日配信。今週の見逃せないゲーム記事7選",
+   "summary": "今週のAUTOMATONにて反響の大きかったゲーム紹介系記事を中心に、7本の記事をピックアップ。今週は『サブノーティカ2』のほか、『ホロウナイト シルクソング』や『Drain The Pit』などが話題となった。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/header-7.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-11-29T10:52:42+09:00"
+  },
   {
    "id": "e1e16e7586c6cc0b",
    "url": "https://www.4gamer.net/games/144/G014484/20261127053/",
@@ -2191,17 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-11-22T17:28:15+09:00"
-  },
-  {
-   "id": "ea99400ac85b1736",
-   "url": "https://automaton-media.com/articles/newsjp/20261121-480328/",
-   "title": "『ドルフロ』新作協力PvEシューター『ガールズフロントライン：ブルーコブナント』正式発表。「交流しなくてもいい」MMO『クロスランド せいれいたちとつむぐせかい』が大人気。今週の見逃せないゲーム記事7選",
-   "summary": "今週のAUTOMATONにて反響の大きかったゲーム紹介系記事を中心に、7本の記事をピックアップ。今週は『ガールズフロントライン：ブルーコブナント』のほか、『HARMA 亡国のエデン』や『Obey Me! Sinner's Choice: Lucifer』などが話題となった。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/20261121-480328-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-11-22T16:47:56+09:00"
   }
  ]
 }
