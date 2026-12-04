@@ -1,8 +1,294 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T19:18:06+09:00",
+ "generated_at": "2026-12-05T04:45:09+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "f45b0b18ead7673e",
+   "url": "https://automaton-media.com/articles/newsjp/20261205-482946/",
+   "title": "『マインクラフト』冬アプデ「ディープ・フリーズ」12月9日配信決定。つららにクレバス、「氷の洞窟」は頭上も足元も油断禁物",
+   "summary": "Mojang Studiosは12月5日、『Minecraft』Java版およびBedrock版に向けて、ゲームドロップ「ディープ・フリーズ」を日本時間12月9日に配信すると発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-482946-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-05T03:34:17+09:00"
+  },
+  {
+   "id": "cd126216746f2013",
+   "url": "https://www.4gamer.net/games/956/G095668/20261205001/",
+   "title": "「Halo」次回作は「Call of Duty」や「Titanfall」の開発経験者が集うMethodical Gamesが主導。Activision傘下の専任スタジオに",
+   "summary": "Activisionは2026年12月4日，傘下に加わったMethodicalGamesがFPS「Halo」シリーズ次回作の開発を主導すると発表した。「CallofDuty」や「Titanfall」の開発経験者が集う米国のスタジオで，今後は「Halo」に特化した制作チームとなる。HaloStudiosは既存作のサポートを引き続き担う。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-05T00:22:08+09:00"
+  },
+  {
+   "id": "10d7efaaee792d79",
+   "url": "https://www.4gamer.net/games/486/G048621/20261204075/",
+   "title": "「原神」Ver.7.3「彼女が愛する世界」が12月16日にリリース。テイワット終局の戦いが幕を開け，氷の女皇もプレイアブル化",
+   "summary": "HoYoverseは，オープンワールドRPG「原神」のVer.7.3「彼女が愛する世界」を12月16日にリリースすると発表した。「原神・テイワット編」のクライマックスを飾る魔神任務が開放されるほか，新たなプレイアブルキャラクターとして，氷の女皇こと★5「アナスターシャ」と，宮廷メイド長の★5「ダニカ」が実装される。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-05T00:00:00+09:00"
+  },
+  {
+   "id": "b06778f2a5000191",
+   "url": "https://www.4gamer.net/games/651/G065198/20261204074/",
+   "title": "「風燕伝：Where Winds Meet」，2027年に「Detroit: Become Human」「キングダムカム・デリバランス II」「The Blood of Dawnwalker」とのコラボを実施",
+   "summary": "NetEaseGamesとEverstoneStudioは本日（2026年12月4日），「風燕伝：WhereWindsMeet」の2027年ロードマップを公開した。俳優のミシェル・ヨー氏や「Detroit:BecomeHuman」などとのコラボに加え，12月25日から配信される「江南」で登場する新武器「盤龍棍」，第3のゲームモードも明らかになった。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T23:23:10+09:00"
+  },
+  {
+   "id": "91ef453b8a6a3fe3",
+   "url": "https://www.4gamer.net/games/064/G106420/20261204073/",
+   "title": "「そろそろ寿司を食べないと死ぬぜ！」第3作の正式タイトルは「ジ・アース」に決定。配信は2027年上旬に延期され，主題歌のデモ音源が公開",
+   "summary": "個人ゲーム開発者のただすめん氏は本日（2026年12月4日），「そろそろ寿司を食べないと死ぬぜ！」シリーズ第3作の正式タイトルを「そろそろ寿司を食べないと死ぬぜ！ジ・アース」と発表した。配信は2026年内から2027年上旬に延期となる。主題歌は前作に続きAintops／吉田省吾氏が担当し，デモ音源も公開された。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T22:35:37+09:00"
+  },
+  {
+   "id": "e1fa0037d0374c70",
+   "url": "https://www.4gamer.net/games/915/G091522/20261204069/",
+   "title": "「サカつく2026」の最新情報を発表する「サカつくTV#13」，12月14日20：00より生配信",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T21:37:22+09:00"
+  },
+  {
+   "id": "8b4626bd49cf0df4",
+   "url": "https://automaton-media.com/articles/newsjp/20261204-482930/",
+   "title": "『モンスターハンターワイルズ』『ワールド』『ライズ』の3本セット、Steamにてなぜか”『モンスターハンターワイルズ』単品よりも安くなる”セール実施中。過去作2本がタダより安い",
+   "summary": "Steamにて『モンスターハンターワイルズ』『モンスターハンターライズ』『モンスターハンターワールド』の3本セットバンドルのセールが実施中。なんと『モンスターハンターワイルズ』単品の現在のセール価格よりもお安くなっている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482930-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-04T21:18:29+09:00"
+  },
+  {
+   "id": "25478f7b6c39227a",
+   "url": "https://www.4gamer.net/games/975/G097539/20261204065/",
+   "title": "「Finding Polka」の制作過程から，メディアが語るインディーゲームの届け方まで。「吉Pラジオ」「吉Pナイト」は12月26日に渋谷で開催",
+   "summary": "渋谷の「404NotFound」は，吉田修平氏と村上雅彦氏がホストを務める「吉Pラジオ」「吉Pナイト」を2026年12月26日に開催する。第1部では「FindingPolka」の熊沢新之助氏を迎え，ゲーム制作の経緯をたどる。第2部では西岡美道氏と平信一氏が，メディアの視点からインディーゲームの届け方を語る。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T21:13:30+09:00"
+  },
+  {
+   "id": "d61b6d90d597c98c",
+   "url": "https://www.4gamer.net/games/900/G090034/20261204062/",
+   "title": "凍てつき，荒廃した世界を列車に乗って巡るサバイバルFPS「Frostrail」，早期アクセス版の配信日が2027年1月21日に決定",
+   "summary": "FakeFishは本日（2026年12月4日），開発中の新作タイトル「Frostrail」の早期アクセス版を2027年1月21日にリリースすると発表した。本作は，氷に閉ざされた不毛の地を舞台に，装甲蒸気機関車に乗り込んで呪われた土地を浄化するマルチプレイ対応のオープンワールドサバイバルFPSだ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T21:02:55+09:00"
+  },
+  {
+   "id": "390477fea22995d9",
+   "url": "https://www.4gamer.net/games/999/G999903/20261204063/",
+   "title": "「『Winning Post』シリーズ新作発表番組」を12月8日20：00より配信決定",
+   "summary": "コーエーテクモゲームスは2026年12月4日，「『WinningPost』シリーズ新作発表番組」を12月8日20：00より，YouTube，ニコニコ生放送，XLiveで配信すると発表した。番組には守永真彩さん（MC）と競馬評論家の須田鷹雄さんが出演する。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T20:59:02+09:00"
+  },
+  {
+   "id": "d677fd2773fbea1a",
+   "url": "https://www.4gamer.net/games/223/G022384/20261204064/",
+   "title": "「チェンクロ」，“未来への導標「レジスタンス首領」フェス”を開催",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T20:57:40+09:00"
+  },
+  {
+   "id": "f375511d381f1153",
+   "url": "https://automaton-media.com/articles/newsjp/20261204-482900/",
+   "title": "知る人ぞ知るRPG『バズー！魔法世界』復刻版、延期後になんと『天地創造』復刻版と発売日が被る。来年1月14日は、約30年越しの復活ゲーム2連発に、実は作曲者も被ってる",
+   "summary": "メビウスは12月4日、1993年発売のスーパーファミコン用ファンタジーRPG『バズー！魔法世界』のNintendo Switch向け復刻版を2027年1月14日に発売することを発表した。延期によって『天地創造』の復刻版との発売日被りが生じる格好になった。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482900-001.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-04T20:50:32+09:00"
+  },
+  {
+   "id": "8b95253c81bd1cd3",
+   "url": "https://www.4gamer.net/games/043/G104364/20261204061/",
+   "title": "「maimai でらっくす」「CHUNITHM」「オンゲキ」の公式全国大会，現地観戦チケットオフィシャル先行の抽選受付を開始",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T20:47:55+09:00"
+  },
+  {
+   "id": "7d39cba825955f2d",
+   "url": "https://automaton-media.com/articles/newsjp/20261204-482899/",
+   "title": "寿司食べないと死ぬゲーム待望の新作『そろそろ寿司を食べないと死ぬぜ！ ジ・アース』正式発表。クラファン700万円超、寿司食べアクションの新境地",
+   "summary": "個人ゲーム開発者のただすめん氏は12月4日、『そろそろ寿司を食べないと死ぬぜ！ ジ・アース』を発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482899-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-04T20:45:15+09:00"
+  },
+  {
+   "id": "095d7cade8d8573a",
+   "url": "https://www.4gamer.net/games/390/G039084/20261204060/",
+   "title": "「アズールレーン」，9周年の歩みをデータで振り返る公式生放送を12月11日20：30から配信。第2部ではプレイヤーの反省エピソードを紹介",
+   "summary": "Yostarは本日（2026年12月4日），「アズールレーン」の公式生放送「9周年の総決算！アズレン公式生放送-最新情報&大反省会SP-」を12月11日20：30から配信すると発表した。第1部では9周年をデータで振り返り，第2部ではプレイヤーから寄せられた反省エピソードを紹介する。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T20:41:35+09:00"
+  },
+  {
+   "id": "198b698d85010c17",
+   "url": "https://www.4gamer.net/games/199/G019924/20261204057/",
+   "title": "「FFXIV：白銀のワンダラー」のベンチマークソフトは12月7日にリリース",
+   "summary": "スクウェア・エニックスは本日（2026年12月4日），MMORPG「ファイナルファンタジーXIV」の情報番組「第94回FFXIVプロデューサーレターLIVE」で，最新拡張パッケージ「白銀のワンダラー」のベンチマークソフトを12月7日にリリースすると発表した。ダウンロードは日本時間の17：00を予定しているとのことだ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T20:37:07+09:00"
+  },
+  {
+   "id": "3351fe3d74047277",
+   "url": "https://www.4gamer.net/games/991/G999106/20261204058/",
+   "title": "「SONIC & FRIENDS」と「カナヘイの小動物」のコラボグッズが登場",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T20:32:02+09:00"
+  },
+  {
+   "id": "95c988774d66e0ef",
+   "url": "https://www.4gamer.net/games/882/G088214/20261204053/",
+   "title": "「ソニックレーシング クロスワールド」，コラボイベント「復刻 初音ミクフェスタ」を開催",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T20:27:46+09:00"
+  },
+  {
+   "id": "1c18da039a0418d5",
+   "url": "https://www.4gamer.net/games/848/G084887/20261204055/",
+   "title": "サバイバルホラー「Cronos: The New Dawn」，有償ダウンロードコンテンツ「Cronos: Lazarus」の配信を開始",
+   "summary": "セガは本日（2026年12月4日），BlooberTeamが手掛けたサバイバルホラー「Cronos:TheNewDawn」について，有償ダウンロードコンテンツ「Cronos:Lazarus」の配信開始を発表した。本DLCは作品の世界観やストーリーを拡張するものだ。プレイヤーは，本編にも登場する「ウォーデン」となり，隠されていた「エッセンス」の復活を目指す。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T20:22:57+09:00"
+  },
+  {
+   "id": "04c61f849607c8a1",
+   "url": "https://www.4gamer.net/games/000/G100083/20261204056/",
+   "title": "「鉄廻城砦の灰花」，体験版を配信開始。VISUAL ARTS Scriptsの第2弾タイトル",
+   "summary": "ビジュアルアーツは本日（2026年12月4日），「鉄廻城砦の灰花」体験版の配信を開始した。本作は，12月18日の発売が予定されているビジュアルノベルだ。考古学者「ユウマ＝クゼ」と，“死ぬための宝”を探す少女「ハイカ」の物語が展開される。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T20:19:23+09:00"
+  },
+  {
+   "id": "20a5c5b6cf1e4dc0",
+   "url": "https://automaton-media.com/articles/newsjp/20261204-482886/",
+   "title": "「時間停止」弾幕ローグライクシューター『Enter the Chronosphere』来年1月20日に正式リリースへ。激しい戦場の真ん中も、“じっくり長考”で切り抜ける",
+   "summary": "Effort Starは12月4日、『Enter the Chronosphere』を2027年1月20日に正式リリースすると発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482886-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-04T20:13:23+09:00"
+  },
+  {
+   "id": "6a561919a81fb5d3",
+   "url": "https://www.4gamer.net/games/037/G103749/20261204052/",
+   "title": "カセットテープに記録したモンスターへ変身して戦うRPG「Cassette Beasts 2002」の発売日が2027年3月4日に決定",
+   "summary": "RawFuryは本日（2026年12月4日），ByttenStudioが開発中の新作タイトル「CassetteBeasts2002」を2027年3月4日にリリースすると発表した。カセットテープに“ビースト”と呼ばれるモンスターを記録し，その姿に変身して戦うオープンワールドのターン制RPGだ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T20:00:45+09:00"
+  },
+  {
+   "id": "237ab4f61bb2a681",
+   "url": "https://www.4gamer.net/games/706/G070608/20261204051/",
+   "title": "「MOUSE：やとわれの探偵」の有料DLC「無敵のトリオ」が2027年2月10日に配信。3匹のネズミ兵士が敵陣に潜入する前日譚",
+   "summary": "PlaySideとFumiGamesは，FPS「MOUSE：やとわれの探偵」の有料ストーリーDLC「無敵のトリオ」を2027年2月10日に配信すると発表した。舞台は本編に先立つ1917年。私立探偵になる前のジャック・ペッパーと2匹の戦友を操作し，敵の要塞から機密情報を奪う。プレイ時間は5〜7時間を想定している。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T19:55:08+09:00"
+  },
+  {
+   "id": "4756c3cc3da6c675",
+   "url": "https://www.4gamer.net/games/906/G090607/20261204050/",
+   "title": "「Chill with You : Lo-Fi Story」のDLC「Room & Cozy Activities Expansion」，12月18日に発売決定",
+   "summary": "ネストピは，「ChillwithYou:Lo-FiStory」のDLC「ChillwithYou:Lo-FiStory-Room&CozyActivitiesExpansion」の発売日が2026年12月18日に決定したことを発表した。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T19:43:02+09:00"
+  },
+  {
+   "id": "641100df54aa0d20",
+   "url": "https://www.4gamer.net/games/414/G041434/20261204048/",
+   "title": "「ウマ娘 プリティーダービー」の「ライスシャワー」がキャストドール（球体関節人形）に。ビジュアルを初公開",
+   "summary": "ボーダレスは本日，育成シミュレーションゲーム「ウマ娘プリティーダービー」に登場する「ライスシャワー」のキャストドールについて，ビジュアルを公開した。本商品は，ライスシャワーの魅力を表現するため，造形からメイク，衣装の細部までこだわって制作されている。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-04T19:38:37+09:00"
+  },
+  {
+   "id": "49547f8c2fd0bdab",
+   "url": "https://automaton-media.com/articles/newsjp/20261204-482873/",
+   "title": "Nintendo Switch 2のゲームカード用とみられるメモリ、価格が1年間で「最大約7倍」にまで高騰していた。キーカードとの“コスト格差”も報じられる",
+   "summary": "Nintendo Switch 2のゲームカードに使用される512Gb TLCウェハー（基板）のスポット価格が、最大7倍になったことが明らかとなった。調査会社TrendForceのデータにより明らかになった。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482873-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-04T19:20:27+09:00"
+  },
   {
    "id": "7053c60ac3187371",
    "url": "https://www.4gamer.net/games/357/G035759/20261202032/",
@@ -1742,17 +2028,6 @@
    "published": "2026-12-01T18:29:52+09:00"
   },
   {
-   "id": "da37da28dce58213",
-   "url": "https://www.4gamer.net/games/060/G106036/20261127040/",
-   "title": "吉田修平氏のWePlayイチオシは，ウインドウの中で芝居が進む「What Acts up」。地獄の裁判官に狼の探偵，ステーキになるゲームなど，オススメ15本",
-   "summary": "中国・上海で11月21日と22日に開催されたインディーゲームイベント「WePlayExpo2026」の会場で，吉田修平氏に気になった作品を聞いた。イチオシは，indiePlayのノミネート作を集めた一角で初めて遊んだという中国の「WhatActsup」。ほかにも，地獄で罪人を裁く「TillHellIsEmpty」や，自分がステーキになる「SteakSimulator:MediumRare」など，おすすめは15本にのぼった。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-01T11:10:00+09:00"
-  },
-  {
    "id": "3d90b3fd1b33eb34",
    "url": "https://automaton-media.com/articles/newsjp/20261201-481825/",
    "title": "PS5/PS Portalを買うと『モンスターハンターワイルズ』が“998円”になるキャンペーン開催へ、12月3日から。『アセンダンス』前に買うなら今",
@@ -1773,50 +2048,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-01T10:37:43+09:00"
-  },
-  {
-   "id": "4d418b074bc570c9",
-   "url": "https://www.4gamer.net/games/038/G003821/20261201004/",
-   "title": "「Steam Nextフェス：2027年2月エディション」が中止に。件数増加による審査の遅延が生じているため",
-   "summary": "Valveは本日（2026年12月1日），「SteamNextフェス：2027年2月エディション」の開催を中止すると発表した。中止の理由は「審査やイベント運営の改善に時間を確保するため」と説明されている。なお，2027年2月エディションに代わるフェスの開催は予定されていない。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-01T10:36:11+09:00"
-  },
-  {
-   "id": "9797b96d52bedb2c",
-   "url": "https://www.4gamer.net/games/062/G106260/20261201003/",
-   "title": "宇宙で猫が飛びまわり，犬型ロボットを蹴散らす！ 最大8人で共闘できる2Dアクション「Space Cat Forever」，Steamストアページを公開",
-   "summary": "ondydevは2026年11月30日，新作PC用ソフト「SpaceCatForever」のSteamストアページを公開した。最大8人で猫を操作し，犬型ロボット「DOGBOTS」の侵略を迎え撃つ。空中ダッシュや7種類の武器を駆使して戦う作品で，2026年12月にアーリーアクセスを開始予定だ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-01T10:12:27+09:00"
-  },
-  {
-   "id": "da31b6ed39eec063",
-   "url": "https://www.4gamer.net/games/974/G097473/20261130030/",
-   "title": "「ヴァイスシュヴァルツ オンライン」，8タイトル12種類のデッキで対戦できるSteam体験版を期間限定で配信。追加DLCの情報も公開",
-   "summary": "ブシロードは本日，オンライン対戦カードゲーム「ヴァイスシュヴァルツオンライン」の体験版をSteamで配信開始した。8タイトル12種類のデッキを使った対戦に加え，ストーリーモードの序盤も楽しめる。配信期間は2026年12月14日まで。また，追加DLCの情報も一部公開された。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-01T10:00:00+09:00"
-  },
-  {
-   "id": "bc96ceece12e6547",
-   "url": "https://www.4gamer.net/games/013/G101377/20261201002/",
-   "title": "PS5版「進撃の巨人３」，体験版を公開。カジュアル操作と難度変更に対応し，作成したキャラの外見は製品版へ引き継ぎ可能",
-   "summary": "コーエーテクモゲームスは本日（2026年12月1日），「進撃の巨人３」のPS5向け体験版を公開した。製品版の任務の一部を再構成した特別バージョンを遊べるほか，主人公の外見を作成するキャラクターエディットを楽しめる。作成した外見は製品版へ引き継ぎ可能で，セーブデータを所持していると受け取れる特典も用意されている。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-01T09:47:23+09:00"
   },
   {
    "id": "3c3b650482c83a8a",
@@ -1841,72 +2072,6 @@
    "published": "2026-12-01T08:46:16+09:00"
   },
   {
-   "id": "1a73a71c88748ad6",
-   "url": "https://www.4gamer.net/games/421/G042182/20261130029/",
-   "title": "インディーゲーム情報番組「INDIE Live Expo 2026.12.1」は本日配信。忘れずに見たい「今週の公式配信番組」ピックアップ",
-   "summary": "インディーゲーム情報番組「INDIELiveExpo2026.12.1」は，本日（2026年12月1日）19：00から配信予定だ。今回もこの1週間で予定されている，ゲームに関連した公式配信番組を中心に，いくつかをピックアップして紹介しよう。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-01T08:00:00+09:00"
-  },
-  {
-   "id": "262bd36a162c2e3f",
-   "url": "https://www.4gamer.net/games/857/G085718/20261110032/",
-   "title": "1%でもキャラクターをより魅力的に見せたい。「モンギル」のアニメ調表現の作り方と，低容量・高品質グラフィックスを両立する最適化をTAに聞く［インタビュー］",
-   "summary": "「モンギル：STARDIVE」のキャラクターテクニカルアートディレクター・AhnWonchul氏にインタビューを実施した。リリース半年前に合流したときの状況や，その後追加された表現，高いグラフィックスと低容量を両立させる工夫を聞いた。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-01T07:30:00+09:00"
-  },
-  {
-   "id": "7fb10d5ce76410d7",
-   "url": "https://www.4gamer.net/games/633/G063389/20261121005/",
-   "title": "「ラストオリジン2」は「1」よりさらに際どく。偶然から始まった「リパブリッシング」の歩みを，VALOFEの申 載明代表に聞いた［G-STAR 2026］",
-   "summary": "G-STAR2026で，VALOFEとG・O・Pの代表である申載明氏に話を聞いた。偶然から始まったリパブリッシング事業の経緯から，「1」より際どくなるという「ラストオリジン2」の方向性まで幅広く教えてもらった。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-01T07:00:00+09:00"
-  },
-  {
-   "id": "eba5ddfada625d6e",
-   "url": "https://www.4gamer.net/games/777/G077792/20261127027/",
-   "title": "キノコ大陸に巨人が襲来。「キノコ伝説：勇者と魔法のランプ」×TVアニメ「進撃の巨人」初のコラボが開幕。エレンやリヴァイの限定スキンが登場【PR】",
-   "summary": "JoyNetGamesは本日，放置系RPG「キノコ伝説：勇者と魔法のランプ」とTVアニメ「進撃の巨人」の初となるコラボを開始した。エレン，リヴァイ，ミカサの限定スキンのほか，作中のキャラクターや装備をモチーフにしたアイテムが多数登場する。開催期間は2026年12月31日までだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-01T06:00:00+09:00"
-  },
-  {
-   "id": "6f50c79dae8e1439",
-   "url": "https://www.4gamer.net/games/984/G098494/20261130033/",
-   "title": "パズルゲーム「ハコニワデンキ Hakoniwa Electric」，Steamで本日発売。電気屋の新米店主が，パン屋や銭湯のミニチュアに明かりを灯す",
-   "summary": "ゲーム開発者の亜寝帯氏は本日，PCゲーム「ハコニワデンキHakoniwaElectric」をSteamで発売した。本作は，ミニチュアのようなステージに明かりを灯し，壊れたものを直していくパズルゲームだ。プレイヤーは，電気屋を任された新米店主「アカリ」とともに，街の人々から寄せられる困りごとを解決していく。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-01T00:00:00+09:00"
-  },
-  {
-   "id": "6921b41d4d96a32c",
-   "url": "https://www.4gamer.net/games/008/G100858/20261130038/",
-   "title": "フリュー，謎の新作ゲームのティザームービーを公開。12月1日19：00から配信される「INDIE Live Expo」にて発表",
-   "summary": "フリューは本日（2026年11月30日），新作ゲームのXアカウントを開設し，12月1日に配信される「INDIELiveExpo」にて同作を初公開すると発表した。タイトルは明かされていないが，黒い霧のようなものに包まれる銀髪の少女の姿を確認できるティザームービーが公開されている。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-11-30T21:20:52+09:00"
-  },
-  {
    "id": "7700d07fcfaad823",
    "url": "https://automaton-media.com/articles/newsjp/20261130-481770/",
    "title": "『Slay the Spire 2』の絶対消せない「アセンダーの災厄」を無理やり消した人あらわる。実用性ゼロの頭脳プレイ",
@@ -1927,28 +2092,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-11-30T20:51:53+09:00"
-  },
-  {
-   "id": "002b9866adf8c7f8",
-   "url": "https://www.4gamer.net/games/621/G062117/20261130032/",
-   "title": "「Core Keeper」，「デイヴ・ザ・ダイバー」とのコラボコンテンツを配信開始。地下世界に現れた“ブルーホール”をモモ＆デイヴとともに冒険しよう",
-   "summary": "FireshineGamesは本日（2026年11月30日），サンドボックスサバイバルアクション「CoreKeeper」とハイブリッド・海洋アドベンチャー「デイヴ・ザ・ダイバー」の無料の相互クロスオーバーコンテンツを，それぞれのタイトルで配信を開始した。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-11-30T20:29:30+09:00"
-  },
-  {
-   "id": "936acdf5e5279d06",
-   "url": "https://www.4gamer.net/games/732/G073256/20261130031/",
-   "title": "「Delta Force」の世界大会「2026 Delta Force Invitational」開催，日本代表・FENNELが準優勝。グループステージ初日の10位から大躍進を遂げる【PR】",
-   "summary": "TeamJadeは本日（2026年11月30日），タクティカルFPS「DeltaForce」の世界大会「2026DeltaForceInvitational」において，日本代表のプロeスポーツチーム「FENNEL」が世界2位に入賞したと発表した。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-11-30T20:22:28+09:00"
   },
   {
    "id": "a4cc71a8b0fd692e",
@@ -1973,39 +2116,6 @@
    "published": "2026-11-30T20:04:48+09:00"
   },
   {
-   "id": "a5517aa30cd9f404",
-   "url": "https://www.4gamer.net/games/784/G078489/20261130022/",
-   "title": "わしゃがなTVの最新動画では，YostarとManjuu Gamesが贈る新作RPG「アズールプロミリア」を紹介。中村さんが“エッチだから”と期待していた本作の魅力は",
-   "summary": "本日，声優の中村悠一さんと，フリーライターのマフィア梶田さんによるWeb番組「わしゃがなTV」の最新動画が公開された。今回は，2026年11月26日にサービスが始まったばかりの「アズールプロミリア」を紹介する。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-11-30T20:00:00+09:00"
-  },
-  {
-   "id": "6638add7a5371348",
-   "url": "https://www.4gamer.net/games/991/G999106/20261130028/",
-   "title": "「SEGA STORE」，台北初のPOP-UP SHOPを12月14日にオープン",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-11-30T19:25:51+09:00"
-  },
-  {
-   "id": "5d00e74c178f3f33",
-   "url": "https://www.4gamer.net/games/948/G094822/20261130027/",
-   "title": "「プチプラネット」の魅力や最新情報を伝える生番組が配信決定。リリース前夜となる12月3日20：00から",
-   "summary": "HoYoverseは本日（2026年11月30日），12月4日に正式リリースを予定している新作タイトル「プチプラネット」の情報を伝える特別番組「引っ越し準備特番〜リリース直前生放送〜」を，12月3日20：00から配信すると発表した。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-11-30T19:12:23+09:00"
-  },
-  {
    "id": "c07ada58cf1c5655",
    "url": "https://automaton-media.com/articles/newsjp/20261130-481749/",
    "title": "Nintendo Switch 2を「南極で」プレイした人あらわる。やりすぎ天然冷却環境",
@@ -2015,50 +2125,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-11-30T19:11:47+09:00"
-  },
-  {
-   "id": "f11495450c21d8b2",
-   "url": "https://www.4gamer.net/games/011/G001163/20261130025/",
-   "title": "「メイプルストーリー」，冬の大型アップデート「OVERDRIVE」の情報を公開",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-11-30T19:10:32+09:00"
-  },
-  {
-   "id": "651d8b5fecb6256b",
-   "url": "https://www.4gamer.net/games/476/G047609/20261130026/",
-   "title": "「プロジェクトセカイ」，イベント「Spark the Pulse」を開催",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-11-30T19:09:07+09:00"
-  },
-  {
-   "id": "13c185b57f626f60",
-   "url": "https://www.4gamer.net/games/029/G102927/20261130024/",
-   "title": "米澤穂信氏原作のミステリーADV「本と鍵の季節」，2027年1月28日に発売決定。書き下ろしエピソード「ユーズド奇譚」のあらすじも公開",
-   "summary": "集英社ゲームズは本日，米澤穂信氏の同名小説を原作とするミステリーADV「本と鍵の季節」を2027年1月28日に発売すると発表した。米澤氏による書き下ろしエピソード「ユーズド奇譚」のあらすじを公開している。古着屋から値札だけが盗まれるという，奇妙な事件を描いたエピソードだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-11-30T18:59:48+09:00"
-  },
-  {
-   "id": "f94314282a54f64e",
-   "url": "https://www.4gamer.net/games/095/G009575/20261130021/",
-   "title": "【ミートたけし】MTGインフルエンサー，LAへ行く",
-   "summary": "ミートたけしこと川村竜さんによる連載，「ミートたけしの『世界の平和が俺を守る！』」。第36回では，LAのイベント招待や韓国での滞在を振り返りつつ，「マジック：ザ・ギャザリング」の活動から見えたインフルエンサーとして大切な姿勢について語っていく。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-11-30T18:30:00+09:00"
   },
   {
    "id": "e70b06393480820f",
@@ -2136,72 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-11-30T14:38:43+09:00"
-  },
-  {
-   "id": "df9e14ff088b9029",
-   "url": "https://automaton-media.com/articles/hiring/gamei-20261130-481678/",
-   "title": "ゲーム業界の2026年11月の新求人まとめ。今月特に多い求人は、「3Dモデル」を動かす仕事",
-   "summary": "「IMAGICA GEEQ AGENT（イマジカ ジーク エージェント）」の協力およびサポートのもと、最新の求人情報から一部お届けする。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-jobtalk-kyujin-eyecatch.png",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-11-30T13:48:16+09:00"
-  },
-  {
-   "id": "0a7899500e11eaab",
-   "url": "https://automaton-media.com/articles/newsjp/20261130-481667/",
-   "title": "ベセスダの親会社ゼニマックスが改名、ベセスダになるらしい。その名は子から親へ",
-   "summary": "Bethesda Softworksの親会社であるZeniMax Mediaが、「Bethesda Softworks」へと改名されるという。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-481667-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-11-30T13:25:20+09:00"
-  },
-  {
-   "id": "5c5037ba10486d11",
-   "url": "https://automaton-media.com/articles/newsjp/20261130-481659/",
-   "title": "PS5/PS4向けに「歳末感謝セール」開幕。『キングダム ハーツ コレクション [I~III]』が早くも40％オフ、人気走り屋ゲーム『首都高バトル』『JDM』もお安い",
-   "summary": "PS StoreにてPS5/PS4向けタイトルを対象とした「歳末感謝セール」が開始された。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-481659-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-11-30T13:17:48+09:00"
-  },
-  {
-   "id": "a5d1ef153ec7401e",
-   "url": "https://automaton-media.com/articles/reportjp/wj-20261130-481635/",
-   "title": "もちもち子犬と冒険アクション『ワルツとジャム』は「死後の世界」で七つの大罪を巡る、でも妙にユルい。謎解きもボス戦も骨太、ほんわか過酷旅",
-   "summary": "プラットフォーマー・アクションアドベンチャー『ワルツとジャム』のプレイレポをお届けする。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/wj-20261130-481635-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-11-30T12:43:31+09:00"
-  },
-  {
-   "id": "155d62a92bd4c4ce",
-   "url": "https://automaton-media.com/articles/newsjp/20261130-481634/",
-   "title": "Nintendo Switch 2/Switch向けセールに約230本追加。『オクトパストラベラー0』が半額、『キングダムハーツ』“履修向けセット”は40％オフ、『牧場物語』『ルンファク』も最安値級いろいろ",
-   "summary": "ニンテンドーeショップにて11月30日、Nintendo Switch 2/Nintendo Switch向けタイトルの新たなセールが開始された。対象タイトルは約230本。本記事では、その中から注目タイトルをいくつか紹介 […]",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-481634-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-11-30T12:30:11+09:00"
-  },
-  {
-   "id": "9ad632deb772931b",
-   "url": "https://automaton-media.com/articles/guide/20261130-481578/",
-   "title": "『マインクラフト』の視点変更ボタンどれ……は「Stream Deck」で解決。ワープも時間操作もポチッと一発、マイクラ生活はかどる",
-   "summary": "複雑なコマンド入力などをワンタップで実行できるので、建築にかかる時間やストレスが大幅に削減されるのを感じた。冒険においても、カスタマイズ次第でさまざまな活用ができそうなので、ぜひ導入して、使い方を研究してみてほしい。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-481578-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-11-30T12:00:00+09:00"
   }
  ]
 }
