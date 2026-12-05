@@ -1,8 +1,41 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T04:45:09+09:00",
+ "generated_at": "2026-12-05T11:29:38+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "1e56fc4b3b0c2f2d",
+   "url": "https://automaton-media.com/articles/newsjp/20261205-482968/",
+   "title": "PS5『マーベル ウルヴァリン』無料大型アプデ発表、いきなり配信開始。“ボスラッシュ”追加、バトル向け新テクニックも登場で戦闘要素ががっつり強化",
+   "summary": "Insomniac Gamesは12月5日、『Marvel’s Wolverine』にてアップデート1.003.000を配信した。新ナイトメアトライアルなどが追加されている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-482968-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-05T11:21:30+09:00"
+  },
+  {
+   "id": "dfc2d9f677ac05f7",
+   "url": "https://automaton-media.com/articles/newsjp/20261205-482959/",
+   "title": "『PUBG』生みの親によるゲーム開発スタジオ、すでに破産していた。『Prologue: Go Wayback!』無料化、レイオフまでするも実らず",
+   "summary": "PLAYERUNKNOWN Productionsについて、8月18日にすでに破産宣告がおこなわれていたという。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-482959-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-05T10:34:44+09:00"
+  },
+  {
+   "id": "5922b3adf9ceb732",
+   "url": "https://www.4gamer.net/games/045/G104580/20261102029/",
+   "title": "「三國志 戦棋版」はゲーム業界の新ジャンルになりたい。三国志ゲームの名物P・西山泰弘氏と共に，インタビューで真意に迫る【PR】",
+   "summary": "QookkaGamesの新作スマホゲーム「三國志戦棋版」のインタビューをお届けする。ユーザー先行試遊会の直後，パブリッシングプロデューサーの卓氏と，「三国志大戦」生みの親の西山泰弘氏に，本作の狙いを掘り下げてもらった。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-05T10:00:00+09:00"
+  },
   {
    "id": "f45b0b18ead7673e",
    "url": "https://automaton-media.com/articles/newsjp/20261205-482946/",
@@ -1962,17 +1995,6 @@
    "published": "2026-12-01T21:00:23+09:00"
   },
   {
-   "id": "cfcbbd1c6afeea7d",
-   "url": "https://www.4gamer.net/games/062/G106267/20261201024/",
-   "title": "Switch版「さとり中二病相談室 -第二現実の翻訳者-」，開発中。奇妙な悩みを抱えた中二病の来訪者と向き合う“共感型心理ミステリーADV”",
-   "summary": "ファインは本日，Switch版「さとり中二病相談室-第二現実の翻訳者-」を開発中だと発表した。発売時期は2026年度内を予定している。本作は，奇妙な悩みを抱えて訪れる「中二病の来訪者」と向き合う“共感型心理ミステリーADV”だ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-01T21:00:00+09:00"
-  },
-  {
    "id": "97da55f9666e127f",
    "url": "https://automaton-media.com/articles/newsjp/20261201-481976/",
    "title": "ゲームエンジン「OROCHI」が無料で一般公開へ。数々のPS3/PS4ゲームを生んだ国産エンジンを誰でも使える",
@@ -2180,28 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-11-30T16:32:59+09:00"
-  },
-  {
-   "id": "b3eaa988c45aaa79",
-   "url": "https://automaton-media.com/articles/newsjp/20261130-481690/",
-   "title": "「Steamアワード」の影響で、インディーゲームのレビュー数が激増しているとの分析。“限定バッジ狙い”でこぞって投稿",
-   "summary": "Steam Indie XPの分析によると、「Steamアワード2026」のノミネート受付開始以降、インディーゲームのレビュー数が通常時と比較して6倍にまで増加しているようだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-481690-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-11-30T16:07:51+09:00"
-  },
-  {
-   "id": "99e2bb106977b9f8",
-   "url": "https://automaton-media.com/articles/newsjp/20261130-481683/",
-   "title": "20年続いたオンラインRPG『チョコットランド』、予定前倒しで“即日サービス終了”に。不正アクセスの影響を受け突然の別れ",
-   "summary": "オンラインゲームポータルサイトのハンゲは11月30日、サービス終了が予告されていたタイトルについて、予定を前倒ししてサービス終了させたと発表した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-481683-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-11-30T14:38:43+09:00"
   }
  ]
 }
