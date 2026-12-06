@@ -1,8 +1,41 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T05:38:18+09:00",
+ "generated_at": "2026-12-06T11:24:00+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "12c07469cc55ad40",
+   "url": "https://www.4gamer.net/games/319/G031949/20261206002/",
+   "title": "半世紀以上の厚み（物理）を見よ！「D&D」のアート700点超を収録した「ダンジョンズ＆ドラゴンズ ヴィジュアル大全」，書店販売をスタート",
+   "summary": "グラフィック社は2026年12月4日，書籍「ダンジョンズ＆ドラゴンズヴィジュアル大全半世紀を超えるその歴史とアート」の書店販売が始まったことを告知した。初版から第5版までの歩みを700点を超える図版とともにたどる一冊で，日本語版独自の注釈も収録されている。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-06T11:22:13+09:00"
+  },
+  {
+   "id": "deac8ab1c80a6ea6",
+   "url": "https://automaton-media.com/articles/newsjp/20261206-483029/",
+   "title": "精霊使役お宿経営シム『Mononoke Inn』発表。小さいお手伝いさんをたくさん従え料理や掃除に「おもてなし」もお願い、寂れた旅館を蘇らせる",
+   "summary": "No More Robotsは12月6日、Teenage Astronautsが手がける『Mononoke Inn』を発表した。本作は精霊を従え、「もののけ旅館」なる宿を経営するシミュレーションRPGだ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483029-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-06T11:21:08+09:00"
+  },
+  {
+   "id": "0c4bebab70c21e13",
+   "url": "https://www.4gamer.net/games/223/G022384/20261204068/",
+   "title": "「チェンクロ」，刻の侵略者に対抗する力を身に着けた「トウカ」が新登場",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-06T11:00:00+09:00"
+  },
   {
    "id": "62de65295e761f3e",
    "url": "https://automaton-media.com/articles/newsjp/20261205-483021/",
@@ -1742,28 +1775,6 @@
    "published": "2026-12-02T19:58:11+09:00"
   },
   {
-   "id": "b62eb29e8c7ac365",
-   "url": "https://www.4gamer.net/games/055/G105589/20261202045/",
-   "title": "「僕のヒーローアカデミア ULTRA RUMBLE モバイル」，本日リリース。3人1組の8チームで戦う24人バトルロイヤルを，スマホで遊べる",
-   "summary": "バンダイナムコエンターテインメントは本日，スマートフォンアプリ「僕のヒーローアカデミアULTRARUMBLEモバイル」をリリースした。本作は，バトルロイヤルゲーム「僕のヒーローアカデミアULTRARUMBLE」のモバイル版だ。3人1組の8チーム，計24人で戦い，最後の1チームになることを目指す。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-02T19:51:33+09:00"
-  },
-  {
-   "id": "94340a567561b84e",
-   "url": "https://www.4gamer.net/games/716/G071645/20261202043/",
-   "title": "アトラス， 「12月PICK UPセール」を開催中。「ペルソナ」シリーズなどが対象に",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-02T19:38:49+09:00"
-  },
-  {
    "id": "59264ca7b8313ba9",
    "url": "https://automaton-media.com/articles/newsjp/20261202-482197/",
    "title": "ゲームフリークの完全新作スマホゲーム『雨のちハレ女』12月17日配信へ。全国のリアル天気と連動する、魔法少女お天気バトル",
@@ -2191,17 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-11-30T20:09:01+09:00"
-  },
-  {
-   "id": "ba232bde0d568ac5",
-   "url": "https://automaton-media.com/articles/newsjp/20261130-481756/",
-   "title": "フリューが謎の「完全新作ゲーム」発表、12月1日お披露目へ。美しくも不穏な少女の映像チラ見せ",
-   "summary": "フリューは11月30日、次なる新作ゲームタイトルの公式Xアカウントを開設した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-481756-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-11-30T20:04:48+09:00"
   }
  ]
 }
