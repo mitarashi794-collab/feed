@@ -1,8 +1,74 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T05:39:18+09:00",
+ "generated_at": "2026-12-07T11:37:48+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "23b0d99f04cb1657",
+   "url": "https://www.4gamer.net/games/512/G051215/20261207001/",
+   "title": "グランツーリスモ ワールドシリーズの年間王者決定。ネイションズカップはホセ・セラーノ選手が連覇，マニュファクチャラーズカップはBMWが大逆転で初戴冠",
+   "summary": "グランツーリスモシリーズの世界選手権「グランツーリスモワールドシリーズ」の最終戦が開催され，シリーズチャンピオンが決定した。ネイションズカップではスペインのホセ・セラーノ選手が連覇，マニュファクチャラーズカップはBMWが大逆転で初のチャンピオンとなっている。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-07T11:16:18+09:00"
+  },
+  {
+   "id": "df0fe4207e3acd98",
+   "url": "https://automaton-media.com/articles/newsjp/20261207-483117/",
+   "title": "「『The Elder Scrolls VI: Sentinel』発売まで生きられないかも」と吐露した難病のファンを、ベセスダが“特別先行プレイ”に招待。プレイ時間まで大幅延長サービス、夢の100分間",
+   "summary": "ある難病を抱えるRedditユーザーが「『TES6』をプレイできないまま死ぬのが怖い」と投稿したところ、Bethesdaの目に留まり、先行プレイする機会を得たことが注目を集めている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261207-483117-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-07T11:00:18+09:00"
+  },
+  {
+   "id": "075960aa3a6b7243",
+   "url": "https://www.4gamer.net/games/036/G003691/20261204070/",
+   "title": "Access Accepted第881回：「トゥームレイダー」30周年。ララ・クロフトが今も愛される理由を，シリーズ生誕の地・ダービーに集まったファンの声から探る",
+   "summary": "1996年に登場した「トゥームレイダー」は，3Dアクションアドベンチャーの型を作り，主人公のララ・クロフトをゲームの枠を超えた存在にした。それから30年。シリーズが生まれたイギリスのダービーに集まったファンの声から，ララが今も愛される理由をたどろう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-07T11:00:00+09:00"
+  },
+  {
+   "id": "ec6d8d4cfdf3b557",
+   "url": "https://automaton-media.com/articles/newsjp/20261207-483109/",
+   "title": "『ファイアーエムブレム 万紫千紅』無料大型アプデ12月16日に配信へ。新たな仲間「アンナ」や、“因果の欠片3000個も新規配布”などいろいろ",
+   "summary": "『ファイアーエムブレム 万紫千紅』にて無料アップデートVer.1.2.0が予定されており、新たな仲間「アンナ」など複数の新要素の実装や、調整がおこなわれる。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261207-483109-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-07T10:31:54+09:00"
+  },
+  {
+   "id": "ecebddaf4c3a9ecb",
+   "url": "https://www.4gamer.net/games/998/G099824/20261206015/",
+   "title": "【今週のモチベ】「レイトン教授と蒸気の新世界」や「ガンズ・オブ・エスカトン」が発売される 2026年12月7日〜12月13日",
+   "summary": "「え？あれって今週発売だったの!?」となりがちな人のための週刊連載「今週のモチベ」。今週は，蒸気機関で急速な発展を遂げた町を舞台とする「レイトン教授と最後の時間旅行」や，終末の19世紀アメリカ西部を舞台とするソウルライクFPS「ガンズ・オブ・エスカトン」が発売される。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-07T08:00:00+09:00"
+  },
+  {
+   "id": "8b3cbcfae22b7538",
+   "url": "https://www.4gamer.net/games/040/G004099/20261206017/",
+   "title": "4Gamerの1週間を振り返る「Weekly 4Gamer」，2026年11月30日〜12月6日",
+   "summary": "2026年11月30日〜12月6日，4Gamerに掲載された記事は339本でした。台湾ではインディーイベントの「G-EIGHT2026」が，そして韓国ではサブカルイベントの「AnimexGameFestival2026」が開催され，大忙しもいいところだった4Gamerと世界のゲーム業界の1週間を振り返りましょう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-07T07:00:00+09:00"
+  },
   {
    "id": "bc483cc3ed5071be",
    "url": "https://automaton-media.com/articles/now-gaming/20261206-483087/",
@@ -1764,28 +1830,6 @@
    "published": "2026-12-03T00:56:00+09:00"
   },
   {
-   "id": "a116c5e65436dce4",
-   "url": "https://www.4gamer.net/games/014/G101402/20261202054/",
-   "title": "Switch2版「モンスターハンターワイルズ」は安定した動作が好印象。ライフスタイルに合わせて気軽に狩猟を楽しめる［プレイレポ］",
-   "summary": "「モンスターハンターワイルズ」のSwitch2版が2026年12月4日に発売される。安定したパフォーマンスに加え，ライフスタイルに合わせて気軽にひと狩り楽しめるのが魅力だ。他機種とのクロスプレイやローカル通信によるマルチプレイ，ジャイロ操作にも対応した本作のプレイレポートをお届けしよう。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-03T00:00:00+09:00"
-  },
-  {
-   "id": "51685b59c86d28cb",
-   "url": "https://www.4gamer.net/games/393/G039361/20261202061/",
-   "title": "「Ｄ2メガテン」と「鬼武者 Way of the Sword」のコラボが開幕",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-02T22:23:29+09:00"
-  },
-  {
    "id": "83b2b182487ed5f6",
    "url": "https://automaton-media.com/articles/newsjp/the-commentator-20261202-482242/",
    "title": "“ニュースへのコメントで世論を動かす”報道番組ゲーム『コメンテーター』12月10日配信へ。報じるニュースを選んで批評、視聴者とスポンサーの顔色をうかがう",
@@ -1806,28 +1850,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-02T21:52:17+09:00"
-  },
-  {
-   "id": "196867bb0f92eabe",
-   "url": "https://www.4gamer.net/games/006/G000648/20261202060/",
-   "title": "「テイルズウィーバー」×「メイプルストーリーＭ」とのコラボを12月22日まで開催",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-02T21:48:51+09:00"
-  },
-  {
-   "id": "bdf1e8b0d72e90cf",
-   "url": "https://www.4gamer.net/games/521/G052100/20261202059/",
-   "title": "「NGS」，アニメ「着せ恋」とのコラボを開始",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-02T21:39:13+09:00"
   },
   {
    "id": "cbbc4c8b293822e1",
@@ -2180,28 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-01T19:44:39+09:00"
-  },
-  {
-   "id": "a8aa7243f9afe57a",
-   "url": "https://automaton-media.com/articles/newsjp/20261201-481958/",
-   "title": "カルト的人気FPS『You Are Empty』が“20年越しに復刻”されるも、権利問題巡り「一時販売停止」に。無料で出したい原作者と、新たな開発元が対立",
-   "summary": "ZOOM Platform（以下、ZOOM）は11月27日、『You Are Empty: Absolute Edition』Steam版の販売再開を発表した。本作は10月27日にリリースされたが、原作開発者による著作権侵害の申し立てによって一時ストアページの公開が停止されていた。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261201-481958-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-01T19:20:57+09:00"
-  },
-  {
-   "id": "81d14d618c9b689b",
-   "url": "https://automaton-media.com/articles/newsjp/20261201-481893/",
-   "title": "『利用規約に同意したい』開発者による新作『NowLoadingが終わらない』12月11日配信へ。今度はロードが終わらない、イライラ激ムズローディング",
-   "summary": "べすとまん氏は12月1日、『NowLoadingが終わらない』を12月11日に発売すると告知した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261201-481893-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-01T18:47:03+09:00"
   }
  ]
 }
