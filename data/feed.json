@@ -1,8 +1,107 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T00:36:54+09:00",
+ "generated_at": "2026-12-09T10:54:24+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "46d2be8127e118e6",
+   "url": "https://automaton-media.com/articles/newsjp/20261209-483603/",
+   "title": "傑作ダンジョン探索RPG『エルミナージュII』Nintendo Switch向けに来年4月28日発売へ。“モンスターすら結婚相手”な自由やり込みRPGがついに復活",
+   "summary": "メビウスは12月9日、『エルミナージュII 〜双生の女神と運命の大地〜』のNintendo Switch版を2027年4月28日に発売すると発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483603-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-09T10:40:16+09:00"
+  },
+  {
+   "id": "2474100ca6d2f5e7",
+   "url": "https://www.4gamer.net/games/991/G999111/20261208026/",
+   "title": "ソーセージXRゲームの\"試食会\"こと「SAUSAGE XR GAME TASTING PARTY」，12月12日に渋谷で開催。世界配信前の10作品を入場無料・予約不要で味見できる",
+   "summary": "全国の学生・若手クリエイターが「ソーセージ」という共通テーマで競作したXRゲームが，8月のハッカソンから4か月の磨き込みを経てお披露目を迎える。10作品はいずれも2027年1〜2月ごろからMetaHorizonStoreやPICOStoreなどで世界配信予定の新作だ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-09T10:34:11+09:00"
+  },
+  {
+   "id": "bde73c4e65dbfb5e",
+   "url": "https://www.4gamer.net/games/064/G106487/20261208024/",
+   "title": "機械に支配された終末世界で農場を営む「Echoranch エコーランチ」が発表に。2027年にSteam早期アクセスでの配信を予定し，日本語にも対応",
+   "summary": "エネルギーシールドに守られた農場の中では，畑を耕し，家畜を育て，生産を自動化してスローライフ。しかし一歩シールドの外へ出れば，「白の塔」の機械たちの監視をかいくぐるステルス行動が待っている。変異した野生動物を捕獲して遺伝子改変で育てるという，一筋縄ではいかない終末世界の農場サバイバルだ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-09T10:21:06+09:00"
+  },
+  {
+   "id": "cf77593079257e2d",
+   "url": "https://automaton-media.com/articles/newsjp/20261209-483584/",
+   "title": "『Slay the Spire 2』のアセンション10で“勝率99.8％”のAI現る、まさかの「防御」強化推し。勝ち方が渋すぎる、鉄壁AIディフェクト",
+   "summary": "bilibiliにて、AIを用いて『Slay the Spire 2』を攻略する動画が注目を集めている。「防御」のアップグレードを重要視する戦略にも関心が寄せられている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483584-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-09T10:14:41+09:00"
+  },
+  {
+   "id": "d3287685aaa25690",
+   "url": "https://www.4gamer.net/games/999/G999902/20261208020/",
+   "title": "スマホのUSB-Cに直結する小型ゲームパッド「GameGo」を発売へ。ALPS製スイッチ14基のレトロレイアウトにアナログスティックを搭載",
+   "summary": "十字キーにABXY，そしてアナログスティック。スマホのUSB-Cに直結する手のひらサイズのコントローラ「GameGo」がPBTAILSから登場した。半透明ボディにアルミパネルという懐かしくも新しいデザインで，プレオーダー価格は約5600円。2027年1月15日出荷予定だ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-09T10:14:20+09:00"
+  },
+  {
+   "id": "e93fb7b61106cc99",
+   "url": "https://www.4gamer.net/games/864/G086409/20261204010/",
+   "title": "あなたが作るべきゲームなのか，という問い。世界で評価された「ダレカレ」の誕生秘話と“ゲーム編集者”の仕事を語る第5回「吉Pラジオ・吉Pナイト」",
+   "summary": "2026年11月29日に開催された第5回「吉Pラジオ・吉Pナイト」をレポート。「ダレカレ」を手がけたyona氏と講談社ゲームラボの片山裕貴氏をゲストに迎え，同作が生まれるまでのエピソードや，ゲーム制作における編集者の役割，クリエイターが長く創作活動を続けていくための仕組みなどが語られた。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-09T10:00:00+09:00"
+  },
+  {
+   "id": "4e1fbd8ab1b487dc",
+   "url": "https://www.4gamer.net/games/796/G079639/20261209003/",
+   "title": "「バットマン：アーカム・シャドウ」を手がけたCamouflajが独立スタジオとして再始動",
+   "summary": "「バットマン：アーカム・シャドウ」を手がけたCamouflajは本日（2026年12月9日），独立スタジオとしての再始動を明らかにした。独立後の第1弾となる「LuminesArise」のMetaQuest3/3S版は日本では12月15日に発売され，同日からMetaHorizon+でも配信される。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-09T07:48:30+09:00"
+  },
+  {
+   "id": "b69a2b1bb9ba8cc1",
+   "url": "https://www.4gamer.net/games/136/G013687/20261209002/",
+   "title": "「マジック：ザ・ギャザリング」と「スター・ウォーズ」がコラボ。映画第1作の公開50周年にあたる2027年に，第1弾セットが登場",
+   "summary": "WizardsoftheCoastとルーカスフィルムは本日（2026年12月9日），「マジック：ザ・ギャザリング」と「スター・ウォーズ」のコラボを発表した。複数年にわたる企画で，映画第1作の公開から50周年を迎える2027年に，第1弾のカードセットが登場する。デジタル版の「MTGアリーナ」でも展開される予定だ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-09T06:24:02+09:00"
+  },
+  {
+   "id": "7fb3779016b960a5",
+   "url": "https://www.4gamer.net/games/587/G058755/20261208032/",
+   "title": "アニメ「Ghost of Tsushima 冥人奇譚」，最新PVを解禁。声優・山口勝平さんの出演も明らかに",
+   "summary": "2028年の公開に向けて制作が進められているアニメ「GhostofTsushima冥人奇譚」の最新PVが本日（2026年12月9日）解禁された。今回のPVでは，蒙古軍の襲来によって破壊された対馬の様子や静かに揺らぐ青い炎とともに現れた謎の女性などを確認できる。また，声優・山口勝平さんの出演と，アニメ公式Xの開設が明らかにされた。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-09T06:00:00+09:00"
+  },
   {
    "id": "941e4458aecc67a6",
    "url": "https://automaton-media.com/articles/interviewsjp/warframe-tau-20261209-483508/",
@@ -1610,39 +1709,6 @@
    "published": "2026-12-05T13:14:30+09:00"
   },
   {
-   "id": "85e2edf7df788091",
-   "url": "https://www.4gamer.net/games/064/G106421/20261205007/",
-   "title": "クトゥルフ神話の怪異に最大4人で挑む。協力ゲーム「アーカムホラー ザ・カードゲーム」，公式デジタル版をSteamで2027年発売決定",
-   "summary": "SecretPlanとTreeFortGamesは本日（2026年12月5日），協力型カードゲーム「アーカムホラーザ・カードゲーム」の公式デジタル版を2027年に発売すると発表した。15人の探索者から1人を選び，1920年代の米国で怪事件を追う。ソロと最大4人のオンライン協力に対応する。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-05T12:57:35+09:00"
-  },
-  {
-   "id": "00e71ecdd1c7890b",
-   "url": "https://www.4gamer.net/games/991/G999104/20261204043/",
-   "title": "インディーゲーム開発者が知っておきたい，ゲームの作り方，売り方，届け方。ゲームカンファレンス「IDC2026」セッションレポートまとめ",
-   "summary": "インディーゲーム開発者が知っておきたい，ものづくりの考え方，パブリッシャとの契約，公的支援の活用，メディアへのアプローチ。開発者向けカンファレンス「IndieDevelopersConference2026」で取材した6つのセッションのレポートを紹介しよう。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-05T12:00:00+09:00"
-  },
-  {
-   "id": "28f1c44b33d2b678",
-   "url": "https://www.4gamer.net/games/579/G057943/20261204071/",
-   "title": "「リネージュ クラシック」，本日正式サービスを開始。戦闘や育成など，「リネージュ」のサービス開始当初の魅力を現代に再現",
-   "summary": "NCは本日（2026年12月5日），プレオープンを実施中のMMORPG「リネージュクラシック」について，メンテナンス終了後より正式サービスを開始すると発表した。本作は，2000年代初頭のPC向けMMORPG「リネージュ」をベースに，当時の世界観や戦闘などを現代に蘇らせるタイトルだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-05T12:00:00+09:00"
-  },
-  {
    "id": "1e56fc4b3b0c2f2d",
    "url": "https://automaton-media.com/articles/newsjp/20261205-482968/",
    "title": "PS5『マーベル ウルヴァリン』無料大型アプデ発表、いきなり配信開始。“ボスラッシュ”追加、バトル向け新テクニックも登場で戦闘要素ががっつり強化",
@@ -1665,17 +1731,6 @@
    "published": "2026-12-05T10:34:44+09:00"
   },
   {
-   "id": "5922b3adf9ceb732",
-   "url": "https://www.4gamer.net/games/045/G104580/20261102029/",
-   "title": "「三國志 戦棋版」はゲーム業界の新ジャンルになりたい。三国志ゲームの名物P・西山泰弘氏と共に，インタビューで真意に迫る【PR】",
-   "summary": "QookkaGamesの新作スマホゲーム「三國志戦棋版」のインタビューをお届けする。ユーザー先行試遊会の直後，パブリッシングプロデューサーの卓氏と，「三国志大戦」生みの親の西山泰弘氏に，本作の狙いを掘り下げてもらった。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-05T10:00:00+09:00"
-  },
-  {
    "id": "f45b0b18ead7673e",
    "url": "https://automaton-media.com/articles/newsjp/20261205-482946/",
    "title": "『マインクラフト』冬アプデ「ディープ・フリーズ」12月9日配信決定。つららにクレバス、「氷の洞窟」は頭上も足元も油断禁物",
@@ -1685,39 +1740,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-05T03:34:17+09:00"
-  },
-  {
-   "id": "cd126216746f2013",
-   "url": "https://www.4gamer.net/games/956/G095668/20261205001/",
-   "title": "「Halo」次回作は「Call of Duty」や「Titanfall」の開発経験者が集うMethodical Gamesが主導。Activision傘下の専任スタジオに",
-   "summary": "Activisionは2026年12月4日，傘下に加わったMethodicalGamesがFPS「Halo」シリーズ次回作の開発を主導すると発表した。「CallofDuty」や「Titanfall」の開発経験者が集う米国のスタジオで，今後は「Halo」に特化した制作チームとなる。HaloStudiosは既存作のサポートを引き続き担う。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-05T00:22:08+09:00"
-  },
-  {
-   "id": "10d7efaaee792d79",
-   "url": "https://www.4gamer.net/games/486/G048621/20261204075/",
-   "title": "「原神」Ver.7.3「彼女が愛する世界」が12月16日にリリース。テイワット終局の戦いが幕を開け，氷の女皇もプレイアブル化",
-   "summary": "HoYoverseは，オープンワールドRPG「原神」のVer.7.3「彼女が愛する世界」を12月16日にリリースすると発表した。「原神・テイワット編」のクライマックスを飾る魔神任務が開放されるほか，新たなプレイアブルキャラクターとして，氷の女皇こと★5「アナスターシャ」と，宮廷メイド長の★5「ダニカ」が実装される。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-05T00:00:00+09:00"
-  },
-  {
-   "id": "b06778f2a5000191",
-   "url": "https://www.4gamer.net/games/651/G065198/20261204074/",
-   "title": "「風燕伝：Where Winds Meet」，2027年に「Detroit: Become Human」「キングダムカム・デリバランス II」「The Blood of Dawnwalker」とのコラボを実施",
-   "summary": "NetEaseGamesとEverstoneStudioは本日（2026年12月4日），「風燕伝：WhereWindsMeet」の2027年ロードマップを公開した。俳優のミシェル・ヨー氏や「Detroit:BecomeHuman」などとのコラボに加え，12月25日から配信される「江南」で登場する新武器「盤龍棍」，第3のゲームモードも明らかになった。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-04T23:23:10+09:00"
   },
   {
    "id": "8b4626bd49cf0df4",
@@ -2180,28 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-03T13:11:24+09:00"
-  },
-  {
-   "id": "812440d98621f088",
-   "url": "https://automaton-media.com/articles/newsjp/20261203-482315/",
-   "title": "注目の大作ゾンビサバイバル『State of Decay 3』来年3月3日に早期アクセス配信へ。発表から6年半、“スタジオ存続の危機”も乗り越えてついに出る",
-   "summary": "Secret Modeは12月3日、Undead Labsが手がける『State of Decay 3』を2027年3月2日に早期アクセス配信開始すると発表した。本作は『State of Decay』シリーズの最新作となる、オープンワールドゾンビサバイバルゲームだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261203-482315-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-03T12:39:19+09:00"
-  },
-  {
-   "id": "e552501631bb2e05",
-   "url": "https://automaton-media.com/articles/reportjp/the-commentator-20261203-482136/",
-   "title": "ニュース番組で世論を操るゲーム『コメンテーター』で、わずか3回の出演でクビになった。スポンサーと世間に媚びなきゃ降板、世知辛い“自由な報道”サバイバル",
-   "summary": "世論操作系報道ノベルゲーム『コメンテーター』を実際にプレイした感想をお届けする。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/the-commentator-20261203-482136-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-03T12:00:10+09:00"
   }
  ]
 }
