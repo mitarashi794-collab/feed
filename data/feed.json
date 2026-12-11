@@ -1,8 +1,448 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T07:58:29+09:00",
+ "generated_at": "2026-12-11T21:05:58+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "7299292785b8865f",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484578/",
+   "title": "協力3人マルチ恐竜シューター『Turok: Origins』は「1人買えばあと2人は無料」で遊べる。みんなで仲良く“人間やめる”、DNA吸収ぶちのめしアクション",
+   "summary": "Saber Interactiveは12月11日、アクションアドベンチャーゲーム『Turok: Origins』の最新トレイラーを公開した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484578-header.jpeg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T21:02:43+09:00"
+  },
+  {
+   "id": "58e62ecdbc7e87c2",
+   "url": "https://www.4gamer.net/games/015/G101585/20261211099/",
+   "title": "「カリアのアトリエ」などの描き下ろしグッズが登場。コーエーテクモゲームスが「コミックマーケット109」の出展情報を公開",
+   "summary": "コーエーテクモゲームスは本日（2026年12月11日），12月29日から31日まで東京ビッグサイトで開催される「コミックマーケット109」の出展情報を公開した。「カリアのアトリエ」などの描き下ろしグッズや「真・三國無双ORIGINS」の新商品が登場する。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T21:00:24+09:00"
+  },
+  {
+   "id": "ccfc5073e5c5bac9",
+   "url": "https://www.4gamer.net/games/066/G106674/20261211091/",
+   "title": "誰も立ち入らなくなった鉱山なのに，町民はなぜ鉱石を求め続けるのか。コズミックホラーとローグライトを融合させたマッチ3パズル「Basalt: The Cursed Vein」，プレイテストを実施中",
+   "summary": "RubarbとGamesPeoplePlayが手掛ける「Basalt:TheCursedVein」のプレイテストが実施中だ。本作では，マッチ3パズルで鉱石を採掘して町を再興しながら，鉱山に潜む名状しがたい存在や町民たちの謎に迫る。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T20:54:28+09:00"
+  },
+  {
+   "id": "47bfe5bb6679d0d5",
+   "url": "https://www.4gamer.net/games/066/G106673/20261211097/",
+   "title": "当たったらしっかりヒット宣言。エアソフトスポーツを忠実に再現したFPS「Airsoft Online」，Steamで配信開始",
+   "summary": "PixomniaStudioは2026年12月10日，開発中の新作タイトル「AirsoftOnline」の早期アクセス版をSteamでリリースした。本作は，エアガンで撃ち合うエアソフトスポーツを，開発者自身の経験と世界各国のプレイ動画の研究をもとに忠実に再現したスポーツFPSゲームだ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T20:43:52+09:00"
+  },
+  {
+   "id": "c5400adcdba4535d",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484559/",
+   "title": "『Slay the Spire 2』フール弱体化から一転、大強化のベータアプデ到来。「安定したカデンツ」は”旋律取り消し”効果に大幅リワーク、コンボの夢広がる",
+   "summary": "Mega Critは12月11日、『Slay the Spire 2』ベータブランチ向けのアップデートv0.115.0を配信した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484559-Heresize.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T20:30:02+09:00"
+  },
+  {
+   "id": "22c0cc7c0963b6cb",
+   "url": "https://www.4gamer.net/games/348/G034868/20261211096/",
+   "title": "「PUBG UNITED 2026」，トルコ・イスタンブールで開幕",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T20:20:58+09:00"
+  },
+  {
+   "id": "bcccbb2da4341cf6",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484551/",
+   "title": "『モンハンワイルズ：アセンダンス』では集中弱点攻撃がぐっと強化。操虫棍は“回避ループ”で滞空可能に、弓は初弾ロックオンが超高速化",
+   "summary": "『モンスターハンターワイルズ：アセンダンス』のオープンベータテストにて、「集中弱点攻撃」の各武器種での使用感の変化が話題となっている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484551-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T20:19:49+09:00"
+  },
+  {
+   "id": "cba896e80a4dff4b",
+   "url": "https://www.4gamer.net/games/476/G047609/20261211094/",
+   "title": "「プロセカ」，新イベント「Grotesque in the Mirror」を12月19日まで開催",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T20:14:04+09:00"
+  },
+  {
+   "id": "16ae6fe3c372f3d5",
+   "url": "https://www.4gamer.net/games/393/G039361/20261211093/",
+   "title": "「Ｄ2メガテン」，12月14日20時から「師走の9周年直前放送！」を配信",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T20:06:47+09:00"
+  },
+  {
+   "id": "3adb03cccd0014cf",
+   "url": "https://www.4gamer.net/games/840/G084066/20261211092/",
+   "title": "「ペルソナ５: The Phantom X」Ver.5.0アップデートを配信。第5章「追想と真実」や，新★5キャラ「新井 素羽」登場",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T20:03:43+09:00"
+  },
+  {
+   "id": "df91a785c75599b7",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484544/",
+   "title": "人気協力ゲーム『Big Walk』開発者、受賞スピーチで「XBOXのボイコット」を訴え波紋広げる。パレスチナ問題を巡る抗議に、マイクロソフトもすぐさま声明",
+   "summary": "マイクロソフトとXBOXのボイコットを呼びかけたHouse Houseの共同創設者。このスピーチを巡り、マイクロソフトは声明を発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484544-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T20:02:25+09:00"
+  },
+  {
+   "id": "439c1f05d5827f78",
+   "url": "https://www.4gamer.net/games/685/G068576/20261211089/",
+   "title": "「勝利の女神：NIKKE」，PARCO GAMESコラボイベントを開幕",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T20:01:44+09:00"
+  },
+  {
+   "id": "60ffe8530a179fb1",
+   "url": "https://www.4gamer.net/games/223/G022384/20261211090/",
+   "title": "「チェンクロ」，メインストーリー「ミレニアムの未来II」の配信を開始",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T20:01:35+09:00"
+  },
+  {
+   "id": "5521c760dd9055bc",
+   "url": "https://www.4gamer.net/games/066/G106672/20261211086/",
+   "title": "1990年代のアーケードゲームを思わせる新作STG「ゼランフォースAE」，Switch版が2027年4月8日に発売決定。天神英貴氏によるキービジュアルも公開",
+   "summary": "ピクセルは本日，縦スクロールシューティングゲーム「ゼランフォースAE」のSwitch版を2027年4月8日に発売すると発表し，予約受付を開始した。8bit風の「ゼランフォース」が1990年代にアーケードで復活したら，という架空の設定のもとで開発された作品だ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T19:54:10+09:00"
+  },
+  {
+   "id": "336eb2f624819a80",
+   "url": "https://www.4gamer.net/games/202/G020261/20261211088/",
+   "title": "「ぷよクエ」，超特急でお届けです！聖夜のプレゼントキャンペーンを開始",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T19:47:28+09:00"
+  },
+  {
+   "id": "a72f0111651bcf8d",
+   "url": "https://www.4gamer.net/games/066/G106671/20261211085/",
+   "title": "緻密なピクセルアートが美しい。寒い土地に温かな街を築くインクリメンタルゲーム「Courtyard」，2027年に発売",
+   "summary": "DigiTalesInteractiveは，アーティストの6VCR氏が開発する日本語対応のPCゲーム「Courtyard」を2027年に発売する。本作は，ミニマルな街づくりが楽しめるインクリメンタルゲームだ。フルスクリーンはもちろん，PC画面の片隅に表示することもできる。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T19:34:21+09:00"
+  },
+  {
+   "id": "8c5a940abf21de24",
+   "url": "https://automaton-media.com/articles/reportjp/wuwa-20261211-484521/",
+   "title": "『鳴潮』Ver4.0先行体験会の「会場」が面白かった。フェラーリ、薔薇、お姉さん系新キャラ「アンナ」が奏でるゴージャスな世界",
+   "summary": "『鳴潮』の大型アップデートVer4.0「永遠に灯る残り火」が12月22日に配信されることを記念して、メディア向け試遊イベントが中国・広州で開催された。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/wuwa-20261211-484521-000.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T19:16:38+09:00"
+  },
+  {
+   "id": "aead86aa73698192",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484519/",
+   "title": "「11月はSwitch 2もPS5もXBOX Series X|Sも売れまくり」との米アナリスト分析。『GTA6』『時オカ』のダブル特需で、コンソール市場が絶好調",
+   "summary": "米国のアナリスト分析を見ると『GTA6』『ゼルダの伝説 時のオカリナ』発売によるコンソール機の好調ぶりがうかがえる。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484519-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T19:10:03+09:00"
+  },
+  {
+   "id": "4a6e941b8bf97d33",
+   "url": "https://www.4gamer.net/games/651/G065186/20261211084/",
+   "title": "「ワイルドアームズ」の精神的続編「ARMED FANTASIA」，開発中止報道を受けて開発元が声明を発表。505 Gamesの撤退を認めるも，開発続行への意思を示す",
+   "summary": "WildBunchプロダクションは本日，「ワイルドアームズ」の精神的続編「ARMEDFANTASIA」に関する声明を発表した。505Gamesの撤退を認める一方，開発続行への意思を示している。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T18:46:44+09:00"
+  },
+  {
+   "id": "33968341e3dc30e1",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484500/",
+   "title": "アニメ「闇芝居」のホラーADV『闇芝居 ～闇探し～』発表、来年1月11日Steamで無料配信へ。“18期も”作ってるのにゲーム化の誘いがなかったので、我慢できず自分たちで制作",
+   "summary": "テレビ東京グループは12月11日、『闇芝居 ～闇探し～』を発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484500-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T18:43:36+09:00"
+  },
+  {
+   "id": "1d4520ad3a600826",
+   "url": "https://www.4gamer.net/games/416/G041614/20261211083/",
+   "title": "ASRockのPhantom Gamingから34インチ湾曲ウルトラワイド液晶ディスプレイと27インチIPS液晶ディスプレイ計3製品が発表に",
+   "summary": "2026年12月11日，ASRockは，ゲーマー向け製品ブランド「PhantomGaming」から，34インチウルトラワイドタイプの「PG34QSR」など，液晶ディスプレイ計3製品を発表した。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T18:36:44+09:00"
+  },
+  {
+   "id": "cb10f7b75c1a8e46",
+   "url": "https://www.4gamer.net/games/968/G096894/20261211082/",
+   "title": "「ロックマン：デュアル オーバーライド」の発売日を発表へ。デジタル番組「Rockman Anniversary Special」，12月17日7：00に配信",
+   "summary": "カプコンは本日，「ロックマン」シリーズのデジタル番組「RockmanAnniversarySpecial」を2026年12月17日7：00に配信すると発表した。シリーズ誕生39周年の記念日に，最新作「ロックマン：デュアルオーバーライド」の発売日などが明らかになる。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T18:22:49+09:00"
+  },
+  {
+   "id": "7edecb070042ef84",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484417/",
+   "title": "Steamで「賛否両論」だったゲーム『Storyteller』、3年半かけて「圧倒的に好評」まで持ち直す。重ねたアプデが結実して開発者歓喜、止まらぬ追いアプデ",
+   "summary": "インディーゲーム開発者のDaniel Benmergui氏は12月6日、開発を手がけた『Storyteller』のSteamユーザーレビューに関して言及。同作は発売当初「賛否両論」であったが、3年を経て直近30日間のスコアである「最近のレビュー」で「圧倒的に好評」ステータスを獲得したことを報告した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484417-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T18:22:40+09:00"
+  },
+  {
+   "id": "6d8935b0463c01d0",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484480/",
+   "title": "『ワイルドアームズ』金子彰史氏らが手がける『ARMED FANTASIA』、開発中止報道があったが「決して諦めない」と表明。ゲーム開発を前進させるため、可能性を模索中",
+   "summary": "WILD BUNCH Productionsは12月11日、『ARMED FANTASIA』に関する情報を公開した。9月に報道されていたとおり、505 Gamesがパブリッシングから撤退したのは事実であるものの、同社はゲーム開発を前進させるため可能性を模索していると報告した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484480-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T18:02:37+09:00"
+  },
+  {
+   "id": "45b49998cffbec8e",
+   "url": "https://www.4gamer.net/games/085/G008540/20261211078/",
+   "title": "2026年11月のPS Storeダウンロードランキングを公開。PS5は「グランド・セフト・オートVI」，PS4は「MONSTER HUNTER: WORLD」が1位",
+   "summary": "SIEは本日，2026年11月のPlayStationStoreダウンロードランキングを公開した。PS5部門では「グランド・セフト・オートVI」が1位を獲得し，「FINALFANTASYVII」のリメイク2作品が続いた。PS4部門では「MONSTERHUNTER:WORLD」が首位となった。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T17:47:42+09:00"
+  },
+  {
+   "id": "5717eb7c75d922ad",
+   "url": "https://www.4gamer.net/games/999/G999902/20261211079/",
+   "title": "スタンド機能を備えたSwitch 2用キャリングポーチ「PITA STANDING POUCH」が登場",
+   "summary": "2026年12月11日，アユートは，ゲーマー向け製品ブランド「LEPICGAMING」のNintendoSwitch2用キャリングポーチ「PITASTANDINGPOUCH」を12月18日に国内発売すると発表した。税込の販売代理店想定売価は3300円となっている。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T17:45:17+09:00"
+  },
+  {
+   "id": "3beeadb06ed4952b",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484471/",
+   "title": "破壊上等・物理演算レース『レックフェスト2』、大型アプデで「コース制作」解禁。手作りコースを“マルチ”で爆走、“独自3Dモデル”も取り込める本格エディター",
+   "summary": "THQ Nordicは12月11日、Bugbear Entertainmentが手がける『Wreckfest 2（レックフェスト2）』向けにアップデートを配信した。同アップデートでは、Mod制作ツールとしてコース制作が解禁されている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484471-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T17:36:52+09:00"
+  },
+  {
+   "id": "c45230feacd60b43",
+   "url": "https://www.4gamer.net/games/886/G088682/20261211076/",
+   "title": "大和田伸也さん，深澤辰哉さんらが「Pokémon Champions」で激突！ 「ひいらぎの王者決定戦」12月16日19：00に配信",
+   "summary": "ポケモンは本日（2026年12月11日），12月16日19：00から「『PokémonChampions』ひいらぎの王者決定戦」を配信すると発表した。番組には，大和田伸也さん，本郷奏多さん，深澤辰哉さん（SnowMan），バンビーさんをはじめとする8名が出演する。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T17:31:22+09:00"
+  },
+  {
+   "id": "3a7ca4370de3f26c",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484463/",
+   "title": "マインスイーパーにピンボール、Windows標準搭載ゲームにはすべて“隠された使命”あり。元マイクロソフト開発者が語る、暇つぶし以上の存在意義",
+   "summary": "元マイクロソフトの開発者であるDave W Plummer氏が、Windowsに標準搭載されていたゲームの「真の目的」を改めて明かしている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484463-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T17:23:07+09:00"
+  },
+  {
+   "id": "0f52c15c0c981667",
+   "url": "https://www.4gamer.net/games/062/G106230/20261129003/",
+   "title": "いつだって，ダンジョン探索はぶっつけ本番！ 韓国発の「ミカ：ダンジョンの旅人」は，気軽に遊べて奥深いローグライトRPGだ【PR】",
+   "summary": "「ミカ：ダンジョンの旅人」は，毎回違う展開にドキドキするローグライトRPGだ。英雄たちでパーティを組んでダンジョン探索に挑むが，プレイヤーたる主人公はあくまでサポーター。武器や鎧をバックパックに詰め込んで，英雄たちの後ろについていく。操作は簡単でも，その実，非常に頭を使うタイトルとなっていた。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T17:00:00+09:00"
+  },
+  {
+   "id": "1774971ab3761662",
+   "url": "https://www.4gamer.net/games/066/G106669/20261211075/",
+   "title": "1人はエンジン，もう1人はハンドル。2人のマッチョが合体して自転車となり，11km先のジムを目指すオンライン協力ゲーム「Mancycle」発表，2026年12月26日に発売予定",
+   "summary": "BakkalGamesは本日，オンライン協力ゲーム「Mancycle」を発表した。2人のマッチョが合体して自転車となり，ペダルとハンドルの操作を分担しながら，11km先のジムを目指す作品だ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-11T16:55:00+09:00"
+  },
+  {
+   "id": "9d2c8b6f9949d535",
+   "url": "https://automaton-media.com/articles/newsjp/gta6-20261211-484439/",
+   "title": "『GTA6』では「何が犯罪行為になるのか」真面目に検証される。自転車泥棒はセーフなのに“警官をスマホ撮影”はブチギレ銃撃、ゆるくて厳しいレオナイダ",
+   "summary": "『GTA6』において、犯罪となる基準を詳しく検証した動画が注目を集めている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/gta6-20261211-484439-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T16:23:35+09:00"
+  },
+  {
+   "id": "395c179b7ca65ae0",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484445/",
+   "title": "Nintendo Switch 2/Switch向けセールに約400本追加。『鬼武者 Way of the Sword』初セール、『PRAGMATA』『バイオハザード レクイエム』などカプコン最安値更新祭り",
+   "summary": "ニンテンドーeショップにて12月11日、Nintendo Switch 2/Nintendo Switch向けタイトルの新たなセールが開始された。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484445-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T16:08:31+09:00"
+  },
+  {
+   "id": "eb36bc6b5798402d",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484443/",
+   "title": "『モンハンワイルズ：アセンダンス』には「回避遅延」をオフにできる新設定あり。操虫棍・太刀・狩猟笛でも快適フレーム回避",
+   "summary": "回避ボタンの受付判定に関する設定項目が追加されているとして、注目が集まっている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484443-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T15:58:14+09:00"
+  },
+  {
+   "id": "0ee364b5536d5878",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484424/",
+   "title": "「Unreal Engine 5.9」でライセンス契約が大幅緩和、“総収益16億円”までタダで使える。映像コンテンツは「完全無料利用可能」に",
+   "summary": "Epic Gamesは日本時間12月11日、ゲームエンジン「Unreal Engine 5.9」をリリースした。同バージョンではエンドユーザーライセンス契約が改定されており、ロイヤリティ発生基準が緩和されている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484424-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T15:12:22+09:00"
+  },
+  {
+   "id": "00d5cf9c8ba4e6d1",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484371/",
+   "title": "GOTY名物フルート男、今年は「オカリナ男」に。“ゲーミングフルート”まで出てきてアツい",
+   "summary": "The Game Awards 2026でも、「フルート男」と呼ばれてきた有名奏者にまたもや注目が集まっている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484371-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T14:30:51+09:00"
+  },
+  {
+   "id": "2b10ebb3e3101e05",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484384/",
+   "title": "ゾンビPvPvEサバイバル『NAKWON: LAST PARADISE』来年3月11日からグローバルベータテスト開催へ。ゾンビまみれの街で物資争奪戦、巨大肉塊ゾンビもチラ見せ",
+   "summary": "ネクソンは12月11日、ゾンビサバイバルゲーム『NAKWON: LAST PARADISE』のグローバルベータテストを2027年3月に実施するとし、参加者の募集を開始した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484384-header.jpeg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T13:30:53+09:00"
+  },
+  {
+   "id": "0c220d156418edcd",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484351/",
+   "title": "『GTA6』がGOTY（ゲーム・オブ・ザ・イヤー）など8冠受賞、やっぱり強かった。「The Game Awards 2026」受賞作品まとめ",
+   "summary": "ノミネートされた9部門のうち、Best Game Direction、Best Narrative、Players' Voiceなどを受賞し、GOTY含む8冠を達成した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484351-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T13:11:29+09:00"
+  },
+  {
+   "id": "9d83e9cd34154f65",
+   "url": "https://automaton-media.com/articles/newsjp/ae20261211-42323r32/",
+   "title": "『逆転裁判』シリーズ完全新作発表。巧舟氏が手がける、成歩堂の新たな戦い",
+   "summary": "カプコンは12月11日、『逆転裁判』新作が開発中であることを明らかにした。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/tgaw.webp",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T13:06:55+09:00"
+  },
+  {
+   "id": "c7a5bda00a392b9e",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484076/",
+   "title": "注目のミステリーアクションRPG『白銀の城』“ヒールで踏まれるボス戦”など新映像たっぷり＆事前DLも開始。闇深め大都市探偵生活がいよいよ始まる",
+   "summary": "Elementaは12月11日、『白銀の城』の新トレイラーを公開。事前ダウンロードを開始した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484076-silverpalace-01.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-11T13:01:56+09:00"
+  },
   {
    "id": "4a10428866e148af",
    "url": "https://www.4gamer.net/games/543/G054347/20261210058/",
@@ -1478,39 +1918,6 @@
    "published": "2026-12-08T19:57:46+09:00"
   },
   {
-   "id": "2885a2887cbd8eae",
-   "url": "https://www.4gamer.net/games/007/G100713/20261208043/",
-   "title": "探索なし，謎解きなし。あるのは強敵との死闘のみ。ローグライトアクションゲーム「Die Deep」，2027年1月27日に発売決定",
-   "summary": "PINIXは本日（2026年12月8日），開発中の新作タイトル「DieDeep」の最新トレイラーを公開し，発売日が2027年1月27日に決定したことを明かした。本作は，敵との純粋なバトルに焦点を当てたローグライトアクションゲームだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T19:54:13+09:00"
-  },
-  {
-   "id": "6888011a7f2deb80",
-   "url": "https://www.4gamer.net/games/865/G086590/20261208044/",
-   "title": "「『STRANGER THAN HEAVEN』 第四部 熱海編／第五部 新宿編 ストーリートレイラー」が公開に。12月17日には重大発表を行う特番を配信",
-   "summary": "セガは2026年12月8日，「『STRANGERTHANHEAVEN』第四部熱海編／第五部新宿編ストーリートレイラー」をRGGスタジオ公式YouTubeチャンネルで公開した。また，重大発表を行う「『STRANGERTHANHEAVEN』SpecialShow」が12月17日23：00に配信される。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T19:49:11+09:00"
-  },
-  {
-   "id": "f71f7ee250626681",
-   "url": "https://www.4gamer.net/games/055/G105548/20261208040/",
-   "title": "無人島の汚れを洗い流していく“お掃除シム・ADV”「Muri: Wildwoods」，配信中",
-   "summary": "SpeldosaInteractiveは2026年12月7日，日本語対応のPCゲーム「Muri:Wildwoods」の配信を開始した。本作は，さまざまな生き物たちが暮らす無人島「ワイルドウッズ」を探索し，汚れを洗い流していく「お掃除シミュレーション・アドベンチャー」だ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T19:25:12+09:00"
-  },
-  {
    "id": "5875d0c6f61f29c1",
    "url": "https://automaton-media.com/articles/newsjp/20261208-483441/",
    "title": "作物を死に追いやる“逆農業”ゲーム『Unharvest』Steamでいきなり大人気に。疫病もイナゴもネズミも撒き放題、「背徳的気持ちよさ」で熱い評判",
@@ -1522,39 +1929,6 @@
    "published": "2026-12-08T19:15:57+09:00"
   },
   {
-   "id": "229b78bc9d88aab4",
-   "url": "https://www.4gamer.net/games/008/G000896/20261208041/",
-   "title": "一族を救うため，世界の禁忌とされる秘密を追う「リグラス −魂の回帰−（PC-8801版）」，プロジェクトEGGで会員向けに無料配信開始",
-   "summary": "D4エンタープライズは本日，レトロゲーム配信サービス「プロジェクトEGG」で「リグラス−魂の回帰−（PC-8801版）」の無料配信を会員向けに開始した。オズボーン族の少年メイが一族を救うために旅立つ物語で，会話やアイテムを重視したアドベンチャーゲーム色の強い内容となっている。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T19:09:49+09:00"
-  },
-  {
-   "id": "b2ec9d127d5988e4",
-   "url": "https://www.4gamer.net/games/968/G096855/20261208038/",
-   "title": "「Baldur's Gate 3」が一本道のゲームに見えるほどの自由度に。Larian Studiosの新作RPG「Divinity」の開発ドキュメンタリーが公開",
-   "summary": "オンラインイベント「PCGamingShow:MostWanted2026」で，LarianStudiosの新作RPG「Divinity」が最も期待されるゲームに選出された。PCGamerが公開した開発ドキュメンタリーでは，自由度の高い戦闘やプレイヤーの行動による世界の変化が紹介されている。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T18:49:49+09:00"
-  },
-  {
-   "id": "fb19c05239d5c3d8",
-   "url": "https://www.4gamer.net/games/055/G105586/20261208037/",
-   "title": "指一本で始めるゴキブリ駆除が，ミニガンや爆撃ドローンを投入するほど大規模な戦いに。インクリメンタルゲーム「Too Many Roaches」，本日発売",
-   "summary": "HeavyFeatherGamesは本日，インクリメンタルゲーム「TooManyRoaches」をSteamで発売した。夜のキッチンを舞台に，指一本で始まったゴキブリ駆除が，やがてミニガンや爆撃ドローンを投入するほど大規模な戦いへと発展していく。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T18:48:40+09:00"
-  },
-  {
    "id": "e2fab0eb25cbae5f",
    "url": "https://automaton-media.com/articles/reportjp/projectzeta-20261208-483391/",
    "title": "オンラインPvPアクション『ProjectZETA』は色んなジャンルいいとこ取り、なのに独自の遊び心地。バトロワやMOBAっぽいけどちょっと違う、ほんのり格ゲー味対戦",
@@ -1564,17 +1938,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-08T18:33:42+09:00"
-  },
-  {
-   "id": "fe6a87fdf64e0e42",
-   "url": "https://www.4gamer.net/games/999/G999901/20261208036/",
-   "title": "懐かしいアーケードレースを再現する「TurboNutter 80s Challenge」がクラウドファンディング中。ZX Spectrum Next向けの新作",
-   "summary": "懐かしいパソコン「ZXSpectrum」の互換機である「ZXSpectrumNext」向けの新作レースゲーム「TurboNutter80sChallenge」のクラウドファンディングが行われている。疑似3Dのコースを駆け抜け，獲得した賞金で車を強化するという作品だ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T18:07:16+09:00"
   },
   {
    "id": "e39991f108249881",
@@ -1654,39 +2017,6 @@
    "published": "2026-12-08T14:26:26+09:00"
   },
   {
-   "id": "b4e7e1748f0a24b4",
-   "url": "https://www.4gamer.net/games/000/G000000/20261127012/",
-   "title": "4Gamerが「LINEメディア賞」を受賞しました。LINE NEWS AWARDS 2026 カルチャー部門で，なんと2年連続です",
-   "summary": "Aetasが運営するゲーム・エンタメ情報サイト「4Gamer.net」が，「LINENEWSAWARDS2026」で「LINEメディア賞」カルチャー部門を受賞しました。なんと2年連続の受賞です！ 受賞記念のLINEポイントキャンペーンも12月17日まで実施中です。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T12:33:35+09:00"
-  },
-  {
-   "id": "679ce6b588b77b38",
-   "url": "https://www.4gamer.net/games/731/G073164/20261208004/",
-   "title": "「無限大ANANTA」，8分にわたるトレイラーを公開。女性主人公が新たに登場。都市での生活や戦闘，車両カスタマイズなどを通じて，多彩な人生を体験できる",
-   "summary": "2027年1月15日にグローバルで配信予定の都市型オープンワールドRPG「無限大ANANTA」のゲーム紹介トレイラーが本日公開された。8分にわたる映像では，都市での生活やアクティビティ，移動手段，車両カスタマイズ，さまざまな流派の武術を取り入れた戦闘などを紹介。女性主人公も新たに登場している。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T12:30:56+09:00"
-  },
-  {
-   "id": "27482f817be07933",
-   "url": "https://www.4gamer.net/games/999/G999905/20261207042/",
-   "title": "投げ銭文化の先駆けとなったアフリカTVは今どうなっているのか。バーチャル領域で急成長する配信プラットフォーム「SOOP」の事業本部長に，韓国独自の生態系を聞いた［AGF2026］",
-   "summary": "2026年12月4日から6日まで韓国で開催された「AnimexGameFestival2026」に初出展を果たした韓国の大手配信プラットフォーム「SOOP」。バーチャルストリーマーを大きくフィーチャーしたそのブースを紹介するとともに，同社事業本部長へのインタビューをお届けする。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T12:30:00+09:00"
-  },
-  {
    "id": "790d42335dfbfada",
    "url": "https://automaton-media.com/articles/newsjp/20261208-483316/",
    "title": "ゲーミングPC向けメモリ大手G.SKILL、公式サイトが一時改ざんされ“マルウェア配布の温床”と化す。該当ユーザーに「Windowsのクリーンインストール」まで推奨される事態に",
@@ -1696,17 +2026,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-08T12:15:11+09:00"
-  },
-  {
-   "id": "7fd87af26a882807",
-   "url": "https://www.4gamer.net/games/064/G106471/20261208003/",
-   "title": "地獄に堕ちた刀鍛冶として，鬼が求める刀を打つ。和風サバイバルホラー「骸鍛冶（ムクロカジ）」，Steamストアページとティザー映像を公開",
-   "summary": "sirome氏とCODETHREADSは本日，PC用ソフト「骸鍛冶（ムクロカジ）」のSteamストアページとティザー映像を公開した。本作は，地獄に堕ちた半死半生の刀鍛冶として，夜の古戦場と鍛冶場を行き来し，鬼の注文に応える一人称視点の和風サバイバルホラーだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T12:09:42+09:00"
   },
   {
    "id": "ebdac5b49da9eed9",
@@ -1720,72 +2039,6 @@
    "published": "2026-12-08T12:00:24+09:00"
   },
   {
-   "id": "9eb463f386afac30",
-   "url": "https://www.4gamer.net/games/009/G100911/20261206016/",
-   "title": "新PVが公開されたばかりの「ガールズフロントライン：ブルーコブナント」ブースを発見。好きな戦術人形を操作し，さまざまな銃器で戦う，長年期待された体験を目指す［AGF2026］",
-   "summary": "韓国で開催された「AnimexGameFestival2026」で，「ガールズフロントライン：ブルーコブナント」のブースが設けられていた。「ドールズフロントライン」IPの新作PvEシューターであり，まだまだ謎が多い。発表できないことも多いなか，コメントをいただけた。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T12:00:00+09:00"
-  },
-  {
-   "id": "2458e690aaa22f20",
-   "url": "https://www.4gamer.net/games/064/G106416/20261204041/",
-   "title": "繰り返される時間の中で，あなたはどんな未来を選ぶ？ 死に戻りとダイス判定で物語が動く「リワインディング・カデンス」の魅力に迫る。CBT参加者を募集中【PR】",
-   "summary": "SaroasisStudiosは本日，新作オープンワールドRPG「リワインディング・カデンス」の最新トレイラーを公開し，テスト・「ループI」の参加者募集を開始した。死のループを繰り返す物語や，選択肢と20面ダイスによるストーリーの分岐，本格的なアクションなど，注目すべき要素が盛り込まれた本作の魅力を紹介しよう。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T12:00:00+09:00"
-  },
-  {
-   "id": "f27a3ebcf83c8518",
-   "url": "https://www.4gamer.net/games/991/G999112/20261125050/",
-   "title": "2025年の世界ゲーム市場は32.1兆円に拡大。「CESAゲーム産業レポート2026」12月15日発売。ブラジル・メキシコの独自調査やAI・人材・インディー特集を収録【PR】",
-   "summary": "一般社団法人コンピュータエンターテインメント協会（CESA）は，年次調査レポートの最新版「CESAゲーム産業レポート2026」を2026年12月15日に発売する。全472ページにわたる圧倒的なデータ量と，現場のリアルな課題に踏み込んだ3つの巻頭特集を収録した本書は，ゲーム業界の“今”と“これから”を読み解くための必携書だ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T12:00:00+09:00"
-  },
-  {
-   "id": "9a6b3da251d787e2",
-   "url": "https://www.4gamer.net/games/991/G999110/20261207014/",
-   "title": "2人で作った同人アダルトゲームのブースが連日盛況。韓国に買い切りのアダルトゲームってあるの？ 気になるので突撃だ［AGF2026］",
-   "summary": "韓国で開催された「AnimexGameFestival2026」で，小さなブースに連日行列ができていた。巫女服っぽい4人のヒロイン。のれんの先には19禁のエリア。どう見ても同人アダルトゲームのブースだ。この人気はどこから？ 気になって突撃してきた。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T12:00:00+09:00"
-  },
-  {
-   "id": "16c3fdd8f026a2fc",
-   "url": "https://www.4gamer.net/games/991/G999104/20261027014/",
-   "title": "日野晃博氏と宮澤卓宏氏がゲームや新規IPの着想源・試行錯誤などを紹介。トークイベント「吉Pラジオ＆吉Pナイト」レポート",
-   "summary": "2026年10月24日，トークイベント「吉Pラジオ＆吉Pナイト」が開催された。今回は吉PラジオにMIYAZAWORKS宮澤卓宏氏が，吉Pナイトにレベルファイブ代表取締役社長／CEO日野晃博氏がそれぞれゲストに招かれ，吉田修平氏，村上雅彦氏とトークを繰り広げた。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T12:00:00+09:00"
-  },
-  {
-   "id": "71ecfce5dc2851b2",
-   "url": "https://www.4gamer.net/games/941/G094188/20261112029/",
-   "title": "戸谷菊之介さんの「神気注入」が再び会場に響く。下鶴直幸さん，鈴木裕斗さんとともに八葉の魅力を語った「りゅうみこ」AGF2026スペシャルステージ",
-   "summary": "AGF2026で開催された「遙かなる時空の中で龍宮の神子」のスペシャルステージをレポート。龍宮の物語第2部の制作決定や新キャラクター，初のリアルイベントなどの最新情報が発表された。たまきのぬいぐるみが登場したブースの様子もお届けする。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T12:00:00+09:00"
-  },
-  {
    "id": "5185bd2be9f57598",
    "url": "https://automaton-media.com/articles/newsjp/20261208-483305/",
    "title": "注目集めた45人塔昇りバトロワ『アーケロン』12月31日にサービス終了、資金が尽きた開発元は閉鎖へ。サービス終了までは無料でプレイ可能に",
@@ -1795,17 +2048,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-08T11:55:16+09:00"
-  },
-  {
-   "id": "9521aaec3e543fb2",
-   "url": "https://www.4gamer.net/games/199/G019924/20261208005/",
-   "title": "「ファイナルファンタジーXIV: 白銀のワンダラー」，ベンチマークソフトを配信開始。新要素を加えたキャラクターメイクも体験可能",
-   "summary": "スクウェア・エニックスは2026年12月7日，「ファイナルファンタジーXIV:白銀のワンダラー」のベンチマークソフトを配信開始した。PCの動作性能を測定できるほか，カラーピッカーによる色選択に加え，瞳や唇などの細かな調整が可能になったキャラクターメイクも体験できる。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T11:46:37+09:00"
   },
   {
    "id": "07c89446f3bd9c0f",
@@ -1828,28 +2070,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-08T11:08:22+09:00"
-  },
-  {
-   "id": "0fd86099fc9c1579",
-   "url": "https://www.4gamer.net/games/635/G063504/20261208002/",
-   "title": "「ストリートファイター6」，エドモンド本田の新コスチューム「メカ本田」を12月17日に配信。聖飢魔IIの書き下ろし楽曲も実装",
-   "summary": "カプコンは本日，「ストリートファイター6」でエドモンド本田の新コスチュームとなるOutfit4「メカ本田」を2026年12月17日に配信すると発表した。ハードロック/ヘヴィメタルバンド「聖飢魔II」が書き下ろしたテーマソング「押忍-Os-」もゲーム内に実装される。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T10:53:37+09:00"
-  },
-  {
-   "id": "d4f2d67dc3dce64f",
-   "url": "https://www.4gamer.net/games/010/G101004/20261207047/",
-   "title": "棒術は右スティックで，回復は敵の捕食で。シンガポールのSoft Sourceが夜市の屋台風ブースに並べた，東南アジア発のアクション3作［G-EIGHT］",
-   "summary": "シンガポールのパブリッシャSoftSourceは，インディーゲームイベント「G-EIGHT2026」にブースを出していた。並んでいたのは「ZHEN:ShatteredLegacy」「ブラッドブレーカー：魔女の迷宮」「MightyKnightLegacy」の3作で，いずれも東南アジアのスタジオが開発しているPC向けのアクションゲームだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-08T08:00:00+09:00"
   },
   {
    "id": "a6c5f1f726269a38",
@@ -1982,226 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-07T13:32:16+09:00"
-  },
-  {
-   "id": "76a86120cb04d868",
-   "url": "https://automaton-media.com/articles/newsjp/20261207-483133/",
-   "title": "「Steam Nextフェス」中止を受け、ゲーム開発者から悲鳴相次ぐ。計画が狂って被害甚大、“次回”を待つ余裕なんてない",
-   "summary": "多くのインディー作品にとって欠かせない一大イベントとして位置づけられていたこともあり、業界内では悲鳴が飛び交っているようだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261207-483133-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-07T12:28:29+09:00"
-  },
-  {
-   "id": "6f214ecfbf69aaa0",
-   "url": "https://automaton-media.com/articles/newsjp/20261207-483123/",
-   "title": "ほのぼの重機建築サンドボックス『Diggerdale』発表。“掘ったら水が流れ込む”こだわり水流システム採用、家づくりも人助けもゴリゴリの重機におまかせ",
-   "summary": "Zancotti Studiosは12月6日、建築サンドボックスゲーム『Diggerdale』を発表した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261207-483123-header_1.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-07T12:15:29+09:00"
-  },
-  {
-   "id": "1b6a048afe8ebc44",
-   "url": "https://automaton-media.com/articles/reportjp/hna-20261204-482452/",
-   "title": "ホヨバ新作、アニマと冒険するRPG『崩壊：ネクサスアニマ』は、暴力沙汰も悪事も金儲けも「アニマ」頼み。大いなる力をしょうもないことに使える、自由な大都会共存生活",
-   "summary": "HoYoverse最新作『崩壊：ネクサスアニマ』のファイナルβテストレポートをお届けする。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/hna-20261204-482452-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-07T12:00:10+09:00"
-  },
-  {
-   "id": "df0fe4207e3acd98",
-   "url": "https://automaton-media.com/articles/newsjp/20261207-483117/",
-   "title": "「『The Elder Scrolls VI: Sentinel』発売まで生きられないかも」と吐露した難病のファンを、ベセスダが“特別先行プレイ”に招待。プレイ時間まで大幅延長サービス、夢の100分間",
-   "summary": "ある難病を抱えるRedditユーザーが「『TES6』をプレイできないまま死ぬのが怖い」と投稿したところ、Bethesdaの目に留まり、先行プレイする機会を得たことが注目を集めている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261207-483117-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-07T11:00:18+09:00"
-  },
-  {
-   "id": "ec6d8d4cfdf3b557",
-   "url": "https://automaton-media.com/articles/newsjp/20261207-483109/",
-   "title": "『ファイアーエムブレム 万紫千紅』無料大型アプデ12月16日に配信へ。新たな仲間「アンナ」や、“因果の欠片3000個も新規配布”などいろいろ",
-   "summary": "『ファイアーエムブレム 万紫千紅』にて無料アップデートVer.1.2.0が予定されており、新たな仲間「アンナ」など複数の新要素の実装や、調整がおこなわれる。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261207-483109-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-07T10:31:54+09:00"
-  },
-  {
-   "id": "bc483cc3ed5071be",
-   "url": "https://automaton-media.com/articles/now-gaming/20261206-483087/",
-   "title": "『Slay the Spire 2』新モード/キャラ導入でまた新しい味がして楽しい。『Pokémon Champions』の調整の妙に唸る。ソリティアローグライク『solitaire(ish)』は中毒性あり。今週のゲーミング",
-   "summary": "Now Gamingは毎週日曜日、各ライターがその週にプレイしたゲームについて、ゆるく書きちらすコーナーです。573回目です。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483087-006.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-06T19:27:38+09:00"
-  },
-  {
-   "id": "20fd2458ff3e17dd",
-   "url": "https://automaton-media.com/articles/newsjp/20261206-483095/",
-   "title": "『シャドウバース ワールズビヨンド』にて“開発中のカードゲームAI”を使ったプレイヤーがレート1位を次々獲得。「AI利用の是非」で大騒動に、公式も対応を協議中",
-   "summary": "『シャドウバース ワールズビヨンド』について、Aiを利用したプレイヤーが次々と1位を獲得。AI利用の是非が物議を醸しており、Cygamesは対応の協議をおこなうとした。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483095-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-06T19:00:47+09:00"
-  },
-  {
-   "id": "7f44e39d08e5dea6",
-   "url": "https://automaton-media.com/articles/reportjp/20261206-483076/",
-   "title": "着せ替えRPG『シャイニングニキ』にて無料でもらえる「誕生日記念ドレス」が豪華、グラフィック進化アプデの恩恵たっぷり。ゲーム内でも“リアル”でもニキをお祝いしてきた",
-   "summary": "基本プレイ無料着せ替えゲーム『シャイニングニキ』の新イベント「出発！折り紙王国」をひと足早くプレイしてきた。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483076-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-06T17:48:56+09:00"
-  },
-  {
-   "id": "0372e551df48b35e",
-   "url": "https://automaton-media.com/articles/newsjp/20261206-483065/",
-   "title": "『鳴潮』開発元の新作『バーン・ノア・ブレイズ』発表。『星のカービィ ワールドビヨンド』は来年3月4日発売。今週の見逃せないゲーム記事7選",
-   "summary": "今週のAUTOMATONにて反響の大きかったゲーム紹介系記事を中心に、7本の記事をピックアップ。今週は『バーン・ノア・ブレイズ』のほか、『ゴールデンレトリバーと過ごす日々』などが話題となった。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483056-header-1.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-06T17:04:34+09:00"
-  },
-  {
-   "id": "e7075a89b15ed733",
-   "url": "https://automaton-media.com/articles/newsjp/20261206-483056/",
-   "title": "人気コロニー運営シム『RimWorld』に“マルウェア入りMod”が乱造中との報告寄せられる。「Mod再アップロード」に見せかけた偽物悪質Mod、今一度確認を",
-   "summary": "『RimWorld』にて、マルウェアが仕込まれたModがSteamワークショップに投稿されているとの報告が寄せられている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483056-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-06T15:42:27+09:00"
-  },
-  {
-   "id": "c3953fc1f84904db",
-   "url": "https://automaton-media.com/articles/special-column/20261206-483049/",
-   "title": "エンディングは謎解きの始まり。世界の真相を読み解くための考察が止まらないビジュアルノベル『MYTH-ミス-』を今こそ遊んでみよう",
-   "summary": "『MYTH-ミス-』は猟奇的な描写や複雑な物語が特徴となっている。そうして描かれるエピソードから、どのように解釈し、考察していくのかといった部分が楽しく、本作の醍醐味といえる。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483049-image1.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-06T14:43:45+09:00"
-  },
-  {
-   "id": "b9264532e45d0138",
-   "url": "https://automaton-media.com/articles/newsjp/20261206-483042/",
-   "title": "羊たくさん牧場づくりシム『子羊の谷 のんびり牧場』来年2月5日配信へ。羊たちのお世話をしながら、世界で一つの「理想郷」づくり",
-   "summary": "Redknot Gamesは12月6日、『子羊の谷 のんびり牧場』を2027年2月5日に配信すると発表した。本作は羊の群れの世話をしながら、彼らのための牧場を作るシミュレーションゲームだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483042-header.jpeg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-06T13:21:09+09:00"
-  },
-  {
-   "id": "fa4b04da4715bb79",
-   "url": "https://automaton-media.com/articles/newsjp/20261206-483034/",
-   "title": "『バイオハザード RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
-   "summary": "本稿ではSteamにてこの1週間でセールが開始されたタイトルのうち、特に割引率の高いゲームに焦点を当てて紹介する。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483034-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-06T12:25:18+09:00"
-  },
-  {
-   "id": "deac8ab1c80a6ea6",
-   "url": "https://automaton-media.com/articles/newsjp/20261206-483029/",
-   "title": "精霊使役お宿経営シム『Mononoke Inn』発表。小さいお手伝いさんをたくさん従え料理や掃除に「おもてなし」もお願い、寂れた旅館を蘇らせる",
-   "summary": "No More Robotsは12月6日、Teenage Astronautsが手がける『Mononoke Inn』を発表した。本作は精霊を従え、「もののけ旅館」なる宿を経営するシミュレーションRPGだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483029-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-06T11:21:08+09:00"
-  },
-  {
-   "id": "62de65295e761f3e",
-   "url": "https://automaton-media.com/articles/newsjp/20261205-483021/",
-   "title": "注目の探偵オープンワールド『白銀の城』、限定ガチャの“天井”は100回。「コナン・ドイル財団」とのコラボなどいろいろ発表された、リリース直前特別番組まとめ",
-   "summary": "Elementaは12月5日、『白銀の城』のリリース直前特別番組を配信した。さまざまな新情報が明かされている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-483021-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-05T21:30:08+09:00"
-  },
-  {
-   "id": "e30e2c049296549f",
-   "url": "https://automaton-media.com/articles/newsjp/20261205-482990/",
-   "title": "最大4人協力・重機サンドボックス『Dirt Town』、「重機がリアルだしどこでも掘れる」とかなり盛況。ショベルカー・ダンプカーなど躍動のリアル土いじり、今後は“雪”マップも登場予定",
-   "summary": "Skyturnsは12月4日、『Dirt Town』の早期アクセス配信を開始した。さっそく多くのプレイヤーを集める盛況となっている、",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-482990-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-05T18:49:52+09:00"
-  },
-  {
-   "id": "6efb7e29ca2ee5fe",
-   "url": "https://automaton-media.com/articles/newsjp/20261205-483007/",
-   "title": "フリュー新作『アスターコード』城所P、ユーザー質問にとにかく答えまくる企画を実施。想定プレイ時間やイージーモードの有無、“でもフリューだしな”の声にも率直回答",
-   "summary": "フリューは12月2日、現在開発中の『アスターコード／ASTERCORD』について質問を募集し、プロデューサーの城所凱氏が直接答える企画を実施した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-483007-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-05T18:03:30+09:00"
-  },
-  {
-   "id": "f3c11639ab89fe40",
-   "url": "https://automaton-media.com/articles/newsjp/thief-reign-of-ash-20261205-482995/",
-   "title": "名作FPS『Thief』スピンオフ・デッキ構築ステルスゲーム『Thief: Reign of Ash』発表。『Thief』オリジナルクリエイターによる、異色のシリーズ新作",
-   "summary": "Waves All Dayは12月4日、『Thief: Reign of Ash』を発表した。本作はステルスFPS『Thief』シリーズの新作スピンオフとなる、デッキ構築ステルスゲームだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/thief-reign-of-ash-20261205-482995-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-05T17:01:11+09:00"
-  },
-  {
-   "id": "6ec28ad67ccedcd4",
-   "url": "https://automaton-media.com/articles/newsjp/20261205-482984/",
-   "title": "『GTA6』の無許可PC版移植作業を手がけていた人物、「逮捕された」との報告。原因は著作権違反……ではなく、「Claudeトークンの不正利用」​",
-   "summary": "12月3日、『グランド・セフト・オートVI（GTA6）』の非公式PC向け移植プロジェクトを手がけていた人物より、開発終了が発表された。しかし開発中止の理由は、Rockstar Gamesからの要請ではなかったようだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-05T15:15:47+09:00"
-  },
-  {
-   "id": "1ea4327dd5461a1d",
-   "url": "https://automaton-media.com/articles/newsjp/20261205-482976/",
-   "title": "「遊んだゲームから年齢を当てる」診断サイトが登場ですぐさま話題。懐かしの名作を選ぶだけ、SNSで「当たった」「外れた」の大盛り上がり",
-   "summary": "GamerBioが、ユーザーのゲーム年齢を判定するサービスを公開した。SNSで広く話題を集めている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-482976-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-05T13:37:05+09:00"
   }
  ]
 }
