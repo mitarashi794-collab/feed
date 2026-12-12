@@ -1,8 +1,107 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T14:56:05+09:00",
+ "generated_at": "2026-12-13T07:22:31+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "c8b0809dfe466b37",
+   "url": "https://automaton-media.com/articles/newsjp/20261213-484705/",
+   "title": "歴史SLG『三國志15』発表。コーエーテクモの人気シリーズ、6年ぶりの完全新作",
+   "summary": "コーエーテクモゲームスは12月12日、『三國志15』を発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261213-484705-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-13T00:57:48+09:00"
+  },
+  {
+   "id": "53b11ae74274d966",
+   "url": "https://www.4gamer.net/games/056/G105640/20261212012/",
+   "title": "CBTで見えてきた「ドラゴンクエストRPG 魔界樹と導かれし島」の王道感。スマホで“ドラクエらしさ”を目指した，そのシステムの数々を紹介［プレイレポ］",
+   "summary": "2027年リリース予定のスマホ向けRPG「ドラゴンクエストRPG 魔界樹と導かれし島」のクローズドβテストが12月8日にスタートした。シリーズの原点であるRPGとしての楽しさを追求した本作のプレイフィールをレポートする。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-12T19:00:53+09:00"
+  },
+  {
+   "id": "c838f812cb12fba1",
+   "url": "https://www.4gamer.net/games/266/G026651/20261211002/",
+   "title": "FGO×リアル脱出ゲーム「謎特異点 FINAL 無間冤罪地獄からの脱出」体験レポート。リアルキャストのモリアーティと共に，いざゴージャスな特異点攻略へ",
+   "summary": "謎解きゲーム大手のSCRAPが手がけるリアル脱出ゲーム「Fate/GrandOrder×リアル脱出ゲーム『謎特異点FINAL無間冤罪地獄からの脱出』」の東京公演が，2026年12月10日，東京・渋谷のリアル脱出ゲーム原宿店でスタートした。本稿では，本公演に先駆けて行われた関係者向け試遊会の模様をレポートする。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-12T18:52:39+09:00"
+  },
+  {
+   "id": "bc34c2be4ab3dfb0",
+   "url": "https://automaton-media.com/articles/newsjp/20261212-484684/",
+   "title": "高評価電車アクション『電車アタック』開発元、現時点では「続編の構想なし」。まだやりたいことが山積みなので、来年初頭からさっそく大型アプデ配信予定",
+   "summary": "人気を博している『電車アタック』について、開発チームは同作のアップデートに注力しており、現時点では続編の計画はないという。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261212-484684-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-12T18:19:15+09:00"
+  },
+  {
+   "id": "13a8bb05ef7ae33f",
+   "url": "https://www.4gamer.net/games/038/G003821/20261212008/",
+   "title": "週刊Steam広場 第183号：「Path of Exile 2」が正式リリース。「Guns of Eschaton」が発売に",
+   "summary": "今週発売されたSteamの注目タイトルやセール情報をお届けする「週刊Steam広場」。今週は，バージョン1.0の配信とともに基本プレイ無料で遊べるようになった「PathofExile2」や，19世紀のアメリカ西部を舞台とするソウルライクシューター「GunsofEschaton」がリリースされた。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-12T18:00:00+09:00"
+  },
+  {
+   "id": "bd7a92b2e6c61a61",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484499/",
+   "title": "『ポケモン』の対戦AIを“予測上手”に改良したら、「逆に勝率が落ちた」研究事例。機械学習は活かし方も肝心そう",
+   "summary": "単体のテストで成績の良い機械学習モデルをAIに組み込んでも、実際の対戦勝率は上がらず、むしろ大きく弱くなる場合もあるようだ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484499-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-12T17:37:11+09:00"
+  },
+  {
+   "id": "20bfe16fa61ae547",
+   "url": "https://automaton-media.com/articles/newsjp/20261212-484683/",
+   "title": "PCゲーム販売サイト「GOG.com」日本円での価格表示に正式対応。“往年の人気作復刻”も押し出す老舗サイトがより利用しやすく",
+   "summary": "PCゲーム販売サイトのGOG.comは12月11日、日本円での価格表示に対応したと発表した。日本円価格はSteam版とほぼ同一となっている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261212-484683-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-12T16:20:40+09:00"
+  },
+  {
+   "id": "9761932a57fc55ad",
+   "url": "https://automaton-media.com/articles/newsjp/20261212-484676/",
+   "title": "イケメン悪魔調教ゲーム『Obey Me! Sinner’s Choice: Mammon』発表、2027年夏リリースへ。『Obey Me!』新シリーズ第二弾は、“強欲の悪魔”マモンとの欲望の物語",
+   "summary": "NTTソルマーレとグッドスマイルカンパニーは12月12日、『Obey Me! Sinner's Choice: Mammon』を2027年夏頃にリリースすると発表した。本作は『Obey Me! Sinner's Choice』シリーズ第二弾となる、ビジュアルノベルゲームだ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261212-484676-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-12T15:28:34+09:00"
+  },
+  {
+   "id": "037bd855c8163d00",
+   "url": "https://automaton-media.com/articles/newsjp/20261212-484669/",
+   "title": "注目の歴史4Xストラテジー『HUMANKIND 2』来年3月16日早期アクセス開始へ。気候変動で「バイオームも変化」、時代に適応しつつ文明を発展",
+   "summary": "Amplitude Studiosは12月11日、『HUMANKIND 2』の早期アクセス配信を来年3月16日に開始すると発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261212-484669-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-12T15:01:39+09:00"
+  },
   {
    "id": "d1d7e6a7cf5dff9f",
    "url": "https://automaton-media.com/articles/newsjp/20261212-484661/",
@@ -70,10 +169,10 @@
    "published": "2026-12-12T12:07:02+09:00"
   },
   {
-   "id": "1b36561953949d93",
-   "url": "https://www.4gamer.net/games/991/G999106/20261212005/",
-   "title": "「MOTHER」の世界をさまざまな形で楽しもう。渋谷PARCOで「MOTHERのデパート おくじょうの遊び場」が期間限定でオープン",
-   "summary": "ほぼ日は2026年12月12日，渋谷PARCOにて期間限定ショップ「MOTHERのデパートおくじょうの遊び場」と「MOTHERのおみせ。」をオープンした。ネスたちに倒されるというユニークなフォトスポットや「クラーケンのスープ」など，さまざまな形で「MOTHER」の世界を楽しめる会場の様子をお届けする。",
+   "id": "d3c7f2da04477299",
+   "url": "https://www.4gamer.net/games/394/G039457/20261209001/",
+   "title": "「Sky 星を紡ぐ子どもたち」の美しい世界は，どのような発想から生まれるのか。コンセプトアーティストに学ぶアイデアの広げ方とデザインの手法",
+   "summary": "thatgamecompanyは2026年12月1日，学校法人岩崎学園横浜デジタルアーツ専門学校で，「Sky星を紡ぐ子どもたち」のコンセプトアーティストを務める藤原未歩氏による特別講義を行った。藤原氏自身の経歴やコンセプトアートの制作過程，4つのアイデア発想法などが紹介された講義の模様をお届けしよう。",
    "thumbnail": "",
    "source": "4Gamer.net",
    "source_id": "4gamer",
@@ -81,10 +180,10 @@
    "published": "2026-12-12T12:00:00+09:00"
   },
   {
-   "id": "d3c7f2da04477299",
-   "url": "https://www.4gamer.net/games/394/G039457/20261209001/",
-   "title": "「Sky 星を紡ぐ子どもたち」の美しい世界は，どのような発想から生まれるのか。コンセプトアーティストに学ぶアイデアの広げ方とデザインの手法",
-   "summary": "thatgamecompanyは2026年12月1日，学校法人岩崎学園横浜デジタルアーツ専門学校で，「Sky星を紡ぐ子どもたち」のコンセプトアーティストを務める藤原未歩氏による特別講義を行った。藤原氏自身の経歴やコンセプトアートの制作過程，4つのアイデア発想法などが紹介された講義の模様をお届けしよう。",
+   "id": "1b36561953949d93",
+   "url": "https://www.4gamer.net/games/991/G999106/20261212005/",
+   "title": "「MOTHER」の世界をさまざまな形で楽しもう。渋谷PARCOで「MOTHERのデパート おくじょうの遊び場」が期間限定でオープン",
+   "summary": "ほぼ日は2026年12月12日，渋谷PARCOにて期間限定ショップ「MOTHERのデパートおくじょうの遊び場」と「MOTHERのおみせ。」をオープンした。ネスたちに倒されるというユニークなフォトスポットや「クラーケンのスープ」など，さまざまな形で「MOTHER」の世界を楽しめる会場の様子をお届けする。",
    "thumbnail": "",
    "source": "4Gamer.net",
    "source_id": "4gamer",
@@ -1764,39 +1863,6 @@
    "published": "2026-12-09T18:56:02+09:00"
   },
   {
-   "id": "da602b340fef85fb",
-   "url": "https://www.4gamer.net/games/788/G078817/20261209036/",
-   "title": "「魔法少女ノ魔女裁判」のフィギュア「ねんどろいど 桜羽エマ」，予約受付中。公式ショップの特典は「ヒロの万年筆」と「持ち手」",
-   "summary": "グッドスマイルカンパニーは2026年12月8日，魔法議論×ADVミステリー「魔法少女ノ魔女裁判」のフィギュア「ねんどろいど桜羽エマ」の予約受付を開始した。価格は6900円（税込）。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-09T18:35:41+09:00"
-  },
-  {
-   "id": "2b35bbe7bdde80d3",
-   "url": "https://www.4gamer.net/games/065/G106558/20261209035/",
-   "title": "小さな光を携え，霧に覆われた世界の生き物たちに希望を届けよう。幻想的なアドベンチャー「To Every Creature」の最新映像が公開",
-   "summary": "映像クリエイターのフェデリコ・モレノ・ブレセル氏が開発するPC向けアドベンチャーゲーム「ToEveryCreature」の最新映像が公開された。絵画のような幻想的な世界を舞台に，プレイヤーは不思議な杖を手にした孤独な旅人となり，霧に覆われた世界を探索して，生き物たちに光を届けていく。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-09T18:30:01+09:00"
-  },
-  {
-   "id": "62cf4f2f3ba73838",
-   "url": "https://www.4gamer.net/games/065/G106507/20261209031/",
-   "title": "ミニゲーム集「ケロロ軍曹☆ハチャメチャTVショー」，PC/Switch向けに本日発売。ケロロ小隊の5人が，賞金獲得を目指して全450ステージに挑む",
-   "summary": "RENGAMEは本日，新作タイトル「ケロロ軍曹☆ハチャメチャTVショー〜賞金ゲット大作戦であります！〜」（PC/Switch）を発売した。本作は，TVアニメ「ケロロ軍曹☆」を題材にしたミニゲーム集だ。賞金の懸かったテレビ番組を舞台に，ケロロ小隊の5人が全450ステージのミニゲームに挑む。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-09T18:29:39+09:00"
-  },
-  {
    "id": "d0cca57de6560f62",
    "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
    "title": "ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」で自動プレイ。10秒で約39時間分遊び倒す、超高速人外デバッグ",
@@ -2136,72 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-08T11:55:16+09:00"
-  },
-  {
-   "id": "07c89446f3bd9c0f",
-   "url": "https://automaton-media.com/articles/newsjp/20261208-483280/",
-   "title": "Ubisoft『レイマン』最新作にて、開発スタッフの“隠し会社批判メッセージ”が見つかる。「AI推進」「リモートワーク廃止」に恨み節炸裂、とんだ置き土産",
-   "summary": "『レイマン レジェンド リトールド』の中にAIの推進やリモートワークの廃止といったUbisoftの取り組みを批判する隠しメッセージが含まれていたことが発見され、注目を集めている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261208-483280-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-08T11:24:59+09:00"
-  },
-  {
-   "id": "b4191e36705c0a07",
-   "url": "https://automaton-media.com/articles/newsjp/20261208-483273/",
-   "title": "注目の大都市オープンワールド『無限大ANANTA』、カンフー・麻雀・治安最悪街歩きなど情報量多すぎ新映像公開。遊び大量自由生活、来年1月15日いよいよ始動へ",
-   "summary": "NetEase Gamesは12月8日、基本プレイ無料オープンワールドRPG『無限大ANANTA』の「ゲーム紹介トレーラー」を公開した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261208-483273-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-08T11:08:22+09:00"
-  },
-  {
-   "id": "a6c5f1f726269a38",
-   "url": "https://automaton-media.com/articles/newsjp/20261207-483249/",
-   "title": "『ウマ娘』『グラブル』『プリコネ』など、Cygames主要タイトルで異例の一斉緊急メンテナンス。外部企業が管理するサーバーへの不正アクセスを受けて",
-   "summary": "『ウマ娘 プリティーダービー』『グランブルーファンタジー』『プリンセスコネクト！Re:Dive』『アイドルマスター シンデレラガールズ スターライトステージ』『神撃のバハムート』にて緊急メンテナンスが実施中。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261207-483249-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-07T21:30:45+09:00"
-  },
-  {
-   "id": "c1d65a973193f668",
-   "url": "https://automaton-media.com/articles/newsjp/20261207-483242/",
-   "title": "高難度「落下」アクション『崩落の国』アプデで“なかなか止まれない”もどかしさがグッと緩和。「つぼみ」を投げる方向もわかりやすく",
-   "summary": "CygamesEdgeは12月7日、崩落アクションアドベンチャーゲーム『崩落の国』の1.0.2アップデートを配信した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261207-483242-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-07T20:18:10+09:00"
-  },
-  {
-   "id": "4060745995580846",
-   "url": "https://automaton-media.com/articles/newsjp/20261207-483236/",
-   "title": "今年のコンソール市場は「買い切りゲームが売れまくり、課金売上はごっそり減少」との予測。ライブサービスゲームの“稼ぎ方”にも変化の兆し",
-   "summary": "2026年のコンソールゲーム市場は、買い切りゲームの売上が24％増となる一方で、ゲーム内の課金収益は15.4％減と大幅に縮小する見込みだという。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261207-483236-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-07T19:41:46+09:00"
-  },
-  {
-   "id": "ff2ab69e17878e72",
-   "url": "https://automaton-media.com/articles/reportjp/ragn-20261207-483221/",
-   "title": "基本プレイ無料『ラグナロク：アドベンチャーズ』試遊感想。戦闘も育成もかなり“楽”、成長を眺める楽しさに浸る放置RPG",
-   "summary": "今回、弊誌は『ラグアド』を先行プレイする機会を得た。遊んでまず感じたのは、とにかく「楽」だということ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261207-483221-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-07T19:15:00+09:00"
   }
  ]
 }
