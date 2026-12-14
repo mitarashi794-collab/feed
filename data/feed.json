@@ -1,8 +1,118 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T19:01:34+09:00",
+ "generated_at": "2026-12-14T10:58:53+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "0fa46674144d9c26",
+   "url": "https://automaton-media.com/articles/newsjp/20261214-484813/",
+   "title": "『Escape from Tarkov』突如メンテナンス入り、そのまま“再開時期未定”に。原因は不明、新シーズン開始直前に異変",
+   "summary": "Battlestate Gamesは12月14日、『Escape from Tarkov』のサーバーメンテナンスを開始した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261214-484813-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-14T10:41:29+09:00"
+  },
+  {
+   "id": "9c631a6d22ca6260",
+   "url": "https://www.4gamer.net/games/991/G999103/20261130016/",
+   "title": "「ゴールデンカムイ ヒグマのスープ」先行体験。原作ファンだからこそ遠回りしてしまう？ あの名場面や“迷”場面の数々が水平思考クイズに",
+   "summary": "原作ファンだからこそ，ひっかけにはまる？ 「ゴールデンカムイ」の名場面や珍場面が水平思考クイズになったナゾトキカードゲーム「ゴールデンカムイヒグマのスープ」を先行体験したところ，原作を知っている人も知らない人も，それぞれの知識や着眼点を生かして楽しめるゲームだった。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-14T10:00:00+09:00"
+  },
+  {
+   "id": "99da335fbecb5f4c",
+   "url": "https://www.4gamer.net/games/954/G095479/20261213005/",
+   "title": "【今週のモチベ】「白銀の城」が正式リリースされる 2026年12月14日〜12月20日",
+   "summary": "「え？あれって今週発売だったの!?」となりがちな人のための週刊連載「今週のモチベ」。今週は，ヴィクトリア朝をモチーフにした幻想都市「シルバニア」を舞台とする，オープンワールドアクションRPG「白銀の城」の正式サービスがスタートする。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-14T08:00:00+09:00"
+  },
+  {
+   "id": "fb99aaa596d89eac",
+   "url": "https://www.4gamer.net/games/780/G078042/20261210020/",
+   "title": "「日本のユーザーの皆さん，とても会いたいです」――「Vindictus: Defying Fate」のオ・ドンソク氏に聞く，「マビノギ英雄伝」から守ったものと捨てたもの。そして日本のプレイヤーに伝えたいこと［インタビュー］",
+   "summary": "2018年に惜しまれつつ，日本でのサービスを終了した「マビノギ英雄伝」が，ついに帰ってくる。しかも「新作」で！ だいぶ情報が出揃いつつあるこの状況で，「マビノギ英雄伝の主」に，新作にかける想いを聞いてみよう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-14T07:30:00+09:00"
+  },
+  {
+   "id": "4a622134e5743b33",
+   "url": "https://www.4gamer.net/games/040/G004099/20261213007/",
+   "title": "4Gamerの1週間を振り返る「Weekly 4Gamer」，2026年12月7日〜12月13日",
+   "summary": "2026年12月7日〜12月13日，4Gamerに掲載された記事は344本でした。1年の掉尾を飾るゲームイベント「TheGameAwards2026」が開催され，「グランド・セフト・オートVI」が圧勝したりしました。多数の関連記事を掲載した4Gamerと世界のゲーム業界の1週間を振り返りましょう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-14T07:00:00+09:00"
+  },
+  {
+   "id": "083d153ff764bbbe",
+   "url": "https://www.4gamer.net/games/036/G003691/20261211102/",
+   "title": "Access Accepted第882回：AIによる模倣作品の台頭で変わるゲームの売り込み方",
+   "summary": "AIを使った「グランド・セフト・オートVI」の非公式PC移植が相次いでいる。インディーゲームの開発現場でも，模倣作品の登場を懸念して体験版の一般公開を見送る動きが出ている。従来のプロモーション手法が揺らぐなか，ゲーム開発者はどのようにして作品の魅力をプレイヤーに届けていくべきなのだろうか。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-14T07:00:00+09:00"
+  },
+  {
+   "id": "4f024ccbe4d6ea7c",
+   "url": "https://www.4gamer.net/games/066/G106608/20261211087/",
+   "title": "料理を盛り付け，器を選んで食卓を彩ろう。「Food Stylist - デザインゲーム+」（今日から始めろApple Arcade #92）",
+   "summary": "毎月4の付く日（4日，14日，24日）に掲載する連載「今日から始めろAppleArcade」では，「AppleArcade」で配信中の200タイトル以上のゲームのなかから毎回1本をチョイスし，オススメポイントを紹介していく。第92回では，「FoodStylist-デザインゲーム+」を紹介する。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-14T07:00:00+09:00"
+  },
+  {
+   "id": "d0a31f433487cad7",
+   "url": "https://www.4gamer.net/games/133/G013304/20261213008/",
+   "title": "「モンスター・コレクションLCG」，クラファン支援総額が5000万円を突破。オンライン対戦に使える全655枚のカード画像を支援者全員に配布へ",
+   "summary": "グループSNEは本日（2026年12月13日），「モンスター・コレクションLCG」のクラウドファンディング支援総額が5000万円を突破したと発表した。市販用セット全655枚のカード画像が支援者全員に配布される。オンラインセッションツールに画像を読み込めば，実物のカードがなくても対戦できる。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-13T21:39:20+09:00"
+  },
+  {
+   "id": "733eea9c789d9ab5",
+   "url": "https://automaton-media.com/articles/newsjp/20261213-484795/",
+   "title": "『Fate/Grand Order（FGO）』今年のクリスマスイベント発表、12月17日開催へ。“天草四郎サンタ”配布、ジャンヌ･ダルク･オルタ･サンタが星5で登場",
+   "summary": "『Fate/Grand Order（FGO）』2026年のクリスマスイベント「清麗の夜は仄かな淡雪のようで」が12月17日18時より開催予定。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261213-484795-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-13T21:21:59+09:00"
+  },
+  {
+   "id": "b736f80bd80f5939",
+   "url": "https://automaton-media.com/articles/now-gaming/20261213-484751/",
+   "title": "『モンスターハンターワイルズ：アセンダンス』のブーストブレイサーは意外とややこしくない。大型拡張到来の『Caves of Qud』は“理不尽”もたまらない。今週のゲーミング",
+   "summary": "Now Gamingは毎週日曜日、各ライターがその週にプレイしたゲームについて、ゆるく書きちらすコーナーです。574回目です。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261213-484751-005.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-13T19:20:43+09:00"
+  },
   {
    "id": "d93be2931d1588c7",
    "url": "https://automaton-media.com/articles/newsjp/20261213-484766/",
@@ -1830,39 +1940,6 @@
    "published": "2026-12-09T21:19:37+09:00"
   },
   {
-   "id": "5afc703f7cf6a49e",
-   "url": "https://www.4gamer.net/games/985/G098506/20261209040/",
-   "title": "大乱戦マルチプレイゴルフゲーム「Super Battle Golf」，大型無料アップデート「マグマ王国」の配信を開始",
-   "summary": "デベロッパのBrimstoneとパブリッシャのOroInteractiveは本日（2026年12月9日），PCゲーム「SuperBattleGolf」の大型無料アップデート「マグマ王国」の配信を開始した。新エリア「マグマ王国」が登場したことに加え，最高難度となる18のホールや3つのアイテム，新衣装も追加されている。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-09T20:58:23+09:00"
-  },
-  {
-   "id": "5447cf1ce0bd0bdd",
-   "url": "https://www.4gamer.net/games/949/G094947/20261209052/",
-   "title": "4対1の非対称マルチプレイホラー「かくれ鬼: Hide-and-Seek Horror」，エースコックとコラボ決定。スーパーカップやコラボスキンが登場",
-   "summary": "FORCESは本日，2027年1月28日に発売予定の非対称マルチプレイホラーゲーム「かくれ鬼:Hide-and-SeekHorror」で，エースコックとのコラボを実施すると発表した。発売日からゲーム内に同社の商品や，それをモチーフにしたスキンが登場する。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-09T20:46:44+09:00"
-  },
-  {
-   "id": "bc3b878e9ec373a5",
-   "url": "https://www.4gamer.net/games/065/G106565/20261209049/",
-   "title": "コンテナや箱をバールなどで開けまくる「What's in the box?」，デモ版をSteamで公開。お金を稼いで，ツールなどをアップグレード",
-   "summary": "Poldenpublishingは本日，PALINIが開発しているPC用ソフト「What'sinthebox?」のデモ版をSteamで公開した。本作は，コンテナや箱に隠された鍵を見つけ，扉を開けるゲームだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-09T20:40:54+09:00"
-  },
-  {
    "id": "55588480fd5c999c",
    "url": "https://automaton-media.com/articles/newsjp/20261209-483703/",
    "title": "『シャドウバース ワールズビヨンド』公式、対戦中のAI利用は禁止と明言。“AIに相談しながらプレイ”もダメ、対策の難しさからオンライン大会の存続も不透明に",
@@ -1874,39 +1951,6 @@
    "published": "2026-12-09T20:31:40+09:00"
   },
   {
-   "id": "aff6dd08df83b000",
-   "url": "https://www.4gamer.net/games/999/G999901/20261209050/",
-   "title": "ルーカスアーツ風のADVを作れるゲームエンジン「TyCAPGE」が無料公開。制作したゲームはブラウザで動作し，商用利用も可能",
-   "summary": "ルーカスアーツ風のポイント＆クリック型アドベンチャーゲームを作れるオープンソースのエンジン「TyCAPGE」が無料公開された。制作したゲームはPCやスマートフォンのブラウザで動作する。AIアシスタントを使ったゲーム制作のプロンプトガイドも付属している。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-09T20:21:34+09:00"
-  },
-  {
-   "id": "22ad640826638433",
-   "url": "https://www.4gamer.net/games/065/G106561/20261209045/",
-   "title": "ストッキングのしわや透け具合，伸縮，破れ方まで再現。生地の質感表現にこだわったシミュレータ「Hosiery Simulator」，Steamストアページを公開",
-   "summary": "ASAPStudioは本日，PC向け新作「HosierySimulator」を発表した。本作は，ストッキングの生地の質感表現にこだわったシミュレーションゲームだ。織り方や厚さによる質感の違いに加え，生地のシワや透け具合，伸縮，破れ方まで再現している。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-09T20:16:28+09:00"
-  },
-  {
-   "id": "c190f8a74f0f8bec",
-   "url": "https://www.4gamer.net/games/065/G106562/20261209048/",
-   "title": "1984年のアルゼンチンを舞台にしたステルスホラー「Nacidos del Caos: Genesis」が発表。闇に潜む脅威の正体を探れ",
-   "summary": "アルゼンチンのSouthHorseEstudioは，同スタジオのデビュー作となるステルスホラー「NacidosdelCaos:Genesis」を発表し，公式トレイラーを公開した。1984年のアルゼンチン北西部，トゥクマンを舞台に，不穏な世界を探索しながら闇に潜む脅威と対峙していく。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-09T19:52:46+09:00"
-  },
-  {
    "id": "439eb9867a99f401",
    "url": "https://automaton-media.com/articles/newsjp/20261209-483695/",
    "title": "『勝利の女神：NIKKE』とスポーツ大手「NIKE」、米国で商標争いをしていた。NIKKEvsNIKE",
@@ -1916,17 +1960,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-09T19:45:36+09:00"
-  },
-  {
-   "id": "2d4c4a4f7c7ec55e",
-   "url": "https://www.4gamer.net/games/402/G040221/20261209047/",
-   "title": "「サカつくRTW」，新旧スーパースターが登場する「GOLDEN PRIZE SCOUT」を開催",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-09T19:41:11+09:00"
   },
   {
    "id": "c89488dfbcb60c0a",
@@ -2169,39 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-08T18:33:42+09:00"
-  },
-  {
-   "id": "e39991f108249881",
-   "url": "https://automaton-media.com/articles/newsjp/20261208-483315/",
-   "title": "Switch版が出る『アルタ』は”ケモミミ愛”を呼び覚ます魔のゲーム。もふもふ怪力羊に凛々しい天然カンガルー騎士、未知のフェチに目覚めるパン屋アクション",
-   "summary": "『Aeruta（アルタ）』のNintendo Switch/PS5/PS4用ダウンロード版が12月10日に配信開始予定だ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261208-483315-aeruta-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-08T18:00:00+09:00"
-  },
-  {
-   "id": "f07568003969f847",
-   "url": "https://automaton-media.com/articles/newsjp/20261208-483387/",
-   "title": "『AIR』『CLANNAD』などを手がけたKeyの麻枝准氏が逝去。咽頭がん療養のなかで",
-   "summary": "ビジュアルアーツは12月8日、Keyに所属するクリエイターの麻枝准氏が11月28日に逝去していたことを発表した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261208-483387-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-08T17:19:08+09:00"
-  },
-  {
-   "id": "195ee0cc6c3eafc0",
-   "url": "https://automaton-media.com/articles/newsjp/20261208-483376/",
-   "title": "“知られざるゲーム業界の大手企業”Solutions 2 GOが、本気で日本に進出するらしい。『ARK』『007 ファースト・ライト』などを届ける「世界最大級の流通会社」、アジア支社設立の狙いを訊いた",
-   "summary": "カナダに拠点を置く大手ゲーム流通会社Solutions 2 GOが、元スパイク・チュンソフトの片方祐介氏を迎えて日本にアジア支社を設立する。同社の共同創設者らに、アジア進出の狙いや戦略を訊いた。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261208-483376-s2g-interview-01.png",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-08T17:01:59+09:00"
   }
  ]
 }
