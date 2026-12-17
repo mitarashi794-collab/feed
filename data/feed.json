@@ -1,8 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T04:05:25+09:00",
+ "generated_at": "2026-12-18T07:52:02+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "0101b591343fea5c",
+   "url": "https://automaton-media.com/articles/newsjp/20261218-485781/",
+   "title": "「Steamウィンターセール 2026」開幕、厳選おすすめ50作品紹介。『FF7リバース』85％オフ、『エースコンバット8』『Slay the Spire 2』など最安値、90％オフも大量",
+   "summary": "「Steamウィンターセール」が開始された。セール対象作品の中から、50作品をピックアップして紹介しよう。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261218-485781-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-18T06:12:53+09:00"
+  },
   {
    "id": "468166f0c47b075d",
    "url": "https://automaton-media.com/articles/newsjp/20261218-485774/",
@@ -2191,17 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-12T17:37:11+09:00"
-  },
-  {
-   "id": "20bfe16fa61ae547",
-   "url": "https://automaton-media.com/articles/newsjp/20261212-484683/",
-   "title": "PCゲーム販売サイト「GOG.com」日本円での価格表示に正式対応。“往年の人気作復刻”も押し出す老舗サイトがより利用しやすく",
-   "summary": "PCゲーム販売サイトのGOG.comは12月11日、日本円での価格表示に対応したと発表した。日本円価格はSteam版とほぼ同一となっている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261212-484683-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-12T16:20:40+09:00"
   }
  ]
 }
