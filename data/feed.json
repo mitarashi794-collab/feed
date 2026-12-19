@@ -1,8 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T22:19:59+09:00",
+ "generated_at": "2026-12-20T03:31:06+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "0aff7a3222f08181",
+   "url": "https://automaton-media.com/articles/newsjp/20261220-486138/",
+   "title": "SF終末世界ADV『1000xRESIST』24時間限定で無料配布中、Epic Gamesストアにて。「圧倒的に好評」博す作品が貰える",
+   "summary": "Epic Gamesストアにて『1000xRESIST』の無料配布が開始された。12月21日午前1時までの期間限定となる。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261220-486138-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-20T01:00:04+09:00"
+  },
   {
    "id": "63956c4ccb47a944",
    "url": "https://www.4gamer.net/games/519/G051983/20261219012/",
@@ -2191,17 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-15T11:21:48+09:00"
-  },
-  {
-   "id": "7efbd24f9f2baa3e",
-   "url": "https://automaton-media.com/articles/newsjp/20261215-485002/",
-   "title": "“中古20万円級”の希少ゲーム『ミスターナッツ』がSwitchで復活。さらに羽生結弦選手が愛するゲーム『平成 新・鬼ヶ島』など、「スーパーファミコン Nintendo Classics」に4タイトル配信開始",
-   "summary": "任天堂は12月15日、『平成 新・鬼ヶ島 前編』、『平成 新・鬼ヶ島 後編』、『スーパードラッケン』、『ミスターナッツ』の4タイトルを「スーパーファミコン Nintendo Classics」に追加した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261215-485002-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-15T10:42:43+09:00"
   }
  ]
 }
