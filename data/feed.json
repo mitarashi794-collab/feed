@@ -1,8 +1,63 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T15:23:49+09:00",
+ "generated_at": "2026-12-19T22:19:59+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "63956c4ccb47a944",
+   "url": "https://www.4gamer.net/games/519/G051983/20261219012/",
+   "title": "「ブルーアーカイブ -Blue Archive-」，新イベント「ENGAGE! トリニティ・フォレストに潜む謎」が12月23日にスタート",
+   "summary": "Yostarは2026年12月19日，「ブルーアーカイブ-BlueArchive-」の公式生放送を実施し，次回のゲーム内イベント「ENGAGE!トリニティ・フォレストに潜む謎」を2026年12月23日のメンテナンス後に開始すると発表した。これに合わせて，新生徒「マミ」「イクミ」も実装される。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-19T21:32:12+09:00"
+  },
+  {
+   "id": "8381822e26a9e604",
+   "url": "https://automaton-media.com/articles/newsjp/20261219-486120/",
+   "title": "Steamの「実績」機能を生かして“ゲーム改善”につなげた開発者の報告が話題に。「体験版の離脱ポイント特定」など、プレイヤーの行動分析に活用",
+   "summary": "海外のとあるゲーム開発者が、体験版に実績を導入したことでプレイ状況を分析でき、ゲーム改善に役立ったと報告。注目を集めている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/header-5.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-19T18:44:42+09:00"
+  },
+  {
+   "id": "a68e94969fda06a3",
+   "url": "https://automaton-media.com/articles/newsjp/20261219-486107/",
+   "title": "『Noita』の“難問目玉だらけ暗号”が6年越しに解読され大騒ぎ。AIの“最後のひと押し”でようやく解決も、「全部人の手で解き切りたかった」と悔しがる声も",
+   "summary": "『Noita』にて2020年の正式リリース時より存在していた暗号が、ついに解読されたとして話題になっている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261219-486107-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-19T18:02:20+09:00"
+  },
+  {
+   "id": "8fb8b60949a1ca0e",
+   "url": "https://automaton-media.com/articles/newsjp/20261219-486114/",
+   "title": "リリースから早速人気な『白銀の城』、★5恒常キャラを選んで貰えるアイテム配布へ。サービス開始直後の太っ腹対応とともに、今後の“積極的&継続的ブラッシュアップ”も誓う",
+   "summary": "Elementaは12月19日、『白銀の城』にて、★5キャラクターおよび★5モーティヴを選んで入手できるアイテムを配布すると発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/header-4.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-19T17:24:17+09:00"
+  },
+  {
+   "id": "02708ab9f2cebaa1",
+   "url": "https://automaton-media.com/articles/newsjp/20261219-486095/",
+   "title": "『League of Legends（LoL）』で勝敗を“事前情報だけで”AIが予測する研究。「3億試合以上」学習して正解率約61％、なんとも言えない",
+   "summary": "『League of Legends』の勝敗予測を、「ゲームが始まる前の事前情報」だけでAIに予測させる研究がおこなわれたという。正解率は61％ほどで、同様の研究から3％程度向上したとされている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261219-486095-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-19T16:10:07+09:00"
+  },
   {
    "id": "037ea2091cba3be7",
    "url": "https://automaton-media.com/articles/newsjp/20261219-486088/",
@@ -1687,17 +1742,6 @@
    "published": "2026-12-17T12:51:37+09:00"
   },
   {
-   "id": "d56e555e5692c15e",
-   "url": "https://www.4gamer.net/games/759/G075962/20261217010/",
-   "title": "武器の持ち替えで24種類のクラスを切り替えられる「ノー レスト フォー ザ ウィケッド」のオープンβテストが12月18日にスタート",
-   "summary": "MoonStudiosは，ソウルライクなアクションRPG「ノーレストフォーザウィケッド」のオープンβテストを，日本時間の12月18日2：00に開始する。武器の持ち替えで24種類のクラスを切り替え，360種類以上のクラス特性を組み合わせる新システムを体験できる。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-17T12:38:27+09:00"
-  },
-  {
    "id": "4d17425d0010d804",
    "url": "https://automaton-media.com/articles/newsjp/20261217-485463/",
    "title": "『紅の砂漠』開発元の新作オープンワールド『DokeV（ドケビ）』5年ぶりの新映像、いよいよ全貌明らかに。車にスケボーに“傘”で飛行まで、何でもありの大都市フシギ冒険",
@@ -2158,50 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-15T10:42:43+09:00"
-  },
-  {
-   "id": "0fd10d2a38839fa0",
-   "url": "https://automaton-media.com/articles/newsjp/20261215-484987/",
-   "title": "基本プレイ無料『サカつく2026』が12月16日に『サカつく2027』に大進化。弱くても大成長チャンス「超覚醒」に新たなフォメコン登場で、好きな選手でチームを組みやすく",
-   "summary": "セガは12月14日、『プロサッカークラブをつくろう！2026』の公式番組として「サカつくTV #13」を放送した。番組では12月16日に配信予定のVer3.0を中心としたアップデート情報が明らかにされている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261215-484987-00_header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-15T10:24:01+09:00"
-  },
-  {
-   "id": "33bc41c4b404753d",
-   "url": "https://automaton-media.com/articles/newsjp/20261215-484981/",
-   "title": "“丸一日”緊急メンテナンス中だった『Escape from Tarkov』、サービス再開。データはちゃんと無事",
-   "summary": "Battlestate Gamesは12月15日、『Escape from Tarkov』のサーバーメンテナンスが終了したと発表した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261215-484981-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-15T09:57:48+09:00"
-  },
-  {
-   "id": "e24f786225f2e72f",
-   "url": "https://automaton-media.com/articles/newsjp/20261215-484976/",
-   "title": "任天堂、Switch/Switch 2の「粗製乱造ゲーム」締め出しへ。“人気作そっくりゲーム”も対象、ストアから一掃なるか",
-   "summary": "任天堂がNintendo Switch/Nintendo Switch 2のゲーム開発者に向けて、新たなガイドラインを設けたことが報じられている。いわゆるアセットフリップなど、粗製乱造ゲームに対する取り締まりが強化された […]",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2025/05/summer-game-fest-nintendo-20250529-341682-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-15T09:52:59+09:00"
-  },
-  {
-   "id": "7bc5af11ae9f4eb4",
-   "url": "https://automaton-media.com/articles/newsjp/20261214-484963/",
-   "title": "高評価“中二病の深層心理”推理ゲーム『さとり中二病相談室 -第二現実の翻訳者-』正式リリース。イタさの裏には「本音」が隠れる、共感型ミステリー",
-   "summary": "ファインは12月15日、『さとり中二病相談室 -第二現実の翻訳者-』を正式リリースした。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261214-484963-satori-chunibyo-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-15T00:00:06+09:00"
   }
  ]
 }
