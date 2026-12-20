@@ -1,8 +1,30 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T03:32:40+09:00",
+ "generated_at": "2026-12-21T07:30:41+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "a1fbc84231262e94",
+   "url": "https://www.4gamer.net/games/040/G004099/20261220002/",
+   "title": "4Gamerの1週間を振り返る「Weekly 4Gamer」，2026年12月14日〜12月20日",
+   "summary": "2026年12月14日〜12月20日，4Gamerに掲載された記事は276本でした。2026年もそろそろ終わりですが，先週もゲームのレビューやイベントレポートなど，年末おかまいなしで多数の記事を掲載しました。そんな4Gamerと世界のゲーム業界の1週間を振り返ってみましょう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T07:00:00+09:00"
+  },
+  {
+   "id": "2076743174463dc5",
+   "url": "https://www.4gamer.net/games/036/G003691/20261218023/",
+   "title": "Access Accepted第883回：2026年のゲーム産業に見られた3つの矛盾",
+   "summary": "「グランド・セフト・オートVI」が記録的なヒットを飛ばし，ゲーム市場がさらなる成長を遂げた2026年。一方で，華やかな数字の陰では，レイオフやスタジオの閉鎖，プレイヤーのための企業努力が投資家から評価されないといった事態も生じている。2026年のゲーム産業に見られた3つの矛盾を通して，この1年を振り返ってみたい。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T07:00:00+09:00"
+  },
   {
    "id": "f821099a7d9e90c9",
    "url": "https://automaton-media.com/articles/newsjp/20261221-486213/",
@@ -1760,28 +1782,6 @@
    "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261217-485387-header.jpg",
    "source": "AUTOMATON",
    "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-17T14:00:00+09:00"
-  },
-  {
-   "id": "a5a393514046f997",
-   "url": "https://www.4gamer.net/games/067/G106739/20261215042/",
-   "title": "「英雄伝説 界の軌跡II -Welcome to NO WORLD-」，2027年に発売決定。カルバード共和国編の完結作で，ヴァン・アークライドの最後の旅を描く",
-   "summary": "日本ファルコムは本日，ストーリーRPG「英雄伝説界の軌跡II-WelcometoNOWORLD-」を2027年に発売すると発表した。2021年に発売された「英雄伝説黎の軌跡」から続くカルバード共和国編の完結作で，ヴァン・アークライドの最後の旅が描かれる。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-17T14:00:00+09:00"
-  },
-  {
-   "id": "dedad434dcf3353f",
-   "url": "https://www.4gamer.net/games/067/G106791/20261216049/",
-   "title": "「英雄伝説 空の軌跡 the 3rd」「英雄伝説 零の軌跡」のフルリメイクが決定。「軌跡」シリーズのリメイク企画は第3弾，第4弾へ",
-   "summary": "日本ファルコムは本日，ストーリーRPG「英雄伝説空の軌跡the3rd」と「英雄伝説零の軌跡」のフルリメイクが決定したと発表した。「空の軌跡the1st」「空の軌跡the2nd」に続くリメイク企画の第3弾と第4弾で，いずれもフル3D化される。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
    "category": "news",
    "published": "2026-12-17T14:00:00+09:00"
   },
