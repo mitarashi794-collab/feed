@@ -1,8 +1,96 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T10:08:13+09:00",
+ "generated_at": "2026-12-20T15:31:10+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "0cae44d88552f1e1",
+   "url": "https://automaton-media.com/articles/special-column/20261220-486181/",
+   "title": "猟奇殺人の容疑者を尋問する、はずだった。容疑者どころか“世界観”まで謎が謎を呼ぶ、予測不能なSFノベルゲームの怪作『It was a human.』を今こそ遊んでみよう",
+   "summary": "『It was a human.』は数時間程度で展開される物語ながら、推理どころかさまざまな方向へとプレイヤーの関心を牽引していく、まさに怪作といえる作品だ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261220-486181-image1.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-20T15:01:34+09:00"
+  },
+  {
+   "id": "d90c66605d19c26a",
+   "url": "https://automaton-media.com/articles/hiring/ig-20261220-242243/",
+   "title": "ゲーム業界の2026年12月の新求人まとめ。今月はエンジニア職の求人が最多、開発外仕事も需要あり",
+   "summary": "「IMAGICA GEEQ AGENT（イマジカ ジーク エージェント）」の協力およびサポートのもと、最新の求人情報から一部お届けする。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261220-jobtalk-kyujin-eyecatch.png",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-20T14:43:29+09:00"
+  },
+  {
+   "id": "8a4eea92bff670fd",
+   "url": "https://automaton-media.com/articles/newsjp/20261220-486170/",
+   "title": "イカダ漂流サバイバル『Raft』に大型拡張追加へ、2027年初頭予定。『Elin』の世界を「3D化」した実験作『エリンリン(仮)』公開。『ヴァンサバ』今度は『テラリア』とコラボ。今週の見逃せないゲーム記事7選",
+   "summary": "今週のAUTOMATONにて反響の大きかったゲーム紹介系記事を中心に、7本の記事をピックアップ。今週は『Raft』のほか、『Bless You Again』などが話題となった。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261220-486170-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-20T13:23:42+09:00"
+  },
+  {
+   "id": "7a2c26f932d3086e",
+   "url": "https://automaton-media.com/articles/newsjp/20261218-486012/",
+   "title": "注目のデッキ構築大型RPG『ミリアサンズ』、破れタイツ海賊やケモミミ騎士など“太もも”多めなゲーム映像お披露目。戦闘はゴリゴリの戦略カードバトル",
+   "summary": "NYOTA GAMESは12月20日、ファンタジーデッキ構築RPG『ミリアサンズ』の実機プレイ映像を公開した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261218-486012-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-20T12:10:14+09:00"
+  },
+  {
+   "id": "c61e484f09599812",
+   "url": "https://www.4gamer.net/games/067/G106788/20261217003/",
+   "title": "引いた1枚で攻撃回数が変わる。デッキ構築型RPG「ミリアサンズ」，カードバトルや箱庭型フィールドの探索を収めた約3分半の実機映像を公開",
+   "summary": "NYOTAGAMESは本日，デッキ構築型RPG「ミリアサンズ」の初となる実機映像を公開した。約3分半の映像には，3人のキャラクターが連携するターン制のカードバトルや，箱庭型フィールドの探索，必殺技の演出などが収められている。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-20T12:10:00+09:00"
+  },
+  {
+   "id": "24ce5a25fc7ea78a",
+   "url": "https://automaton-media.com/articles/interviewsjp/20261220-486096/",
+   "title": "『白銀の城』で描かれる「最新技術タイツ」はキャラごとにそれぞれ違うらしい、状況によって変化するらしい。しわタイツ、濡れタイツ、褪せタイツ、光タイツ",
+   "summary": "『白銀の城』のキャラクター「フェイス」に関して、開発チームにさまざまな\"こだわり\"を伺った。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261220-486096-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-20T12:06:33+09:00"
+  },
+  {
+   "id": "665a8db4960ae85e",
+   "url": "https://www.4gamer.net/games/905/G090534/20261217053/",
+   "title": "「シブヤスクランブルストーリーズ」にダンカンさん，伊藤さおりさん，増田雄一さんの出演が決定。12月19日より撮影直前クラウドファンディングを実施",
+   "summary": "ゲームデザイナー・イシイジロウ氏が手掛ける実写アドベンチャー「シブヤスクランブルストーリーズ」について，新たに出演キャスト3名が明らかになった。また，2027年に予定している本編撮影に向けた「撮影直前応援クラウドファンディング」がスタートしている。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-20T12:00:00+09:00"
+  },
+  {
+   "id": "fa0ba1f453ec9b19",
+   "url": "https://www.4gamer.net/games/848/G084842/20261220001/",
+   "title": "不死の少女の記憶を追体験し，1000年にわたって隠されてきた真実に迫る。終末後の世界を描くSFアドベンチャー「1000xRESIST」，Epic Games Storeで無料配布中",
+   "summary": "EpicGamesは，PCゲーム配信プラットフォームEpicGamesStoreにて，「1000xRESIST」の無料配布を実施している。期間は2026年12月21日1：00まで。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-20T10:47:35+09:00"
+  },
   {
    "id": "0aff7a3222f08181",
    "url": "https://automaton-media.com/articles/newsjp/20261220-486138/",
@@ -1698,39 +1786,6 @@
    "published": "2026-12-17T13:32:40+09:00"
   },
   {
-   "id": "e1e86f91a579f3b8",
-   "url": "https://www.4gamer.net/games/067/G106797/20261217013/",
-   "title": "「アニメ リラックマ ごゆるりキャラクロス」，Switch2/Switch向けに2027年3月18日発売。530問以上を収録したお絵かきパズル",
-   "summary": "イマジニアは本日，新作タイトル「アニメリラックマごゆるりキャラクロス」（Switch2/Switch）を2027年3月18日に発売すると発表した。本作は，アニメ「リラックマ」を題材にしたお絵かきパズルゲームだ。数字をヒントにマスを塗っていくと，キャラクターやアイテムのドット絵が完成する。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-17T13:31:51+09:00"
-  },
-  {
-   "id": "be99d75515198f62",
-   "url": "https://www.4gamer.net/games/068/G106802/20261217014/",
-   "title": "「Police Simulator」の最新トレイラーが公開。米国東海岸の大都市をモデルにした街で，警察犬を相棒に新米警察官としての職務を全うしよう",
-   "summary": "astragonEntertainmentは，警察官シム「PoliceSimulator」の最新トレイラーを公開した。米国東海岸の大都市をモデルにした架空の街「フェアモントシティ」の名所を紹介する映像だ。全15街区を舞台に，シリーズ初となる警察犬とのパトロールも楽しめる。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-17T13:23:15+09:00"
-  },
-  {
-   "id": "9999483a811453cc",
-   "url": "https://www.4gamer.net/games/022/G002212/20261217012/",
-   "title": "「AMD Software 26.12.1」が登場。PC版「白銀の城」などに対応",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-17T13:22:14+09:00"
-  },
-  {
    "id": "c3b18c308256cc73",
    "url": "https://automaton-media.com/articles/newsjp/20261217-485491/",
    "title": "少女たちの“世知辛い”拠点防衛STG『溶鉄のマルフーシャ』iOS/Android版いきなり配信開始。増税に激化する戦場、過酷な運命がスマホでも遊べるように",
@@ -2147,61 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-15T14:28:01+09:00"
-  },
-  {
-   "id": "75de90bdf64fd011",
-   "url": "https://automaton-media.com/articles/newsjp/20261215-485053/",
-   "title": "人気図書館バトルゲーム『Library Of Ruina』の“盗作疑惑”めぐる騒動、円満解決。影響元の小説作者が「著作権を譲渡」する計らい",
-   "summary": "ProjectMoonは12月14日、韓国の短編小説「初出勤」の著作権の譲渡を受けたと発表した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261215-485053-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-15T14:11:33+09:00"
-  },
-  {
-   "id": "0662dc95ed67479f",
-   "url": "https://automaton-media.com/articles/newsjp/20261215-485011/",
-   "title": "『ゼルダの伝説 時のオカリナ』リメイク版にて攻撃永続“残像剣”風バグが見つかる。時オカ名物“歩く凶器”再来で、RTA界も沸き立つ",
-   "summary": "リアルタイムアタック（RTA）が盛んにおこなわれている『ゼルダの伝説 時のオカリナ』リメイク版にて、また新たなバグ技が発見された。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261215-485011-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-15T13:09:33+09:00"
-  },
-  {
-   "id": "afe8d5f77ef65fc6",
-   "url": "https://automaton-media.com/articles/newsjp/20261215-485040/",
-   "title": "『パルワールド』の「すべての塔ボスを仲間にできる」大型アプデ配信開始。アウリやサヤたちと一緒に冒険、おそろい“双子コーデ”も可",
-   "summary": "株式会社ポケットペアは12月15日、『Palworld / パルワールド』のバージョン1.1アップデート「Side by Side」を配信した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261215-485040-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-15T12:39:11+09:00"
-  },
-  {
-   "id": "c45399cb86d3b62a",
-   "url": "https://automaton-media.com/articles/columnjp/20261215-485023/",
-   "title": "中二病の少年少女と向き合うゲーム『さとり中二病相談室』に、やさしく心をえぐられる。“右手がうずく”のを、黒歴史にしちゃいけない理由",
-   "summary": "『さとり中二病相談室 -第二現実の翻訳者-』の“中二病”な来訪者たちが抱える悩みは、決して他人事ではなかった。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261215-485023-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-15T12:00:08+09:00"
-  },
-  {
-   "id": "98c5992939046c95",
-   "url": "https://automaton-media.com/articles/newsjp/20261215-485016/",
-   "title": "スクウェア・エニックスの「賞金総額10億円」ゲーム開発コンテスト、応募受付開始。受賞すれば、スクエニと“二人三脚”でゲーム発売も目指せる",
-   "summary": "スクウェア・エニックスは12月15日、ゲーム開発コンテスト「SQUARE ENIX GAME CONTEST 2026」の応募受付を開始した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261215-485016-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-15T11:21:48+09:00"
   }
  ]
 }
