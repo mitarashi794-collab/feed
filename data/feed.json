@@ -1,8 +1,41 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T15:31:10+09:00",
+ "generated_at": "2026-12-20T22:29:02+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "52bf3428b18afee7",
+   "url": "https://www.4gamer.net/games/867/G086701/20261220004/",
+   "title": "「ステラソラ」のクリスマスイベントが2026年12月22日のメンテナンス後に開幕。限定巡遊者「ナズナ（聖夜）」も同時に実装",
+   "summary": "Yostarは2026年12月20日，「ステラソラ」の公式生放送を実施し，ゲーム内外の最新情報を発表した。今回は，クリスマスイベント「雪夜の対決夢幻舞台の容疑者X？」を2026年12月22日のメンテナンス後に開始することが明らかになった。さらに，限定巡遊者「ナズナ（聖夜）」も同時に実装される。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-20T22:13:44+09:00"
+  },
+  {
+   "id": "0eafa181cd5aa5c5",
+   "url": "https://automaton-media.com/articles/now-gaming/20261220-486203/",
+   "title": "『白銀の城』は“ヨーロピアンチル癒し系お散歩ゲーム”として楽しんでいる。アプデが来た『ホロウナイト シルクソング』、そこかしこで釣りに勤しむ。今週のゲーミング",
+   "summary": "Now Gamingは毎週日曜日、各ライターがその週にプレイしたゲームについて、ゆるく書きちらすコーナーです。575回目です。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261220-486203-004.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-20T17:56:26+09:00"
+  },
+  {
+   "id": "cd1530e6d2386dea",
+   "url": "https://automaton-media.com/articles/newsjp/20261220-486195/",
+   "title": "『龍が如く８外伝』は80％オフで1386円。『ファイナルファンタジーVII リメイク インターグレード』は82％オフで1000円切り。今週の高割引率PCゲーム",
+   "summary": "本稿ではSteamにてこの1週間でセールが開始されたタイトルのうち、特に割引率の高いゲームに焦点を当てて紹介する。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261220-486195-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-20T16:35:24+09:00"
+  },
   {
    "id": "0cae44d88552f1e1",
    "url": "https://automaton-media.com/articles/special-column/20261220-486181/",
@@ -1742,17 +1775,6 @@
    "published": "2026-12-17T14:00:00+09:00"
   },
   {
-   "id": "11f80255c3214043",
-   "url": "https://www.4gamer.net/games/749/G074957/20261217011/",
-   "title": "「うたの☆プリンスさまっ♪ Shining Live for Nintendo Switch」本日発売。11人のアイドルたちとずっと一緒にいられる",
-   "summary": "本日，KLabが開発したSwitch用ソフト「うたの☆プリンスさまっ♪ShiningLiveforNintendoSwitch」がブロッコリーより発売された。本作は，スマホアプリ「うたの☆プリンスさまっ♪ShiningLive」のゲームサイクルをほとんどそのままに，Switch向けに最適化した作品だ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-17T13:51:59+09:00"
-  },
-  {
    "id": "8051b9b49329b0cb",
    "url": "https://automaton-media.com/articles/newsjp/20261217-485518/",
    "title": "『ポケモンチャンピオンズ』の「ひかりのこな」強化されてる説、実はバグだったので修正。幻の“命中率0.8倍”持ち物",
@@ -2180,28 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-15T16:06:20+09:00"
-  },
-  {
-   "id": "cfdfa572caa7a64d",
-   "url": "https://automaton-media.com/articles/newsjp/20261215-485072/",
-   "title": "「RPGツクール」開発元による、ブラウザから無料で遊べるゲーム投稿サービス「ゲームメグリン」公開。ツクール以外も投稿できる、自作ゲームの新天地",
-   "summary": "Gotcha Gotcha Gamesは12月15日、「ゲームメグリン」を公開した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261215-485072-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-15T14:38:41+09:00"
-  },
-  {
-   "id": "a02a50f07e2993bd",
-   "url": "https://automaton-media.com/articles/newsjp/20261215-485061/",
-   "title": "殴り合い書道アクション『SUMIGIRI -墨斬-』発表。“筆”で斬り、書いた文字で技を放つハイスピード文系バトル",
-   "summary": "個人ゲーム開発者の犬G（KENJIGAMES）氏は12月15日、3Dアクションゲーム『SUMIGIRI -墨斬-』のPC（Steam）向けストアページを公開した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261215-485061-001.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-15T14:28:01+09:00"
   }
  ]
 }

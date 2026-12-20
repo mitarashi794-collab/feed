@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-20T15:31:10+09:00",
+ "updated_at": "2026-12-20T22:29:02+09:00",
  "sources": {
   "4gamer": {
-   "last_checked": "2026-12-20T15:31:10+09:00",
-   "etag": "\"12eff-66309a7dac606-gzip\"",
-   "last_modified": "Sun, 20 Dec 2026 05:03:02 GMT"
+   "last_checked": "2026-12-20T22:29:02+09:00",
+   "etag": "\"130e5-663108761e80b-gzip\"",
+   "last_modified": "Sun, 20 Dec 2026 13:15:02 GMT"
   },
   "automaton": {
-   "last_checked": "2026-12-20T15:31:10+09:00",
-   "etag": "W/\"4348e5dc50740e57a0090eb4bc5facb4\"",
-   "last_modified": "Sun, 20 Dec 2026 06:02:01 GMT"
+   "last_checked": "2026-12-20T22:29:02+09:00",
+   "etag": "W/\"c723351643c1b530886cb2860fd2bd0e\"",
+   "last_modified": "Sun, 20 Dec 2026 08:56:36 GMT"
   }
  }
 }
