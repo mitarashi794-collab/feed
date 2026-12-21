@@ -1,13 +1,233 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T18:12:36+09:00",
+ "generated_at": "2026-12-22T04:09:38+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "19d233ccf96f2156",
+   "url": "https://automaton-media.com/articles/newsjp/20261222-486360/",
+   "title": "ぶっ壊れ麻雀ローグライク『黄泉に落ちても麻雀』24時間限定で無料配布中、Epic Gamesストアにて。定価1650円の「圧倒的に好評」ゲーム",
+   "summary": "Epic Gamesストアにて12月22日、『黄泉に落ちても麻雀』の無料配布が開始された。中国式麻雀をベースにデッキ構築ローグライク要素を加えたゲームだ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486360-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-22T01:00:57+09:00"
+  },
+  {
+   "id": "8e5e6d068e68ebd9",
+   "url": "https://www.4gamer.net/games/639/G063953/20261221055/",
+   "title": "いかだ漂流サバイバルゲーム「Raft」，海底に沈む施設を舞台にした拡張パック“The Deep”を2027年初頭にリリース予定",
+   "summary": "RedbeetInteractiveは2026年12月19日，販売中のイカダ漂流サバイバルゲーム「Raft」について，大型拡張パック「TheDeep」を2027年初頭にリリースすると発表し，トレイラーを公開した。トレイラーでは，海底にそびえるビル群や謎の施設，襲いかかる生物などを確認できる。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T21:34:26+09:00"
+  },
+  {
+   "id": "cb10a44dc9642efa",
+   "url": "https://www.4gamer.net/games/048/G104847/20261221053/",
+   "title": "公道バトルRPG「Ghosts of the Mountain Pass」，日本語対応の体験版を2027年4月7日に配信",
+   "summary": "SorpassoGamesは，PC向け公道バトルRPG「GhostsoftheMountainPass」の体験版を2027年4月7日にSteamで配信すると発表した。1999年夏，イタリアの海辺の町を舞台にした，家計の事情で12歳でカートを断念した主人公ゼノの物語を，第2章まで日本語で楽しめる。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T21:14:17+09:00"
+  },
+  {
+   "id": "e7d2de316862371c",
+   "url": "https://www.4gamer.net/games/040/G104043/20261221041/",
+   "title": "閉ざされた中古ゲームショップには“なにか”がいる。夜勤サバイバルホラー「Night Portable」，Steamで本日発売",
+   "summary": "PumpkinMisoStudioは本日，PC用ソフト「NightPortable」をSteamで発売した。本作は，2000年代の中古ゲームショップを舞台にした夜勤サバイバルホラーゲームだ。プレイヤーは業務を行いつつ，光や足音に気を配り，店内を徘徊する怪異を避けていく。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T21:12:50+09:00"
+  },
+  {
+   "id": "3534c918f6597b57",
+   "url": "https://www.4gamer.net/games/223/G022384/20261221052/",
+   "title": "「チェンクロ」，年末年始情報を紹介するスペシャル生配信を12月23日20：00より実施",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T20:47:58+09:00"
+  },
+  {
+   "id": "05f58ac9b14be4f5",
+   "url": "https://www.4gamer.net/games/991/G999106/20261221050/",
+   "title": "「はいはぴ!!」，1周年記念グッズの販売をBOOTHで開始",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T20:38:00+09:00"
+  },
+  {
+   "id": "2eaf3fbbbc0bf0d6",
+   "url": "https://www.4gamer.net/games/052/G105282/20261221049/",
+   "title": "NPC擬態かくれんぼゲーム「OUTLIER」，新モード“だるまさんがころんだ”を実装。累計販売本数は10万本を突破",
+   "summary": "PEPPERTUNAは2026年12月20日，Steamで配信中の「OUTLIER」の累計販売本数が10万本を超えたことを明かした。また同時に，新モード「だるまさんがころんだ」を追加するアップデートも配信している。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T20:34:42+09:00"
+  },
+  {
+   "id": "6901716ab5b35301",
+   "url": "https://www.4gamer.net/games/476/G047609/20261221044/",
+   "title": "「プロセカ」，「キラー（REMIX）」をリズムゲーム楽曲として追加",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T20:32:22+09:00"
+  },
+  {
+   "id": "ed9e90bd1240e67d",
+   "url": "https://www.4gamer.net/games/062/G106225/20261221046/",
+   "title": "目を離すと近づいてくる。捕まれば記憶を1つ奪われる。一人称視点の和風ホラー「Welcome Home, Toru」，体験版をSteamで配信開始",
+   "summary": "sj@坂は2026年12月20日，一人称視点の和風ホラー「WelcomeHome,Toru」の体験版をSteamで配信開始した。第2章の終わりまでプレイ可能で，所要時間は約15分となっている。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T20:27:55+09:00"
+  },
+  {
+   "id": "4f96fa8148574085",
+   "url": "https://www.4gamer.net/games/865/G086590/20261221047/",
+   "title": "「STRANGER THAN HEAVEN」，動画投稿でグッズなどがもらえる配信ミッション開催",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T20:25:28+09:00"
+  },
+  {
+   "id": "a85ef2dd3a72babc",
+   "url": "https://www.4gamer.net/games/915/G091522/20261221043/",
+   "title": "「セガ ウインターDLキャンペーン」，43型テレビなどが当たる抽選会を開始",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T20:16:16+09:00"
+  },
+  {
+   "id": "b7545d1d716167c9",
+   "url": "https://www.4gamer.net/games/840/G084066/20261221042/",
+   "title": "「ペルソナ５: The Phantom X」に「P3R」よりエリザベスが登場",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T20:13:55+09:00"
+  },
+  {
+   "id": "5095aa02db3cf03c",
+   "url": "https://www.4gamer.net/games/991/G999105/20261221030/",
+   "title": "わしゃがなTVの最新動画では，さとうけいいち監督のお店「オリーブ」で，ピザや季節のメニューを実食。アニメ業界に入ったきっかけなども語ってもらいました",
+   "summary": "本日，声優の中村悠一さんと，フリーライターのマフィア梶田さんによるWeb番組「わしゃがなTV」の最新動画が公開された。番組では，前回に引き続き，さとうけいいち監督がゲスト。さとう監督のお店で，さまざまなメニューを味わいます。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T20:00:00+09:00"
+  },
+  {
+   "id": "af67eeb208e8a80c",
+   "url": "https://automaton-media.com/articles/newsjp/20261221-486348/",
+   "title": "「圧倒的に好評」“輪”リズムゲーム『Beatblock』正式リリース。ぐるぐるパドルでビートを刻む人気作、日本語テストも開始",
+   "summary": "SKY HOUR WORKSは12月16日、BubbleTabbyが手がける『Beatblock』を正式リリースした。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261221-486348-Heresize.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-21T19:46:51+09:00"
+  },
+  {
+   "id": "8e183e14f0454858",
+   "url": "https://www.4gamer.net/games/409/G040963/20261221039/",
+   "title": "「アーケードアーカイブス」年末年始セールがスタート。「エアーコンバット22」や「幕末浪漫第二幕 月華の剣士」など25作品が最大50％オフ",
+   "summary": "ハムスターは本日，「アーケードアーカイブス年末年始セール2026-2027」を開始した。「エアーコンバット22」などナムコの15作品が30％オフとなり，「幕末浪漫第二幕月華の剣士」など「アケアカNEOGEO」の10作品が50％オフとなる。セール期間は2027年1月8日23：59まで。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T19:40:14+09:00"
+  },
+  {
+   "id": "db18ec45e4d02ef3",
+   "url": "https://www.4gamer.net/games/068/G106889/20261221037/",
+   "title": "AIが演じる応募者を面接して，村の救世主を見つけ出す「ワケあり？即採用！〜村が地図から消えそうです！〜」，体験版をSteamで公開",
+   "summary": "VTuberの能丸メイト氏は本日，PC用ソフト「ワケあり？即採用！〜村が地図から消えそうです！〜」の体験版をSteamで公開した。本作は，このままでは地図から消えてしまう小さな村の村長として，村を救ってくれる人を採用していく村おこしシミュレーションゲームだ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T19:27:14+09:00"
+  },
+  {
+   "id": "a73aa62db763e179",
+   "url": "https://www.4gamer.net/games/948/G094864/20261221035/",
+   "title": "要望の多かった“アンダーグロウ”カスタマイズが登場。「Forza Horizon 6」，シリーズ10の無料コンテンツを紹介する開発者動画を公開",
+   "summary": "PlaygroundGamesは2026年12月20日，「ForzaHorizon6」の最新動画「DevTalk:FreeContentUpdate?Underglow,Color-ShiftPaints,&More」を公開した。動画では，シニアゲームデザイナーのWillHume氏と車両デザインディレクターのGehanPathiraja氏が，「シリーズ10」の無料コンテンツを紹介している。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T19:07:01+09:00"
+  },
+  {
+   "id": "68e91577311fcd4a",
+   "url": "https://www.4gamer.net/games/068/G106888/20261221033/",
+   "title": "甲鉄城を守りながら各地を巡るタワーディフェンス「甲鉄城のカバネリ 鋼の誓い」が発表に。アニメ放送10周年の節目に事前登録開始",
+   "summary": "CTWは本日，新作ブラウザゲーム「甲鉄城のカバネリ鋼の誓い」を発表し，事前登録の受付を開始した。放送10周年を迎えたTVアニメ「甲鉄城のカバネリ」を題材としており，生駒や無名らとともに，迫りくるカバネを撃退しながら各地を旅するタワーディフェンスゲームだ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T18:49:15+09:00"
+  },
+  {
+   "id": "36808a90b798824f",
+   "url": "https://www.4gamer.net/games/785/G078534/20261221032/",
+   "title": "開発者も「ほぼ不可能」と語っていた「Blue Prince」のローカライズに有志が挑戦。英語の言葉遊びを取り入れたパズルADVの非公式日本語化MODを公開",
+   "summary": "燻丸氏は2026年12月20日，パズルADV「BluePrince」の非公式日本語化MODをGitHubで公開した。ゲーム内テキストの日本語訳は約34万字に及び。英語の言葉遊びを取り入れたパズルの日本語化にも挑んでいる。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T18:42:58+09:00"
+  },
+  {
+   "id": "1f764b394cdea810",
+   "url": "https://automaton-media.com/articles/newsjp/20261221-486331/",
+   "title": "『The Witness』開発者による新作『Order of the Sinking Star』、PS5/Switch 2版が「20％オフ」の初セール中。気が遠のく“1000問超え”濃厚パズル天国",
+   "summary": "弊社アクティブゲーミングメディアのパブリッシングブランドPLAYISMは12月21日、『Order of the Sinking Star』Nintendo Switch 2/PS5版のセールを開始した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261221-486331-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-21T18:29:46+09:00"
+  },
   {
    "id": "7028f8693aebd61d",
    "url": "https://automaton-media.com/articles/newsjp/20261221-486313/",
    "title": "作業集中アプリ『gogh』大型アプデで、「フレンドを無料で招待」できるように。大人数ならもっとはかどる",
-   "summary": "株式会社ambrは12月21日、『gogh: Focus with Your Avatar』向けに大型無料アップデートv4.2.0を配信した。アバターをPCのデスクトップ上に表示できる「デスクトップコンパニオンモード」が […]",
+   "summary": "株式会社ambrは12月21日、『gogh: Focus with Your Avatar』向けに大型無料アップデートv4.2.0を配信した。",
    "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261221-486313-header.jpg",
    "source": "AUTOMATON",
    "source_id": "automaton",
@@ -1401,39 +1621,6 @@
    "published": "2026-12-18T14:06:40+09:00"
   },
   {
-   "id": "d22b52025c79e913",
-   "url": "https://www.4gamer.net/games/068/G106835/20261218012/",
-   "title": "第一次世界大戦の塹壕戦をテーマにした「Dig In」，パブリックプレイテストを2026年12月27日までSteamにて開催中",
-   "summary": "LightUpGamesは，「DigIn」のパブリックプレイテストを2026年12月17日にSteamで開始した。終了日は12月27日を予定している。本作は，第一次世界大戦の塹壕戦をテーマにしたタイトルだ。今回のテストでは，フランスに実在するヌーヴィル＝サン＝ヴァースをモデルにしたマップを舞台に，ゲーム内時間で6日間にわたるプレイを体験できる。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T14:03:34+09:00"
-  },
-  {
-   "id": "e9a9249d1a49bf93",
-   "url": "https://www.4gamer.net/games/626/G062616/20261218013/",
-   "title": "砂漠に囲まれた都市国家を経済破綻の危機から救うべく，町の復興に取り組むシミュレーション「My Time at Sandrock」，Epic Games Storeで無料配布中",
-   "summary": "EpicGamesは，PCゲーム配信プラットフォームEpicGamesStoreにて，「MyTimeatSandrock」の無料配布を実施している。期間は2026年12月19日1：00まで。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T14:02:09+09:00"
-  },
-  {
-   "id": "904d56e5fc4f7843",
-   "url": "https://www.4gamer.net/games/423/G042335/20261218010/",
-   "title": "「龍が如く 極」が90％オフ（税込298円）。セガ，「Steam Winter Sale」を開催中",
-   "summary": "セガは，Steamにて販売中の一部のPC用セガ・アトラスタイトルを対象に期間限定の特別価格で販売する「SteamWinterSale」を開催している。開催期間は2027年1月4日まで。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T13:32:30+09:00"
-  },
-  {
    "id": "74916f8232a30303",
    "url": "https://automaton-media.com/articles/newsjp/20261218-485887/",
    "title": "和風脱出ホラーゲーム『Shadow Corridor 2 雨ノ四葩』、Steam版無料アプデでまさかのマルチプレイ対応。最大4人で一緒に回廊から脱出、マルチ専用ギミックも登場",
@@ -1500,17 +1687,6 @@
    "published": "2026-12-18T11:46:08+09:00"
   },
   {
-   "id": "22e75787f8461823",
-   "url": "https://www.4gamer.net/games/068/G106828/20261218004/",
-   "title": "対戦カードゲーム「顧客が本当に必要だったものゲーム」，Steamストアページを公開。営業の無茶振りに応えてYTK（やった感）を満たそう",
-   "summary": "ロウドウジンは2026年12月17日，PC用ソフト「顧客が本当に必要だったものゲーム」のSteamストアページを公開した。発売予定時期は2027年1月。システム開発の現場を風刺したイラストが題材の対戦カードゲームで，同僚と一緒にブランコを作りながら，誰が一番“やった感”をアピールできるかを競う。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T11:23:36+09:00"
-  },
-  {
    "id": "d27ec46fcbb84ccb",
    "url": "https://automaton-media.com/articles/newsjp/20261218-485820/",
    "title": "『ACE COMBAT 8: WINGS OF THEVE』無料体験版がいきなり配信開始。ミッション04まで遊べて、セーブデータも製品版に引き継ぎ可",
@@ -1520,17 +1696,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-18T11:20:11+09:00"
-  },
-  {
-   "id": "d54775bafd3ece82",
-   "url": "https://www.4gamer.net/games/999/G999902/20261209037/",
-   "title": "高機能ながら価格を抑えた「DarkBeacon」製ゲーマー向けキーボード計3製品が国内発売",
-   "summary": "2026年12月9日，タイムリーは，中国・深センの周辺機器メーカー「DarkBeacon」のゲーマー向け製品を販売すると発表した。第1弾として，ゲーマー向けキーボード計3製品を12月17日に発売するという。いずれも磁気ホールセンサー式キースイッチを採用し，ラピッドトリガーに対応する。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T11:13:08+09:00"
   },
   {
    "id": "4ca9b6959a162553",
@@ -1577,39 +1742,6 @@
    "published": "2026-12-18T01:00:21+09:00"
   },
   {
-   "id": "c9832131fc0c6dd8",
-   "url": "https://www.4gamer.net/games/917/G091741/20261217008/",
-   "title": "戦闘中に世界が回る。「Atomic Heart: The CUBE」は，立方体に降りて空中都市の我が家へ帰るPvEシューター。プレイレポ＆インタビュー",
-   "summary": "Mundfishが開発を進める「AtomicHeart:TheCUBE」のゲームプレイ映像が，「TheGameAwards2026」で初公開された。空に浮かぶ巨大な立方体が回転し，地形も天候も敵も入れ替わっていくシューターである。開発途中のビルドをプレイして分かった内容を，CEO兼ゲームディレクターであるRobertBagratuni氏への合同インタビューとあわせてお伝えしよう。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T01:00:00+09:00"
-  },
-  {
-   "id": "cf7be59abbfb8771",
-   "url": "https://www.4gamer.net/games/068/G106825/20261218002/",
-   "title": "「バニーガーデン」スピンオフ第2弾「てつまん ばにーがーでん」が2027年発売へ。麻雀大会に挑む“お紳士様のためのスーパーアンリアル麻雀”",
-   "summary": "qureateは2026年12月17日，「バニーガーデン」のスピンオフ第2弾「てつまんばにーがーでん」を2027年に発売すると発表した。おなじみのキャストたちと卓を囲む4人打ち麻雀ゲームで，イカサマも可能だ。お酒を飲んで酔いが回ると，思わぬハプニングが起こるという。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T00:55:32+09:00"
-  },
-  {
-   "id": "8c3418d5ffa84595",
-   "url": "https://www.4gamer.net/games/579/G057941/20261218001/",
-   "title": "「イーグレットツー ミニ」専用周辺機器3種のバイオレットカラーを発売。接続するだけで10タイトルが追加される「パドル＆トラックボールコントローラー」も",
-   "summary": "タイトーは2026年12月17日，卓上ゲーム機「イーグレットツーミニ」専用周辺機器3種の新色「バイオレットカラー」を発売した。ラインナップは，「アルカノイド」など10タイトルが遊べる「パドル＆トラックボールコントローラー」と，2人プレイ用の「コントロールパネル」「コントロールパッド」だ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T00:24:30+09:00"
-  },
-  {
    "id": "cd64cf451914b7c9",
    "url": "https://automaton-media.com/articles/reportjp/fate-20261218-485757/",
    "title": "『Fate/EXTRA Record』体験版8時間プレイ感想。シナリオもバトルも大胆に作り変え、原作の軸は据えつつ大変化した「ほとんど新作」なフルリメイク",
@@ -1619,83 +1751,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-18T00:01:11+09:00"
-  },
-  {
-   "id": "a4e7988fef79c0f2",
-   "url": "https://www.4gamer.net/games/520/G052062/20261215001/",
-   "title": "本日配信の「Fate/EXTRA Record」体験版インプレッション。プロローグから第1回戦までが丸ごと楽しめる，“月の聖杯戦争”のプロローグ［プレイレポ］",
-   "summary": "本日（2026年12月18日），TYPE-MOONのFateシリーズに連なるRPG「Fate/EXTRARecord」の体験版の配信がスタートした。本稿では，この体験版をプレイして分かったゲームの基本的な流れを紹介していこう。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T00:00:00+09:00"
-  },
-  {
-   "id": "263cd4288d4d21fd",
-   "url": "https://www.4gamer.net/games/520/G052062/20261217044/",
-   "title": "ダンジョン探索型RPG「Fate/EXTRA Record」，体験版を本日リリース。冒頭から1回戦の終わりまでを収録し，セーブデータは製品版に引き継げる",
-   "summary": "アニプレックスは本日，「Fate/EXTRARecord」（PC/Switch2/PS5/Switch/PS4）の体験版を，コンシューマ機向けにリリースした。PC向けの体験版は，本日17：00にSteamでリリースされる。本作は，2010年7月にPSP向けに発売された「フェイト/エクストラ」をリメイクしたダンジョン探索型RPGだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T00:00:00+09:00"
-  },
-  {
-   "id": "6b60fe409193d01b",
-   "url": "https://www.4gamer.net/games/865/G086590/20261217057/",
-   "title": "PC5/Xbox版「STRANGER THAN HEAVEN」のプロローグを遊べる体験版が配信スタート。メインテーマの配信や新キャストも明らかに",
-   "summary": "セガは本日（2026年12月17日），2027年1月15日の発売を予定している新作タイトル「STRANGERTHANHEAVEN」の特別番組「STRANGERTHANHEAVENSpecialShow」を配信した。それに合わせて，PS5/XboxSerieseX|S版「STRANGERTHANHEAVEN」のプロローグを遊べる体験版の配信がスタートした。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-17T23:23:50+09:00"
-  },
-  {
-   "id": "a778ca7670845a5d",
-   "url": "https://www.4gamer.net/games/317/G031730/20261217056/",
-   "title": "10周年を迎える「ASTRONEER」，アーリーアクセス版を体験できる“Anniversary Update”を配信。開発用デバッグメニューも利用可能",
-   "summary": "SystemEraSoftworksは本日（2026年12月17日），「ASTRONEER」のアーリーアクセス開始10周年を記念したアップデートを配信した。Steam版の所有者は，2017年10月当時のアーリーアクセス版をプレイできる。開発用のデバッグメニューから，重力を変えたり，未公開のアイテムを出現させたりすることも可能だ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-17T22:45:53+09:00"
-  },
-  {
-   "id": "86d2b18fc5c8bc2d",
-   "url": "https://www.4gamer.net/games/332/G033241/20261217054/",
-   "title": "10年以上発売が延期されていた期待作がいよいよリリース。「Squadron 42」，2027年6月30日に発売決定",
-   "summary": "CloudImperiumGamesは本日（2026年12月17日），開発中の新作タイトル「Squadron42」の発売日が2027年6月30日に決定したことを明かした。なお，時差により日本時間では7月1日のリリースになる見込みだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-17T21:29:34+09:00"
-  },
-  {
-   "id": "ddbc5cbacd5b6388",
-   "url": "https://www.4gamer.net/games/068/G106824/20261217049/",
-   "title": "「決して自分のもとを去らない妻」を作ろうとする男と，新型に置き換えられることに抵抗するアンドロイドの妻。サイコホラーADV「Warranty on Love」発表，2027年に発売予定",
-   "summary": "1tempobro氏は本日，PC向けサイコホラーADV「WarrantyonLove」を発表した。妻と娘に去られた博士が，決して自分のもとを離れない理想の妻を求めて，アンドロイドのアップデートを繰り返す。アンドロイドの妻との夫婦生活は，やがてホラーへと変わっていく。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-17T21:21:31+09:00"
-  },
-  {
-   "id": "4477121c099e60d1",
-   "url": "https://www.4gamer.net/games/013/G101360/20261217052/",
-   "title": "「GUNDAM ROGUE ORBIT」体験会が2027年1月16日から全国5都市で開催へ。「GUNDAM-Con2027」ではガンダムヘリックスのコックピットを展示",
-   "summary": "バンダイナムコエンターテインメントは本日（2026年12月17日），「GUNDAMROGUEORBIT」の体験会を2027年1月16日から全国5都市で開催すると発表した。さらに，1月9日にスタートする「GUNDAM-Con2027SIDEMAKUHARI」への出展内容も明らかにされた。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-17T21:11:43+09:00"
   },
   {
    "id": "755b3959b8ab38c0",
@@ -1709,17 +1764,6 @@
    "published": "2026-12-17T21:00:02+09:00"
   },
   {
-   "id": "27ec3e3043536f69",
-   "url": "https://www.4gamer.net/games/982/G098245/20261217051/",
-   "title": "App Storeの2026年国内ゲームランキングが公開。iPhone，iPadともに無料ゲームは「ブロックブラスト」，有料ゲームは「Minecraft」が首位",
-   "summary": "Appleは，2026年の国内AppStoreにおけるアプリとゲームのダウンロードランキングを公開した。iPhone，iPadともに無料ゲームは「ブロックブラスト」，有料ゲームは「Minecraft」が首位となった。無料アプリではAIアシスタントが1位と2位を占めた。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-17T20:43:07+09:00"
-  },
-  {
    "id": "3febfc8f588472bb",
    "url": "https://automaton-media.com/articles/newsjp/20261217-485725/",
    "title": "とある個人開発者、実写ダンスPVを“ボツ覚悟”で提案したらほんとに踊ることに。パブリッシャーが乗り気なので、体を張る",
@@ -1729,17 +1773,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-17T20:35:44+09:00"
-  },
-  {
-   "id": "30bc0f53a2958c39",
-   "url": "https://www.4gamer.net/games/865/G086586/20261217050/",
-   "title": "あらゆるテクノロジーが停止した極寒の世界を生き延びるサバイバルACT「Blackfrost: The Long Dark II」，約20分間のゲームプレイ映像を公開",
-   "summary": "HinterlandStudioは本日（2026年12月17日），開発中の新作タイトル「Blackfrost:TheLongDarkII」のゲームプレイトレイラーを公開した。本作は，極寒の雪山で厳しい自然に耐えながら生き残るサバイバルアドベンチャー「TheLongDark」の続編だ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-17T20:31:06+09:00"
   },
   {
    "id": "741f74c6d427dacb",
@@ -2169,39 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-16T15:18:30+09:00"
-  },
-  {
-   "id": "0924a988324c4fa4",
-   "url": "https://automaton-media.com/articles/newsjp/20261216-485268/",
-   "title": "癒され砂のお城作りゲーム『サンドキャッスル』さっそく好評率97％の盛況ぶり。“こだわり物理演算”の砂と海、崩れてしまうのもまた風流",
-   "summary": "Future Friends Gamesは12月15日、Bubblebird Studioが手がける『Sandcastle | サンドキャッスル』をリリースした。本作はさっそく多くの好評を集めている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261216-485268-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-16T14:21:19+09:00"
-  },
-  {
-   "id": "2d69187179a6fbcc",
-   "url": "https://automaton-media.com/articles/newsjp/20261216-485256/",
-   "title": "『ポケモンチャンピオンズ』の「ひかりのこな」がひっそり強化されているとの噂、有志たちが徹底検証。“命中率0.8倍説”をめぐり、謎は深まる",
-   "summary": "『Pokémon Champions』における持ちもの「ひかりのこな」のゲーム内表記と実際の効果が食い違っているのではないかという疑惑が浮上している。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261216-485256-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-16T13:21:06+09:00"
-  },
-  {
-   "id": "ed2ba9297485ab17",
-   "url": "https://automaton-media.com/articles/interviewsjp/20261216-485221/",
-   "title": "『さとり中二病相談室 -第二現実の翻訳者-』は心をえぐるけど「傷つけっぱなし」にはしない。人の苦しみを“ただのエンタメ”にしない、重くて優しいゲームの作り方を訊いた",
-   "summary": "ファインは12月15日、『さとり中二病相談室 -第二現実の翻訳者-』を正式リリースした。本稿では開発チームと、イラストレーターのしきみ氏へのメールインタビューの内容を紹介していこう。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261216-485221-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-16T12:01:06+09:00"
   }
  ]
 }
