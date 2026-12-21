@@ -1,8 +1,52 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T07:30:41+09:00",
+ "generated_at": "2026-12-21T11:16:13+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "e966d4befeb044e6",
+   "url": "https://www.4gamer.net/games/607/G060786/20261217033/",
+   "title": "全部は引き受けない。発足5年を迎えたTencentのLevel Infiniteはスタジオが求めるぶんだけ手を貸す［インタビュー］",
+   "summary": "TencentのゲームパブリッシングブランドであるLevelInfiniteが，2021年12月の発足から5年を迎えた。モバイルゲームを中心に始まったラインナップは，PCや家庭用ゲーム機にも広がっている。同ブランドのマーケティングを統括するAnthonyCrouts氏に，5年間の変化とスタジオとの役割分担，日本のプレイヤーや日本のスタジオをどう見ているのかを聞いた。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T11:15:00+09:00"
+  },
+  {
+   "id": "09bb2b29ecc65316",
+   "url": "https://www.4gamer.net/games/068/G106862/20261221002/",
+   "title": "歴代の忍から3人を選んで小隊を組み，勝ち抜き戦に挑む。新作スマホゲーム「NARUTO 忍者デュエル」，2027年に全世界で配信予定",
+   "summary": "バンダイナムコエンターテインメントは2026年12月19日，新作スマホゲーム「NARUTO忍者デュエル」を2027年に全世界で配信すると発表した。歴代の忍から3人を選んで小隊を組み，1対1の勝ち抜き戦に挑む作品だ。ストーリーモードや協力プレイも用意される。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T10:53:06+09:00"
+  },
+  {
+   "id": "e24c73c4b7e8fc60",
+   "url": "https://automaton-media.com/articles/newsjp/20261221-486227/",
+   "title": "『GTA6』のクリア率はまだ「約11％」。チャプター3突破率は30％未満、“バイスシティのんびり生活派”が多めか",
+   "summary": "『グランド・セフト・オートVI（GTA6）』のクリア率は、本稿執筆時点で約11％にとどまるようだ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261221-486227-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-21T10:36:33+09:00"
+  },
+  {
+   "id": "5f12e85442231eaf",
+   "url": "https://www.4gamer.net/games/954/G095479/20261220003/",
+   "title": "【今週のモチベ】パズドラを題材にした常駐型ゲーム「タスクバー＆ドラゴンズ」の早期アクセスが始まる 2026年12月21日〜12月27日【PR】",
+   "summary": "「え？あれって今週発売だったの!?」となりがちな人のための週刊連載「今週のモチベ」。今週は，「パズル＆ドラゴンズ」シリーズを題材にした，デスクトップ常駐型の放置ディフェンスゲーム「タスクバー＆ドラゴンズ」が配信される。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-21T08:00:00+09:00"
+  },
   {
    "id": "a1fbc84231262e94",
    "url": "https://www.4gamer.net/games/040/G004099/20261220002/",
@@ -1731,39 +1775,6 @@
    "published": "2026-12-17T14:26:09+09:00"
   },
   {
-   "id": "5aa4bf816b33d25c",
-   "url": "https://www.4gamer.net/games/947/G094760/20261217015/",
-   "title": "「Palworld: Palfarm / パルワールド: パルファーム」の開発者インタビュー動画が公開。制作中のゲーム画面やデザイン資料も",
-   "summary": "ポケットペアは2026年12月16日，モンスター育成農業シミュレーションゲーム「Palworld:Palfarm/パルワールド:パルファーム」の開発者インタビューを収録した特別映像を公開した。動画では，制作中のゲーム画面やデザイン資料を交えて本作の内容が紹介されている。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-17T14:17:32+09:00"
-  },
-  {
-   "id": "beebe3feed17f0e6",
-   "url": "https://www.4gamer.net/games/014/G101479/20261217018/",
-   "title": "カササギがつついて，燃やして，やりたい放題のナラティブADV「Bad Magpie」，新たなゲームプレイトレイラーを公開。デモ版を配信中",
-   "summary": "Milktoothは2026年12月12日，日本語対応のタイトル「BadMagpie」の新たなゲームプレイ映像を公開した。映像では，これまで未公開だったエリアが登場する。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-17T14:17:16+09:00"
-  },
-  {
-   "id": "4c43f1b8d1b32e05",
-   "url": "https://www.4gamer.net/games/210/G021062/20261217016/",
-   "title": "「ガンダムブレイカー」や「ワールド オブ ファイナルファンタジー」の開発に採用されてきた国産エンジン「OROCHI」，最新バージョンの登場にあわせて一般公開",
-   "summary": "AHIRUは2026年12月15日，「ガンダムブレイカー」などの開発に採用された国産ゲームエンジン「OROCHI」を一般公開した。Windows版は商用利用も無料で，ゲームの売上に応じたロイヤリティも発生しない。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-17T14:00:07+09:00"
-  },
-  {
    "id": "f3ae67b08502badc",
    "url": "https://automaton-media.com/articles/newsjp/20261217-485529/",
    "title": "『英雄伝説 界の軌跡Ⅱ -Welcome to NO WORLD-』発表、来年発売へ。『黎の軌跡』から続く「カルバード共和国編」がついに完結",
@@ -2191,17 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-15T16:38:31+09:00"
-  },
-  {
-   "id": "f929ba2620a1f341",
-   "url": "https://automaton-media.com/articles/newsjp/20261215-485049/",
-   "title": "基本プレイ無料探偵アクションRPG『白銀の城』の「車椅子暴走お姉さん」がなぜか熱い人気。儚さゼロ、馬力全開魔女",
-   "summary": "『白銀の城』の登場キャラクター「モルガーヌ」が思わぬかたちで話題となっている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261215-485049-003.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-15T16:22:54+09:00"
   }
  ]
 }
