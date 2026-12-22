@@ -1,8 +1,294 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T18:04:11+09:00",
+ "generated_at": "2026-12-23T01:54:31+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "fa7903228f883cc8",
+   "url": "https://automaton-media.com/articles/newsjp/20261223-486528/",
+   "title": "高評価クレーンゲーム×ローグライク『ダンジョンクロウラー』24時間限定で無料配布中、Epic Gamesストアにて。定価1460円のゲーム",
+   "summary": "Epic Gamesストアにて12月23日、『ダンジョンクロウラー幸運ウサギと魔法の爪』の無料配布が開始された。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261223-486528-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-23T01:00:03+09:00"
+  },
+  {
+   "id": "d7e0a9e9bde97f30",
+   "url": "https://www.4gamer.net/games/015/G101542/20261222058/",
+   "title": "実写映画「ゼルダの伝説」，初のトレイラーを公開。日本での劇場公開日は予定より1日早い2027年4月29日に",
+   "summary": "任天堂は本日（2026年12月22日），実写映画「ゼルダの伝説」のトレイラーを初公開した。本作では3つの力を象徴するゼルダ，ガノンドロフ，リンクの“覚醒”が描かれる。日本での劇場公開日は，これまでの予定より1日早い2027年4月29日だ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T23:35:21+09:00"
+  },
+  {
+   "id": "abe168025b84b7f1",
+   "url": "https://www.4gamer.net/games/622/G062211/20261221001/",
+   "title": "巨大艦「ロドス」の登場で物語が加速する。「アークナイツ：エンドフィールド」Ver.2.0先行プレイ――新機能で途中からの復帰も快適に",
+   "summary": "「アークナイツ：エンドフィールド」のVer.2.0では，製薬会社「ロドス・アイランド」の拠点がある新天地「白亜原」が登場する。先行プレイで分かった，新オペレーター「ワルファリン」「ナンチー」の魅力や，新モード「破砕協約」，新たな工業体験の内容をお届けしよう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T21:55:58+09:00"
+  },
+  {
+   "id": "415fa2b93f39adb6",
+   "url": "https://www.4gamer.net/games/050/G005068/20261222056/",
+   "title": "「FFXIV 白銀のワンダラー」推奨ゲームPCがLEVEL∞から登場。デスクトップPC 2製品とノートPC 1製品をラインナップ",
+   "summary": "2026年12月22日，ユニットコムは，「ファイナルファンタジーXIV：白銀のワンダラー」の推奨認定を取得したデスクトップPCとノートPCを発売した。税込価格は，デスクトップPCが38万9800円から，ノートPCが35万9800円からとなっている。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T21:45:46+09:00"
+  },
+  {
+   "id": "aba6b28303c221de",
+   "url": "https://www.4gamer.net/games/847/G084743/20261222055/",
+   "title": "漫画「ケツバトラー」，全話無料公開。「アニメ化してほしいマンガランキング2027」に2年連続ノミネート",
+   "summary": "カヤックは本日（2026年12月22日），コロコロコミックで連載中の漫画「ケツバトラー」について，アニメイベント「AnimeJapan」の企画「アニメ化してほしいマンガランキング2027」にノミネートされたことを発表した。前回（2026年）の第3位入賞に続き，2年連続のノミネートとなる。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T21:26:12+09:00"
+  },
+  {
+   "id": "733ac5eb3671960d",
+   "url": "https://www.4gamer.net/games/456/G045622/20261222054/",
+   "title": "「勝利の女神：NIKKE」のフィギュア「ねんどろいど ベルベット」，予約受付開始。グッスマ公式ショップの特典は「泡立て器パーツ」",
+   "summary": "グッドスマイルカンパニーは本日，ガンガールRPG「勝利の女神：NIKKE」のフィギュア「ねんどろいどベルベット」を発売すると発表し，予約受付を開始した。本商品は，部隊「メイド・フォー・ユー」に編入されたヒューマノイド「ベルベット」をデフォルメフィギュア「ねんどろいど」にしたものだ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T20:57:04+09:00"
+  },
+  {
+   "id": "fba40c703dc921c2",
+   "url": "https://automaton-media.com/articles/newsjp/20261222-486521/",
+   "title": "『SEKIRO』アニメ映画が「実はTVシリーズの編集版だった」問題について、フロム・ソフトウェアまで謝罪。物議醸した“後出し”告知",
+   "summary": "アニメ「SEKIRO: NO DEFEAT」製作委員会は12月22日、本作の情報解禁に関する謝罪声明を投稿。フロム・ソフトウェアの公式Xアカウントもユーザーへの謝罪を投稿している。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486521-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-22T20:51:31+09:00"
+  },
+  {
+   "id": "972249f56a552f4e",
+   "url": "https://www.4gamer.net/games/512/G051239/20261222053/",
+   "title": "ディアナがカップヌードルをまとい，謎肉をかぶる。「プラグマタ」，カップヌードルとのコラボDLCを配信",
+   "summary": "カプコンは本日（2026年12月22日），「プラグマタ」とカップヌードルのコラボDLC「カップヌードル」パックを配信した。本DLCには，「カップヌードル」と「カップヌードルシーフードヌードル」をモチーフにした追加衣装が収録されている。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T20:39:44+09:00"
+  },
+  {
+   "id": "2cfc8821ce2d4521",
+   "url": "https://www.4gamer.net/games/930/G093046/20261222048/",
+   "title": "Keyのキネティックノベル「虹彩都市」，Steamでも販売開始。1月4日まで20％オフ",
+   "summary": "ビジュアルアーツは本日（2026年12月22日），ゲームブランド「Key」のキネティックノベル「虹彩都市」の販売をSteamで開始した。通常価格は1980円（税込）で，1月4日まで20％オフの1584円（税込）で購入できる。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T20:25:12+09:00"
+  },
+  {
+   "id": "a9a234c2beda79af",
+   "url": "https://www.4gamer.net/games/008/G000896/20261222052/",
+   "title": "PC版のストーリーを再構成した「サイオブレード（メガドライブ版）」，プロジェクトEGGで本日配信。疑似3Dシューティングも",
+   "summary": "D4エンタープライズは本日，「プロジェクトEGG」で「サイオブレード（メガドライブ版）」の配信を開始した。1990年にメガドライブ向けとして発売されたSFアドベンチャーゲームで，PC版では2人の主人公を通して描かれた物語がキース1人の視点で再構成され，疑似3Dシューティングシーンも用意されている。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T20:24:36+09:00"
+  },
+  {
+   "id": "e6bc9e6aae4b329a",
+   "url": "https://www.4gamer.net/games/991/G999101/20261222051/",
+   "title": "ネクソンコリア，新共同CEOにイ・スンミョン氏を指名。カン・デヒョン氏は再任へ",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T20:19:23+09:00"
+  },
+  {
+   "id": "3220751f10589af8",
+   "url": "https://www.4gamer.net/games/486/G048621/20261222039/",
+   "title": "「原神」，新キャラクター「青枰」（ツィンピン）の情報を公開。神の目は「氷」，命ノ星座は「木野狐座」",
+   "summary": "HoYoverseは本日，オープンワールドRPG「原神」の新キャラクター「青枰」（ツィンピン）の情報を公開した。青枰は，史上最年少で一品の棋士に昇級した「逐鹿流」の宗主だ。神の目は「氷」，命ノ星座は「木野狐座」。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T20:14:14+09:00"
+  },
+  {
+   "id": "5e4c133775b1520c",
+   "url": "https://automaton-media.com/articles/guide/20261222-486503/",
+   "title": "基本プレイ無料『白銀の城』の意外と知らない便利機能いろいろ紹介。宝箱は近づく必要なし、郵便ポストは漁り得",
+   "summary": "『白銀の城』のフィールド探索を快適にする便利な要素をまとめて紹介していきたい。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486503-002.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-22T20:06:22+09:00"
+  },
+  {
+   "id": "49b6a80d854b86ca",
+   "url": "https://www.4gamer.net/games/701/G070179/20261222049/",
+   "title": "「リトルキティ・ビッグシティ」，ゲームとグッズが当たるキャンペーンを開催",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T20:01:49+09:00"
+  },
+  {
+   "id": "6b680b77c8d0fefd",
+   "url": "https://www.4gamer.net/games/019/G101908/20261222046/",
+   "title": "「CHUNITHM Mate PLUS」，グッズがもらえるキャンペーンを12月24日に開始",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T19:56:16+09:00"
+  },
+  {
+   "id": "545885731d9dcf17",
+   "url": "https://www.4gamer.net/games/223/G022383/20261222045/",
+   "title": "「チェンクロ」，時の楔を所持した「アメリー」が登場",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T19:52:19+09:00"
+  },
+  {
+   "id": "7ce64f75d0a9988f",
+   "url": "https://www.4gamer.net/games/905/G090591/20261222037/",
+   "title": "ゾンビサバイバル「God Save Birmingham」，Devolver Digitalを新たなパブリッシャに迎え，2027年3月に早期アクセス開始へ",
+   "summary": "韓国のOceanDriveStudioは，中世イングランドを舞台にしたゾンビサバイバル「GodSaveBirmingham」のパブリッシャがDevolverDigitalに変更されたと発表した。Steamのウィッシュリスト登録数が70万件に迫る本作は，2027年3月に早期アクセスを開始する予定だ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T19:48:08+09:00"
+  },
+  {
+   "id": "1df1d10b4e44cdbf",
+   "url": "https://www.4gamer.net/games/731/G073134/20261222042/",
+   "title": "行方不明の兄弟を探して異星の地を生き延びる。サバイバルADV「THE SIGNAL: Stranded on Sirenis」，2027年2月4日に発売決定",
+   "summary": "GooseByteは2026年12月18日，開発中の新作タイトル「THESIGNAL:StrandedonSirenis」を2027年2月4日にリリースすると発表した。本作は，行方不明の兄弟を探す途中で見知らぬ星に墜落してしまった主人公が，謎の声に導かれて異星を探索するストーリー重視のサバイバルアドベンチャーゲームだ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T19:47:51+09:00"
+  },
+  {
+   "id": "729d1d44a7f84587",
+   "url": "https://www.4gamer.net/games/476/G047609/20261222043/",
+   "title": "「プロセカ」，「シャンティ」セカイver.のフルサイズ2DMVを公開",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T19:45:17+09:00"
+  },
+  {
+   "id": "fe3b431c0e94ad6c",
+   "url": "https://www.4gamer.net/games/069/G106926/20261222041/",
+   "title": "片翼の魔獣が復讐を果たすべく，ショットガンの反動で地獄を駆け巡る。2Dシューティングアクション「B.O.D.E. (Beast Of Despair Exiled)」，体験版配信開始",
+   "summary": "CozyCreepsGamesは本日，PC向け新作「B.O.D.E.(BeastOfDespairExiled)」の体験版配信をSteamで開始した。本作は，片翼を奪われた魔獣がショットガンの反動を利用し，地獄を駆け巡る2Dシューティングアクションゲームだ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T19:44:47+09:00"
+  },
+  {
+   "id": "2d3b44f5611c39a2",
+   "url": "https://automaton-media.com/articles/newsjp/20261222-486489/",
+   "title": "『Destiny』元ゲームデザイナーいわく、「熱心なファンの声に応じたゲーム作り」は危険。“プレイをやめた人”は意見を送らないという罠",
+   "summary": "元Bungieで『Destiny 2』のゲームデザイナーを務めたMax Nichols氏は熱心なファンの意見によってゲームデザインを決定することは、非常に危険であると警告している。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486489-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-22T19:42:48+09:00"
+  },
+  {
+   "id": "f0d4ec34e9950b0b",
+   "url": "https://www.4gamer.net/games/069/G106925/20261222036/",
+   "title": "アリカの三原一郎氏が個人開発したブラウザゲーム「EVERBLUE」，本日無料公開。海底を探索し，空気が尽きる前にお宝を持ち帰ろう",
+   "summary": "アリカの取締役副社長を務める三原一郎氏は本日，個人で開発したブラウザゲーム「EVERBLUE―AFunOceanAdventure」を無料公開した。本作は，海底を探索してお宝を引き揚げるダイビングゲームだ。プレイヤーは空気の残量に気を配りながら進み，お宝を持って浮上ポイントを目指す。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T19:30:14+09:00"
+  },
+  {
+   "id": "1195114d8068ea22",
+   "url": "https://www.4gamer.net/games/069/G106924/20261222030/",
+   "title": "気持ちいい瞬間だけを70以上のモードとして収録した「DOPAGAKI FINAL FLASH」，Steamで配信開始。ドパガキのための子守唄として制作",
+   "summary": "ShibaLaboは本日，PC用ソフト「DOPAGAKIFINALFLASH」の配信をSteamで開始した。本作は，気持ちいい瞬間だけを70以上のモードとして収録した，ドパガキ（手軽な刺激を次々に求めてしまう人）のための子守唄として制作されたゲームだ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T19:17:44+09:00"
+  },
+  {
+   "id": "05d3d5041d7d5fbe",
+   "url": "https://www.4gamer.net/games/414/G041434/20261222035/",
+   "title": "「ウマ娘 プリティーダービー」，12月23日11：00頃にサービス再開予定。約16日間の緊急メンテナンスのお詫びと補てんの内容を公開",
+   "summary": "Cygamesは本日，2026年12月7日から緊急メンテナンスが続く「ウマ娘プリティーダービー」のサービスを12月23日11：00頃に再開する予定だと発表した。お詫びとしてジュエル5000個を配布するほか，メンテナンス期間中に獲得できなかったイベント報酬などの補てんや，ガチャ開催期間の延長も行う。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T19:00:46+09:00"
+  },
+  {
+   "id": "c40fb2032f3fb43f",
+   "url": "https://automaton-media.com/articles/newsjp/20261222-486496/",
+   "title": "明日サービス再開の『ウマ娘』、「ジュエル最大7000個超」の“詫び配布”決定。これまた豪華",
+   "summary": "12月23日11時ごろにサービス再開予定。ジュエル最大7000個以上などを含むお詫びおよび補てんの内容も明かされている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486496-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-22T18:47:25+09:00"
+  },
+  {
+   "id": "ca6b0f442fe9d2ef",
+   "url": "https://automaton-media.com/articles/reportjp/shinobigami-20261222-486442/",
+   "title": "忍者TRPG「シノビガミ」新ルール「標」は“うちよそ”が捗りそう。忍者と“戦わない相棒”でタッグ、新サプリ「万戦集怪」を一足先に体験してきた",
+   "summary": "忍術バトルRPG「シノビガミ」の追加サプリメント「万戦集怪」の掲載「標（しるべ）」ルールの先行プレイレポ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/shinobigami-20261222-486442-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-22T18:11:28+09:00"
+  },
   {
    "id": "0aee0bf87f081c3d",
    "url": "https://automaton-media.com/articles/newsjp/20261222-486431/",
@@ -1346,17 +1632,6 @@
    "published": "2026-12-19T12:00:00+09:00"
   },
   {
-   "id": "8cbc09f4bd276d4f",
-   "url": "https://www.4gamer.net/games/006/G000612/20261219006/",
-   "title": "「Warcraft」のTVシリーズ企画が始動。ドラマ「フォールアウト」を手掛けたジョナサン・ノーラン氏ら3人が制作に参加",
-   "summary": "BlizzardEntertainmentは本日（2026年12月19日），「Warcraft」のTVシリーズ化に向け，SkydanceとXBOXが契約を結んだと発表した。ドラマ「フォールアウト」を手掛けたKilterFilmsが制作を担当し，アゼロスを舞台に新たな物語を描く。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-19T11:35:31+09:00"
-  },
-  {
    "id": "f130d3a533309d57",
    "url": "https://automaton-media.com/articles/newsjp/raft-20261219-486057/",
    "title": "イカダ漂流サバイバル『Raft』大型拡張「The Deep」発表、2027年初頭リリースへ。新たな舞台は海の底、危険と隣り合わせな沈没遺構探索",
@@ -1366,39 +1641,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-19T11:17:28+09:00"
-  },
-  {
-   "id": "d9991f4baa4685f6",
-   "url": "https://www.4gamer.net/games/886/G088682/20261216055/",
-   "title": "「Pokémon Champions」いわなだれ＆ヘイラッシャの調整意図，星野氏が掲げる「ずるいはダメ」，今回のバランス調整はまだ“氷山の一角”［インタビュー］",
-   "summary": "2026年12月2日，「PokémonChampions」の新たな対戦ルール「レギュレーションM-D」がスタートした。なぜ，このタイミングだったのか。今後のバランス調整はどのような方針で行われるのか。プロデューサー兼開発ディレクターを務める星野正昭氏にインタビューを実施し，今回のアップデートについて話を聞いた。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-19T11:00:00+09:00"
-  },
-  {
-   "id": "ebe103d86ed94216",
-   "url": "https://www.4gamer.net/games/223/G022384/20261218052/",
-   "title": "「チェンクロ」，聖夜衣装の「エレッタ」が登場する支援フェスを開催",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-19T11:00:00+09:00"
-  },
-  {
-   "id": "05b239cae078730c",
-   "url": "https://www.4gamer.net/games/991/G999101/20261214012/",
-   "title": "ソーセージのVRゲームが，じわじわ熱くなっている。年明けの世界配信に向けた「Made in Japan XR Project」お披露目イベントレポート",
-   "summary": "2026年12月12日に渋谷「404NotFound」で開催された「SAUSAGEXRGAMETASTINGPARTY」をレポート。年明けの世界配信に向け，10作品以上のソーセージXRゲームが集結した。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-19T10:30:00+09:00"
   },
   {
    "id": "07589d505b982d1c",
@@ -1423,28 +1665,6 @@
    "published": "2026-12-19T10:02:28+09:00"
   },
   {
-   "id": "ad45cbc02cfffb0b",
-   "url": "https://www.4gamer.net/games/908/G090896/20261218025/",
-   "title": "コンテンツ満載で目移りしがちな「白銀の城」序盤ガイド。君はシルバニアの生活を謳歌しているか？",
-   "summary": "2026年12月14日にリリースされた「白銀の城」には，メインクエストやサブクエスト以外にも，多数のコンテンツがある。「どこから手を付ければいいのか」と目移りしてしまう人のために，ゲーム序盤の基本的な進め方をお届けしよう。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-19T10:00:00+09:00"
-  },
-  {
-   "id": "9f5d504f4698e69b",
-   "url": "https://www.4gamer.net/games/999/G999905/20261218059/",
-   "title": "福岡市，学生やアマチュアを対象としたゲーム制作支援プログラム「FUKUOKA GAME MARATHON 2027」の参加者を募集",
-   "summary": "福岡市は2026年12月18日，「FUKUOKAGAMEMARATHON2027」の実施を発表し，参加者募集を開始した。福岡市内に在住・在学，または市内のゲーム企業への就職を希望する学生やアマチュアを対象としたゲーム制作支援プログラムで，プロの指導を受けながら約2か月でゲームの完成を目指す。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-19T10:00:00+09:00"
-  },
-  {
    "id": "2a6b5ab238ade792",
    "url": "https://automaton-media.com/articles/newsjp/20261219-486025/",
    "title": "最大4人協力・レストラン経営ローグライト『プレートアップ！』24時間限定で無料配布中、Epic Gamesストアにて。定価1980円がタダ",
@@ -1454,50 +1674,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-19T01:00:03+09:00"
-  },
-  {
-   "id": "2bf519da190ef23f",
-   "url": "https://www.4gamer.net/games/985/G098509/20261219003/",
-   "title": "「Echoes of Aincrad」のエキスパンションDLC「創世の巫女」発売。本編クリア後の新たな物語が描かれる。最高難度「アインクラッド」も実装",
-   "summary": "バンダイナムコエンターテインメントは，「ソードアート・オンライン」の家庭用ゲーム最新作「EchoesofAincrad」の有料エキスパンションDLC「創世の巫女」の販売を開始した。また，無料アップデートでは「ベリーハード」を超える最高難度「アインクラッド」が実装されたほか，「デスゲームモード」の早期解放権の販売も開始されている。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-19T00:53:32+09:00"
-  },
-  {
-   "id": "304c909bcf1677ac",
-   "url": "https://www.4gamer.net/games/068/G106860/20261219002/",
-   "title": "「007 ファースト・ライト」の続編が発表。開発と販売は引き続きIO Interactiveが担当",
-   "summary": "IOInteractiveとAmazonMGMStudiosは2026年12月18日，「007ファースト・ライト」の続編を開発していると発表した。開発と販売は前作に引き続きIOInteractiveが担当し，AmazonMGMStudiosが協力する。正式タイトルや対応プラットフォーム，発売時期は明らかにされていない。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-19T00:53:20+09:00"
-  },
-  {
-   "id": "13a8e345efc6e778",
-   "url": "https://www.4gamer.net/games/917/G091773/20261219001/",
-   "title": "「Grand Game Awards 2026」受賞作＆受賞者が発表。「バイオハザード レクイエム」が大賞を含む最多6冠。小島秀夫氏と宮崎英高氏が特別賞を受賞",
-   "summary": "GRANDGAMEAWARDSは本日（2026年12月18日），「GrandGameAwards2026」の受賞作品と受賞者を発表した。カプコンの「バイオハザードレクイエム」が大賞を含む最多6部門で受賞したほか，小島秀夫氏と宮崎英高氏が特別賞に輝いた。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-19T00:35:40+09:00"
-  },
-  {
-   "id": "8fd3c7202642c2e2",
-   "url": "https://www.4gamer.net/games/068/G106859/20261218063/",
-   "title": "スマホ向け新作「幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-」の事前登録受付がスタート。TVアニメをベースとした5対5のバトルRPG",
-   "summary": "AKLASLABOは2026年12月18日，新作スマートフォンゲーム「幽☆遊☆白書頂上武術会-BURNINGSPIRIT-」の事前登録受付を開始した。本作は，1992年から1995年にかけて放送されたTVアニメ「幽☆遊☆白書」をベースとしたバトルRPGで，おなじみのキャラクターたちによる5対5のバトルを楽しめる。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-19T00:14:46+09:00"
   },
   {
    "id": "72bd1a57b7dc877b",
@@ -1511,28 +1687,6 @@
    "published": "2026-12-19T00:11:58+09:00"
   },
   {
-   "id": "31901189c08c0f14",
-   "url": "https://www.4gamer.net/games/991/G999102/20261218062/",
-   "title": "公式番組「映画『ゼルダの伝説』Direct 2026.12.22」が12月22日23：00に配信へ。実写映画の世界を映像で初披露",
-   "summary": "任天堂は本日（2026年12月18日），公式番組「映画『ゼルダの伝説』Direct2026.12.22」を12月22日23：00から配信すると発表した。今回の番組では，実写映画「ゼルダの伝説」の世界が初公開の映像で紹介される。なお，ゲームに関する新情報は含まれないとのこと。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T23:32:09+09:00"
-  },
-  {
-   "id": "8687ec4dd4080e6a",
-   "url": "https://www.4gamer.net/games/018/G101880/20261218061/",
-   "title": "「チェンソーマン デビルクラッシュ」，事前登録受付を開始。登録者数に応じて特典が増えるキャンペーンも実施",
-   "summary": "GOODROIDは本日（2026年12月18日），アニメ「チェンソーマン」初のスマートフォン向けゲーム「チェンソーマンデビルクラッシュ」の事前登録受付を開始した。デンジやパワーといったキャラクターでチームを組み，同じ色のピースを3つそろえて悪魔と戦う3マッチパズルゲームだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T23:16:14+09:00"
-  },
-  {
    "id": "734492803158b858",
    "url": "https://automaton-media.com/articles/newsjp/20261218-485995/",
    "title": "心に欠陥のある少女たちの魔法バトルノベル『LACKGIRL Ⅱ – “De Docta Ignorantia”』発表。魔法少女たちの成長と戦いの物語、待望の続きがようやくお披露目​",
@@ -1542,94 +1696,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-18T22:32:07+09:00"
-  },
-  {
-   "id": "dc07e7f4cabaec64",
-   "url": "https://www.4gamer.net/games/013/G101379/20261218060/",
-   "title": "12月18日が「ファイナルファンタジーの日」に認定。来年のシリーズ40周年に向けた複数の記念企画がスタート",
-   "summary": "スクウェア・エニックスは本日（2026年12月18日），12月18日が「ファイナルファンタジーの日」として日本記念日協会に認定されたことを発表した。2027年のシリーズ40周年に向けて，天野喜孝氏が新たに描いた「光の戦士」のイラストや，おすすめの作品が分かる「FF診断」が公開されている。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T22:29:10+09:00"
-  },
-  {
-   "id": "76aa9cab1d70afd4",
-   "url": "https://www.4gamer.net/games/068/G106854/20261218055/",
-   "title": "「One More Mix」の無料体験版が配信開始。“ドパガキ”と“冷笑ギャル”がDJ番組を通してさまざまな楽曲に出会うDJ体験リズムゲーム",
-   "summary": "Annulusは本日（2026年12月18日），開発中の新作タイトル「OneMoreMix」を正式に発表し，Steamで無料体験版を公開した。また，発売に向けたクラウドファンディングも開始している。本作は，“ドパガキ”と“冷笑ギャル”がさまざまな楽曲に出会う，DJ体験リズムゲームだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T21:48:34+09:00"
-  },
-  {
-   "id": "75b75638ed067e67",
-   "url": "https://www.4gamer.net/games/667/G066758/20261218058/",
-   "title": "「モンスターハンターアウトランダーズ」，12月25日にシーズン1が開幕。禍々しい姿のルガ・エアルダが登場",
-   "summary": "LevelInfiniteは本日（2026年12月18日），「モンスターハンターアウトランダーズ」について，2026年12月25日にシーズン1が開幕することを発表した。2027年1月1日から2月18日までは，オリジナル古龍「ルガ・エアルダ」が登場する。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T21:42:14+09:00"
-  },
-  {
-   "id": "7eb7cdfda1e327d0",
-   "url": "https://www.4gamer.net/games/999/G999905/20261218044/",
-   "title": "2026年中国ゲーム産業報告公開。ゲーム市場規模は約8兆9500億円と過去最高を更新し，PCゲーム市場の成長率はモバイルゲームの約2.2倍に",
-   "summary": "中国音像・デジタル出版協会ゲーム出版工作委員会は本日，「2026年中国ゲーム産業報告」を発表した。2026年の中国ゲーム市場規模は前年比5.88％増の約8兆9500億円，ユーザー数は同0.55％増の6億8700万人となり，いずれも過去最高を更新した。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T21:26:51+09:00"
-  },
-  {
-   "id": "77eb11168dc4d09a",
-   "url": "https://www.4gamer.net/games/223/G022384/20261218057/",
-   "title": "「チェンクロ」，聖夜のドラゴンハンター ヴァニラが新登場するフェスを開催中",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T21:20:26+09:00"
-  },
-  {
-   "id": "0a37d8b29ae65281",
-   "url": "https://www.4gamer.net/games/828/G082821/20261218056/",
-   "title": "「ツーポイントミュージアム」，「Strange Horticulture」など3作品とのコラボコンテンツを無料配信開始",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T21:14:25+09:00"
-  },
-  {
-   "id": "60148b05cce56f49",
-   "url": "https://www.4gamer.net/games/918/G091829/20261218054/",
-   "title": "「ペルソナ30周年」クリスマス特番，12月25日20：00から配信",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T21:05:40+09:00"
-  },
-  {
-   "id": "050360e308589b4d",
-   "url": "https://www.4gamer.net/games/714/G071477/20261218053/",
-   "title": "「ペルソナ3 リロード」，全世界累計販売本数が400万本を突破。ホリデーセールで最大70％オフに",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T21:01:36+09:00"
   },
   {
    "id": "f4d8ecacde2b54e6",
@@ -2136,72 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-17T12:31:04+09:00"
-  },
-  {
-   "id": "5388b1900736f513",
-   "url": "https://automaton-media.com/articles/newsjp/20261217-485451/",
-   "title": "『ストリートファイター6』全キャラ調整到来、「ブランカのエアロリ」「ヴァイパーの中足」など下方修正。“納得性の低い”インパクトジャスパは「暗転廃止」へ",
-   "summary": "カプコンは12月17日、『STREET FIGHTER 6』に向けたアップデート「2026.12.17 update」のパッチノートを公開した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261217-485451-header2.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-17T12:01:52+09:00"
-  },
-  {
-   "id": "2ffd1bdafc7cf1ec",
-   "url": "https://automaton-media.com/articles/newsjp/20261217-485437/",
-   "title": "スーファミの傑作RPG復刻版『エストポリス伝記 I＆II』来年4月22日発売決定。巻き戻しや“公式チート”も完備、30年以上を経て快適に蘇る",
-   "summary": "タイトーは12月17日、『エストポリス伝記 I＆II』を2027年4月22日に発売すると発表した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261217-485437-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-17T11:32:47+09:00"
-  },
-  {
-   "id": "b3b22f5069c2287c",
-   "url": "https://automaton-media.com/articles/newsjp/squadron-42-20261217-485426/",
-   "title": "開発期間“約14年”の銀河戦争SFアクション『Squadron 42』、来年7月1日配信へ。ハリウッド俳優陣も出演する、“未完の大作”がついに完成",
-   "summary": "Roberts Space Industriesは12月16日、Cloud Imperium Gamesが手がける『Squadron 42』を2027年6月30日に配信開始すると発表した。本作は宇宙MMO『Star Citizen』と世界観を共有するシングルプレイ専用のSFアクションアドベンチャーゲームだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/squadron-42-20261217-485426-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-17T10:32:12+09:00"
-  },
-  {
-   "id": "ed083ee7b3e56abc",
-   "url": "https://automaton-media.com/articles/newsjp/20261217-485385/",
-   "title": "リラックマの新作ゲーム『アニメ リラックマ ごゆるりキャラクロス』発表、来年3月18日発売へ。最大4人協力プレイ対応、みんなでゆったりドット絵パズル",
-   "summary": "イマジニアは12月17日、ピクチャークロスワードパズルゲーム『アニメ リラックマ ごゆるりキャラクロス』を発表した。対応プラットフォームはNintendo Switch 2/Nintendo Switchで、2027年3 […]",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261217-485385-header_2.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-17T10:00:01+09:00"
-  },
-  {
-   "id": "620c272527bb3204",
-   "url": "https://automaton-media.com/articles/newsjp/20261217-485414/",
-   "title": "脱出PvPvEシューター『Marathon』、“無料版”が来年3月に配信へ。フレンドとの協力プレイも対応、いつでも味見できる",
-   "summary": "Bungieは12月17日、『Marathon』の無料版『Marathon：無料スターターエディション』を2027年3月にリリース予定だと発表した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261217-485414-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-17T09:48:37+09:00"
-  },
-  {
-   "id": "5d768137add58239",
-   "url": "https://automaton-media.com/articles/newsjp/20261217-485406/",
-   "title": "『ロックマン』9年ぶり完全新作『ロックマン: デュアル オーバーライド』、4月23日発売へ。“2体で1体”、“重力反転”な新ボス2種お披露目など、新情報も続々",
-   "summary": "カプコンは12月17日、『ロックマン: デュアル オーバーライド』を2027年4月23日に発売すると発表した。本作はアクションゲーム『ロックマン』シリーズの9年ぶりとなる最新作だ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261217-485406-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-17T09:37:28+09:00"
   }
  ]
 }
