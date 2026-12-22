@@ -1,8 +1,63 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T04:09:38+09:00",
+ "generated_at": "2026-12-22T10:33:00+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "ec9af814cf975236",
+   "url": "https://automaton-media.com/articles/newsjp/20261222-486370/",
+   "title": "突如現れた『アランドラ』の怪しいSteam移植版、開発元マトリックスが「一切関与してない」と明言。“勝手移植”疑惑に、本家が動く",
+   "summary": "株式会社マトリックスは12月21日、先日突然公開された『ALUNDRA（アランドラ）』のSteamストアページについて声明を発表。同社が開発・販売等に一切関与していないことを明らかにした。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486370-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-22T10:28:04+09:00"
+  },
+  {
+   "id": "44d59bd9f3b60834",
+   "url": "https://www.4gamer.net/games/032/G103244/20261221045/",
+   "title": "指揮型戦略RPG「ディフェンスゲームの暴君になった: LAST STAGE」，コミケ109に初出展。7人のコスプレイヤーが登場",
+   "summary": "WEBZENは本日，開発中の指揮型戦略RPG「ディフェンスゲームの暴君になった:LASTSTAGE」を，12月29日から31日まで東京ビッグサイトで開催されるコミックマーケット109に出展すると発表した。主要キャラクター6人のコスプレが披露されるほか，オリジナルグッズも用意される。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T10:00:00+09:00"
+  },
+  {
+   "id": "b43fd58c3403e04f",
+   "url": "https://www.4gamer.net/games/059/G105911/20261218019/",
+   "title": "「GATE OF GATES」は，戦略が勝利につながるストラテジーディフェンスゲーム。ダークで重厚なストーリーにも注目［プレイレポ］",
+   "summary": "WEBZENの新作「GATEOFGATES」は，“戦術義体”と呼ばれる少女たちを率いるストラテジーディフェンスだ。ダークな世界観と重厚なストーリーに加え，敵に合わせて編成や配置を見直し，作戦を練る奥深いゲーム性が特徴となっている。CBTのプレイを通じて，本作の魅力を紹介しよう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T09:00:00+09:00"
+  },
+  {
+   "id": "d3f0e2e816bbdb93",
+   "url": "https://www.4gamer.net/games/148/G014821/20261221036/",
+   "title": "メモリ16GB版GeForce RTX 5060 Ti搭載のサイコム製ゲームPC計6製品が「FFXIV 白銀のワンダラー」の推奨認定を取得",
+   "summary": "2026年12月22日，サイコムは，ゲーマー向けPCブランド「G-Master」で販売するデスクトップPC計6製品が，「ファイナルファンタジーXIV：白銀のワンダラー」の推奨認定を取得したと発表した。いずれもGPUにNVIDIAの「GeForceRTX5060Ti16GB」を採用している。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T09:00:00+09:00"
+  },
+  {
+   "id": "2d5914ea26be4220",
+   "url": "https://www.4gamer.net/games/421/G042182/20261221038/",
+   "title": "「映画『ゼルダの伝説』Direct」は12月22日に配信。忘れずに見たい「今週の公式配信番組」ピックアップ",
+   "summary": "「映画『ゼルダの伝説』Direct」が2026年12月22日23：00に配信される。今回もこの1週間で予定されている，ゲームに関連した公式配信番組を中心に，いくつかをピックアップして紹介しよう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-22T08:00:00+09:00"
+  },
   {
    "id": "19d233ccf96f2156",
    "url": "https://automaton-media.com/articles/newsjp/20261222-486360/",
@@ -1566,39 +1621,6 @@
    "published": "2026-12-18T14:38:12+09:00"
   },
   {
-   "id": "19fdf01b8522a4cb",
-   "url": "https://www.4gamer.net/games/036/G103641/20261218017/",
-   "title": "ボカロP・シャノン氏が創設したゲームスタジオのデビュー作「Fuwa! Fuwa! Omurice Simulator Roguelite」，デモ版を公開",
-   "summary": "インクストゥエンターは2026年12月17日，ゲームスタジオ「スタジオ白亜研究室」のデビュー作「Fuwa!Fuwa!OmuriceSimulatorRoguelite」のデモ版をSteamで公開した。同スタジオは，ボカロPであり，自らアニメーションMVも制作するシャノン氏が創設した。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T14:35:42+09:00"
-  },
-  {
-   "id": "4c83b8129c520352",
-   "url": "https://www.4gamer.net/games/000/G100083/20261218016/",
-   "title": "ビジュアルノベル「鉄廻城砦の灰花」，PC向けに本日発売。遺物の回収に訪れた城砦で，考古学者が「死ぬための宝」を探す少女と出会う",
-   "summary": "ビジュアルアーツは本日，新ブランド「VISUALARTSScripts」の第2弾タイトルとなるPCゲーム「鉄廻城砦の灰花」を発売した。本作は，2400年代が舞台のビジュアルノベルだ。考古学者の「ユウマ＝クゼ」は，大企業から極秘の依頼を受け，違法建築物群「鉄廻城砦」で「ある遺物」を回収することになる。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T14:32:07+09:00"
-  },
-  {
-   "id": "e920d3eccceb5acc",
-   "url": "https://www.4gamer.net/games/038/G003821/20261218015/",
-   "title": "「Steamウィンターセール 2026」が本日スタート。「めちゃカメ」「ACE COMBAT 8」など今年発売の新作を含むさまざまなタイトルが対象に",
-   "summary": "Valveは本日（2026年12月18日），さまざまなゲームが割引される大型セールイベント「Steamウィンターセール2026」を開始した。セールの開始に合わせて，注目のセール対象タイトルがピックアップされた公式トレイラーが公開されている。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T14:19:57+09:00"
-  },
-  {
    "id": "e557bd927ef6ace7",
    "url": "https://automaton-media.com/articles/newsjp/20261218-485894/",
    "title": "『白銀の城』にて“マンホールの蓋サーフィン”が白熱。荒ぶる高速人間エアホッケー",
@@ -1608,17 +1630,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-18T14:14:48+09:00"
-  },
-  {
-   "id": "68e20680375f8d34",
-   "url": "https://www.4gamer.net/games/557/G055725/20261218014/",
-   "title": "ゲームボーイミクロ風の小型Androidゲーム機が大幅パワーアップ。「AYANEO POCKET MICRO 2」が2027年1月6日に国内発売",
-   "summary": "2026年12月18日，天空は，AYANEO製の携帯型Androidゲーム機「AYANEOPOCKETMICRO2」の国内正規版を，2027年1月6日に発売すると発表した。税込価格は6万9800円である。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-18T14:06:40+09:00"
   },
   {
    "id": "74916f8232a30303",
@@ -2191,17 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-16T15:42:53+09:00"
-  },
-  {
-   "id": "09aee5d260c22faa",
-   "url": "https://automaton-media.com/articles/newsjp/20261216-485288/",
-   "title": "振るわなかった『Splitgate』開発元、「もうライブサービス作品は作らない」と決意。大ヒットからの転落、閉鎖も考えた“波乱の10年”を語る",
-   "summary": "デベロッパーの1047 Gamesの共同創設者Ian Proulx氏とNicholas Bagamian氏は12月15日、『Splitgate』シリーズおよび『EMPULSE』についての振り返りを公開した。同社は初心に立ち返り、買い切り型の小規模なゲーム開発をおこなっていくそうだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261216-485288-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-16T15:18:30+09:00"
   }
  ]
 }
