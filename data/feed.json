@@ -1,8 +1,74 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T07:06:00+09:00",
+ "generated_at": "2026-12-23T11:31:11+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "2034efe9ddc78b7a",
+   "url": "https://automaton-media.com/articles/newsjp/20261223-486565/",
+   "title": "最大4人協力・“野菜にも襲われる“お料理アクション『Hunt Me a Meal』発表。シカや「ニンジンボクサー」が生えるフシギな畑で、命がけ食材調達",
+   "summary": "Abjad Gamesは、『Hunt Me a Meal』を発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261223-486565-header-1.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-23T11:11:32+09:00"
+  },
+  {
+   "id": "7571dd141ff68df1",
+   "url": "https://automaton-media.com/articles/newsjp/20261223-486557/",
+   "title": "『ライザのアトリエ』チャットAIアプリ『RyzaChat:AI』、アプデで「ライザーショート」なる新機能実装。ライザに質問すると“お返事動画”が届く",
+   "summary": "SpiralAIは12月22日、『RyzaChat:AI ライザと創るあなただけのひと夏の夢物語』のVer 1.2.3のアップデート内容を紹介した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261223-486557-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-23T11:00:47+09:00"
+  },
+  {
+   "id": "7f117c11c05ec173",
+   "url": "https://automaton-media.com/articles/newsjp/20261223-486548/",
+   "title": "傑作メタ2D探索ADV『OneShot』スピンオフ『OneShot: The Pancake Episode』、Steamにて無料で配信開始。10周年記念のパンケーキ作り、レシピもあるから実際に作れる",
+   "summary": "Future Cat Gamesは12月23日、『OneShot: The Pancake Episode』をPC（Steam）向けに無料でリリースした。本作は『OneShot』のスピンオフとなる作品だ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261223-486548-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-23T10:20:54+09:00"
+  },
+  {
+   "id": "4233a099123a9b88",
+   "url": "https://www.4gamer.net/games/037/G103744/20261222001/",
+   "title": "「Football Manager 27」はどのように現実のサッカーを再現しているのか。選手の能力評価や戦術の仕組みを聞いた［インタビュー］",
+   "summary": "2026年11月に発売された「FootballManager27」の開発元・SportsInteractiveにメールインタビューを行った。Unityに移行した前作からの改善点や選手のデータベースの構築，多彩な戦術の再現など，ゲームプレイと“リアル”を支える仕組みに迫る。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-23T10:00:00+09:00"
+  },
+  {
+   "id": "a7524b956ad205c2",
+   "url": "https://www.4gamer.net/games/999/G999905/20261222029/",
+   "title": "ゲームの売上金が受け取れない「デバンキング問題」。実態調査を行うIGDA日本はどのような情報を求めているのか，佐藤 翔氏に聞いた",
+   "summary": "IGDA日本は，ゲーム開発者が直面する「デバンキング問題」に関する実態調査を実施している。売上金の受け取りや口座の利用を拒否されるという問題は，開発者にどのような影響をもたらすのか。調査ではどのような情報を求めているのか。IGDA日本理事の佐藤翔氏に聞いた。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-23T09:00:00+09:00"
+  },
+  {
+   "id": "9c59f4678bf4ad81",
+   "url": "https://automaton-media.com/articles/newsjp/20261223-486541/",
+   "title": "5年かけたゲームを模倣され「AIなら20分、あなたの5年は無駄」と煽られた開発者が悲しみの引退表明。相次ぐ誹謗中傷、もうゲーム作りを楽しめない",
+   "summary": "あるゲーム開発者が、5年以上かけて開発してきたゲームを生成AIを利用して模倣されたと報告。さらに模倣作品の制作者から「AIで20分で作れるゲームに、なぜ人生の5年間を無駄にしたのか」といった罵りまで受けたという。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261223-486541-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-23T08:42:31+09:00"
+  },
   {
    "id": "fa7903228f883cc8",
    "url": "https://automaton-media.com/articles/newsjp/20261223-486528/",
@@ -1599,28 +1665,6 @@
    "published": "2026-12-19T12:00:00+09:00"
   },
   {
-   "id": "0b246b4ea5d87a37",
-   "url": "https://www.4gamer.net/games/991/G999106/20261219005/",
-   "title": "「ちいかわぽけっと」公式グッズ第5弾のテーマは白雪姫とサーカス！ 今回も池袋のPOP UP STOREをひと足先に見てきたゾーイ",
-   "summary": "本日発売「ちいかわぽけっと」公式グッズ第5弾のテーマは「白雪姫」と「サーカス」！ 全国5会場で順次開催されるPOPUPSTOREの東京会場をひと足先に訪れ，むちゃかわな新作グッズや店内の様子をチェックしてきた。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-19T12:00:00+09:00"
-  },
-  {
-   "id": "e4a765670a44b0a3",
-   "url": "https://www.4gamer.net/games/067/G106788/20261216054/",
-   "title": "世界に残された13人の魔法使いの1人となり，王座奪還を目指せ！ デッキ構築とローグライク探索を組み合わせたRPG「ミリアサンズ」発表。CBT参加者を本日から募集",
-   "summary": "NYOTAGAMESは本日，デッキ構築とローグライク探索を組み合わせた新作RPG「ミリアサンズ」を発表した。PCとスマートフォン向けに2027年に配信予定で，第1回クローズドβテスト「起筆テスト」の参加者を本日から募集する。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-19T12:00:00+09:00"
-  },
-  {
    "id": "b7181834c981af41",
    "url": "https://automaton-media.com/articles/newsjp/20261218-486004/",
    "title": "新たなデッキ構築大型RPG『ミリアサンズ』発表。能登麻美子さん出演、ケモミミ騎士や目隠れ女王も出てくるフェチ濃いめ重厚ファンタジー",
@@ -2158,50 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-17T13:32:40+09:00"
-  },
-  {
-   "id": "c3b18c308256cc73",
-   "url": "https://automaton-media.com/articles/newsjp/20261217-485491/",
-   "title": "少女たちの“世知辛い”拠点防衛STG『溶鉄のマルフーシャ』iOS/Android版いきなり配信開始。増税に激化する戦場、過酷な運命がスマホでも遊べるように",
-   "summary": "PLAYISMは12月17日、『溶鉄のマルフーシャ』iOS/Android版を税込790円で配信開始した。スマートフォンやタブレットでも遊べるようになったかたちだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261217-485491-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-17T13:08:59+09:00"
-  },
-  {
-   "id": "02b774e07c7451df",
-   "url": "https://automaton-media.com/articles/newsjp/20261217-485482/",
-   "title": "老舗FPS『Halo』シリーズ最新作の開発に、元Bungieのベテランが“復帰”。『Halo 3』『Halo: Reach』などの映像演出を率いた古豪、今度はActivision傘下で新たに物語手がける",
-   "summary": "『Halo』シリーズの最新作を開発中のActivision傘下のMethodical Gamesに元BungieのCJ Cowan氏が入社した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261217-485482-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-17T12:51:37+09:00"
-  },
-  {
-   "id": "4d17425d0010d804",
-   "url": "https://automaton-media.com/articles/newsjp/20261217-485463/",
-   "title": "『紅の砂漠』開発元の新作オープンワールド『DokeV（ドケビ）』5年ぶりの新映像、いよいよ全貌明らかに。車にスケボーに“傘”で飛行まで、何でもありの大都市フシギ冒険",
-   "summary": "Pearl Abyssは12月16日、『DokeV（ドケビ）』の最新映像を公開した。本作は人々の夢から力を得て成長する生き物ドケビを収集するオープンワールドアクションアドベンチャーゲームだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261217-485463-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-17T12:32:45+09:00"
-  },
-  {
-   "id": "4a397797dfd82780",
-   "url": "https://automaton-media.com/articles/interviewsjp/everbrink-20261217-234342/",
-   "title": "攻撃に乱数なし、10手先まで読んで勝つ4Xローグライクデッキビルダー『Everbrink』。『ハーヴェステラ』の高大輔氏が「作った自分がニヤける」新作を語る",
-   "summary": "株式会社Impachiは11月4日、『Everbrink』を発表した。本作は、高大輔氏が今年1月に設立した同社が開発する4Xローグライクデッキビルダーゲームである。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/everbrink-interview-20261217-001.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-17T12:31:04+09:00"
   }
  ]
 }
