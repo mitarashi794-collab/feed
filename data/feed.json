@@ -1,8 +1,85 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T20:38:08+09:00",
+ "generated_at": "2026-12-25T03:52:19+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "7276418dbcd23493",
+   "url": "https://automaton-media.com/articles/newsjp/20261225-487029/",
+   "title": "高評価ドット絵RPG『Sea of Stars』24時間限定で無料配布中、Epic Gamesストアにて。定価3380円の完全版がタダ",
+   "summary": "Epic Gamesストアにて12月25日、『Sea of Stars: Sunset Edition』の無料配布が開始された。配布期間は12月26日午前1時まで。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487029-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-25T01:47:51+09:00"
+  },
+  {
+   "id": "6425087bfa50c4be",
+   "url": "https://www.4gamer.net/games/070/G107007/20261224044/",
+   "title": "海外限定の「NEW」版も収録する「雷電I・II・DX COLLECTION」（仮称）の制作が決定。「ライデンファイターズ」3部作は本日Steamで発売",
+   "summary": "H2INTERACTIVEは本日（2026年12月24日），「雷電I・II・DXCOLLECTION」（仮称）の制作決定を発表した。「雷電」「雷電II」「雷電DX」の3作品について，海外限定の「NEW」版を含む計9バージョンが収録される。さらに，「ライデンファイターズ」3部作のSteam版も発売された。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-24T23:23:42+09:00"
+  },
+  {
+   "id": "b226b783574bc76a",
+   "url": "https://automaton-media.com/articles/newsjp/20261224-487016/",
+   "title": "傑作STG『雷電』初期三部作が蘇る『雷電I・II・DX COLLECTION（仮称）』発表。海外版も詰め込んだ「9バージョン」収録、便利機能なども搭載へ",
+   "summary": "モスは12月24日、縦スクロール・シューティングゲーム『雷電I・II・DX COLLECTION（仮称）』を発表した。詳細は不明ながら、少なくともSteam向けには登場するものと思われる。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261224-487016-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-24T22:49:06+09:00"
+  },
+  {
+   "id": "90724ea5fef9f0a7",
+   "url": "https://www.4gamer.net/games/999/G999905/20261224042/",
+   "title": "ブシロード，SBIホールディングスと資本業務提携。調達する約23億円はTCG事業に",
+   "summary": "ブシロードは本日（2026年12月24日），SBIホールディングスと資本業務提携契約を締結したことを発表した。SBIホールディングスはブシロードの株式を最大で10.04％取得し，ブシロードの主要株主となる見込みだ。ブシロードが第三者割当で調達する約23億円は，トレーディングカードゲーム事業に充てられる。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-24T21:39:51+09:00"
+  },
+  {
+   "id": "92018adf33283f06",
+   "url": "https://automaton-media.com/articles/newsjp/20261224-486987/",
+   "title": "注目の基本プレイ無料どうぶつライフシム『WonderPaws』来年1月21日よりベータテスト開催へ。もふもふ動物たちと大都市生活、薬を飲めば自分も“ケモノ化”",
+   "summary": "Farlight Gamesは12月24日、都市型ライフシミュレーションゲーム『WonderPaws』のクローズドベータテストを2027年1月21日より実施するとし、参加者の募集を開始した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261224-486987-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-24T21:00:03+09:00"
+  },
+  {
+   "id": "48f341303a5bb739",
+   "url": "https://www.4gamer.net/games/527/G052780/20261224036/",
+   "title": "ゲームとアートを交錯させ，世界そのものを捉え直す試み。「NEW GAME ART ゲームをめぐる新しい芸術とその実践」（ゲーマーのためのブックガイド：第77回）",
+   "summary": "インディーゲームの隆盛によって，ゲームの“お約束”を逆手に取った作品が増えてきている。こうしたアートハウスゲームまたはゲームアートを通じて「ゲームとは何なのか？」を問うたのが，今回紹介する「NEWGAMEARTゲームをめぐる新しい芸術とその実践」である。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-24T21:00:00+09:00"
+  },
+  {
+   "id": "492a7213dc5c0c59",
+   "url": "https://www.4gamer.net/games/022/G102284/20261224041/",
+   "title": "「hololive Dreams」，自作譜面で対戦できる新モード「バラエティバトル」を12月25日に実装。26日からは最大100連分の無料ガチャがスタート",
+   "summary": "QualiArtsは2026年12月23日，リズム＆RPG「hololiveDreams」の公式番組で，12月25日に大型アップデートを実施すると発表した。新モード「バラエティバトル」では，ミスの少なさや入力の正確さなどを競う5つのルールで対戦できる。プレイヤーが作成した譜面も使用可能だ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-24T20:50:16+09:00"
+  },
   {
    "id": "d1b84208583fc1aa",
    "url": "https://www.4gamer.net/games/070/G107006/20261224038/",
@@ -1566,50 +1643,6 @@
    "published": "2026-12-22T14:32:21+09:00"
   },
   {
-   "id": "c6585c5f8f45d161",
-   "url": "https://www.4gamer.net/games/486/G048621/20261222014/",
-   "title": "「原神」，キャラクター「萍末」（ピンマ）の情報を公開。物語初期から登場していた「ピンばあや」がついにプレイアブルキャラクターに",
-   "summary": "HoYoverseは本日，オープンワールドRPG「原神」のキャラクター「萍末」（ピンマ）の情報を公開した。萍末は，塵の魔神「帰終」の死に影響を受け，山を下りて俗世で暮らすことを選んだ仙人だ。神の目は「水」，命ノ星座は「甘露瓶座」。その正体は，原神のなかでも印象的なNPC「ピンばあや」である。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-22T13:52:56+09:00"
-  },
-  {
-   "id": "260f99aa25d87403",
-   "url": "https://www.4gamer.net/games/068/G106899/20261222013/",
-   "title": "OpenAI，最新AI「GPT-Ada」で制作したPCゲーム「CRITTERZ」「Bite Size Town」を無料公開。少人数のチームが2週間で開発",
-   "summary": "OpenAIは現地時間12月21日，自社のAIモデル「GPT-Ada」で制作したPCゲーム「CRITTERZ」と「BiteSizeTown」を無料公開した。少人数のチームが2週間で開発したという。「CRITTERZ」は外部のスタジオが制作中の同名アニメーション映画をゲーム化したもので，「BiteSizeTown」はオリジナル作品だ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-22T13:51:10+09:00"
-  },
-  {
-   "id": "a1b7a47c44e212a1",
-   "url": "https://www.4gamer.net/games/069/G106900/20261222012/",
-   "title": "コンピューターの歴史はこれで学べる。基本プレイ無料の生命進化シム「Cell to Singularity」で新イベントがスタート",
-   "summary": "ComputerLunchは，基本プレイ無料の生命進化シミュレーション「CelltoSingularity」で，コンピューターの歴史をたどる期間限定イベントを開始した。12種類の歴史的な計算機を開放できるほか，ポルトガルの博物館とのコラボによる「ZXSpectrum」のミニゲームも楽しめる。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-22T13:22:46+09:00"
-  },
-  {
-   "id": "83e8b66b90486108",
-   "url": "https://www.4gamer.net/games/858/G085898/20261222010/",
-   "title": "「No, I'm not a Human」，密造酒が作れる「ムーンシャイン・アップデート」を配信。新規エンディング＆イベントも追加",
-   "summary": "CRITICALREFLEXは，Trioskazが開発するホラーゲーム「No,I'mnotaHuman」について，ムーンシャイン・アップデートを配信した。今回のアップデートでは，新たに3つのエンディングのほか，テレビ番組やイベントなどが追加された。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-22T13:08:07+09:00"
-  },
-  {
    "id": "273d7a75f6638894",
    "url": "https://automaton-media.com/articles/reportjp/ake-20261222-486420/",
    "title": "『アークナイツ：エンドフィールド』バージョン2.0先行プレイ感想。「辛さ」のあるストーリー、「理解しやすい」工業要素、「やり込みがいのある」新戦闘コンテンツ。自ら積み残した宿題に応える『エンドフィールド』新進化",
@@ -2169,39 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-18T15:21:44+09:00"
-  },
-  {
-   "id": "a1a5e6ab75eafd8d",
-   "url": "https://automaton-media.com/articles/newsjp/20261218-485903/",
-   "title": "『カオスゼロナイトメア』新キャラ「エーテア」は“状態異常”を消費しまくるコントローラー戦闘員。さらに「出撃」には新機能追加、戦略がもっと多彩に",
-   "summary": "Smilegateは12月16日、『カオスゼロナイトメア』の銀河系災害シーズン6のアップデートについて詳細を発表した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261218-485903-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-18T14:38:12+09:00"
-  },
-  {
-   "id": "e557bd927ef6ace7",
-   "url": "https://automaton-media.com/articles/newsjp/20261218-485894/",
-   "title": "『白銀の城』にて“マンホールの蓋サーフィン”が白熱。荒ぶる高速人間エアホッケー",
-   "summary": "『白銀の城』にてマンホールの蓋を用いて高速移動する奇妙なテクニックが発見されたようだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261218-485894-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-18T14:14:48+09:00"
-  },
-  {
-   "id": "74916f8232a30303",
-   "url": "https://automaton-media.com/articles/newsjp/20261218-485887/",
-   "title": "和風脱出ホラーゲーム『Shadow Corridor 2 雨ノ四葩』、Steam版無料アプデでまさかのマルチプレイ対応。最大4人で一緒に回廊から脱出、マルチ専用ギミックも登場",
-   "summary": "スペースおにぎりゲーム合同会社は12月18日、『Shadow Corridor 2 雨ノ四葩』Steam版にてアップデートを配信した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261218-485887-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-18T12:57:54+09:00"
   }
  ]
 }
