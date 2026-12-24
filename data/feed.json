@@ -1,8 +1,30 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T03:52:19+09:00",
+ "generated_at": "2026-12-25T08:32:26+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "b58e77572ed76440",
+   "url": "https://www.4gamer.net/games/999/G999903/20261208033/",
+   "title": "PS5のディスク生産終了まで約1年。ディスクで“所有”できるゲームとは，実際どんなものなのか？",
+   "summary": "SIEがPlayStation向け新作ゲームのディスク生産を2028年1月に終了すると発表したことは衝撃的なニュースだった。だが実際のところ，現在販売されているタイトルのディスクに収録されているデータ（＝プレイヤーが所有できるゲーム）はどんなものなのだろうか？ 3タイトルで検証してみた。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-25T08:00:00+09:00"
+  },
+  {
+   "id": "2d1c695c3f06ba5b",
+   "url": "https://www.4gamer.net/games/991/G999101/20261224006/",
+   "title": "韓国人の2人に1人はもうゲームを遊ばない？ ゲーム利用率48.2％で4年連続下落。AI利用に対して否定的な意見を持つのはわずか2割未満……302ページの年次調査から，韓国ゲーム市場を読み解いてみる",
+   "summary": "韓国コンテンツ振興院（KOCCA）は2026年12月22日，年次報告書「2026ゲーム利用者調査」を公開した。今年の韓国のゲーム利用率は48.2％で，2022年の74.4％から4年連続の下落。縮む市場の内側で起きている構造変化を追いかけてみよう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-25T07:30:00+09:00"
+  },
   {
    "id": "7276418dbcd23493",
    "url": "https://automaton-media.com/articles/newsjp/20261225-487029/",
@@ -1610,17 +1632,6 @@
    "published": "2026-12-22T15:10:40+09:00"
   },
   {
-   "id": "6dd0d1114d349ac8",
-   "url": "https://www.4gamer.net/games/999/G999902/20261208045/",
-   "title": "ネットのラグや不安定さを抑えて勝ちを狙え。NURO 光が新サービス「ゲーミングルーターオプション」を提供開始【PR】",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-22T15:00:00+09:00"
-  },
-  {
    "id": "11c48a2fff43f0b3",
    "url": "https://automaton-media.com/articles/newsjp/20261222-486453/",
    "title": "ゲーム制作ツール「アクションゲームツクール G」大型アプデで、「オンラインマルチ」「物理演算」など解禁。初の“Godot採用”ツクール、進化続く",
@@ -1630,17 +1641,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-22T14:56:53+09:00"
-  },
-  {
-   "id": "dd1e62e731b363d3",
-   "url": "https://www.4gamer.net/games/999/G999905/20261222017/",
-   "title": "「Portal」のリードデザイナーを務めたキム・スウィフト氏がLarkspur Interactiveを設立。XBOXの元同僚らと新作開発へ",
-   "summary": "Valveの「Portal」や「Left4Dead」の開発に携わったキム・スウィフト氏が，LarkspurInteractiveの設立を発表した。XBOX時代の元同僚らと2026年3月に立ち上げたスタジオで，友人や家族と楽しめるマルチプレイゲームを手掛ける。第1弾タイトルは2027年に発表予定だ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-22T14:32:21+09:00"
   },
   {
    "id": "273d7a75f6638894",
