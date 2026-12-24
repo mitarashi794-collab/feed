@@ -1,8 +1,140 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T08:09:13+09:00",
+ "generated_at": "2026-12-24T12:24:11+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "dc11d9ebc896648e",
+   "url": "https://automaton-media.com/articles/newsjp/20261224-486844/",
+   "title": "セガサターンの“盤面傾け”落ちものパズル『モンスタースライダー』が約30年ぶりに復活、Steamで配信開始。「ソースコードが見つかったから」始まった復刻、勢い余って新要素いっぱい",
+   "summary": "ダットジャパンは12月24日、『モンスタースライダーRE』を発売した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261224-486844-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-24T12:21:19+09:00"
+  },
+  {
+   "id": "0c0beb11b47cf8d4",
+   "url": "https://www.4gamer.net/games/069/G106938/20261222002/",
+   "title": "フィンランドの“いつもの夏”をゲームに。「Finnish Cottage Simulator」開発者に聞く，故郷の暮らしを描く理由［インタビュー］",
+   "summary": "サウナに入り，釣りをして，ビールを飲む。「FinnishCottageSimulator」は，フィンランドのコテージ暮らしがテーマの生活シム。密造酒作りという要素もある本作は，どんな考えで作られたのか。開発元のRANELAGAMESに話を聞いた。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-24T12:00:00+09:00"
+  },
+  {
+   "id": "146d8ebe5955c2b0",
+   "url": "https://www.4gamer.net/games/069/G106976/20261224004/",
+   "title": "「WHITE ALBUM2 Visual Enhanced」，2027年3月25日に発売。イベントビジュアルを拡充し，Steam版は作品初の多言語対応",
+   "summary": "アクアプラスは本日，恋愛アドベンチャーゲーム「WHITEALBUM2VisualEnhanced」を2027年3月25日に発売すると発表した。イベントビジュアルを拡充し，追加ストーリー2作品，ドラマCD5作品，ノベル9作品も収録する。Steam版は作品初の多言語対応となる。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-24T12:00:00+09:00"
+  },
+  {
+   "id": "e79a44687aa2baed",
+   "url": "https://www.4gamer.net/games/369/G036904/20261223016/",
+   "title": "「ファイアーエムブレム ヒーローズ」に紋章士英雄のカミラが参戦。12月25日にスタートするイベントの詳細が公開に",
+   "summary": "任天堂は本日（2026年12月24日），スマホアプリ「ファイアーエムブレムヒーローズ」で，紋章士英雄召喚イベント「暗夜の紋章士カミラ」を2026年12月25日16：00から2027年1月18日15：59まで開催すると発表した。今回は，カミラが紋章士英雄として参戦する。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-24T12:00:00+09:00"
+  },
+  {
+   "id": "41537e10479f65eb",
+   "url": "https://www.4gamer.net/games/069/G106974/20261224003/",
+   "title": "Chilla's Artのホラーゲーム「例外配達」，Switch2/Switch版を本日発売。深夜のアパートで，様子のおかしい住民たちに荷物を届ける",
+   "summary": "レジスタは本日，「例外配達」のSwitch2/Switch版を発売した。本作は，Chilla'sArtが2021年6月にPC向けに発売したホラーゲームの移植作だ。プレイヤーは配達員となり，扉を開けるなり怒り出す人や妙な頼み事をする人に荷物を届ける。移植にあたり，新たなエンディングも追加された。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-24T11:54:04+09:00"
+  },
+  {
+   "id": "8e13f5b8b0264b54",
+   "url": "https://www.4gamer.net/games/993/G099340/20261224005/",
+   "title": "骨董品売買とタロット占いで利益を最大化し，毎週値上がりする家賃に立ち向かう。骨董品店を営むローグライク「Fortune Seller」，Epic Games Storeで無料配布中",
+   "summary": "EpicGamesは，PCゲーム配信プラットフォームEpicGamesStoreにて，骨董品店を営むローグライクゲーム「FortuneSeller」の無料配布を実施している。期間は2026年12月25日1：00まで。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-24T11:48:03+09:00"
+  },
+  {
+   "id": "fe936b2fd0c427ac",
+   "url": "https://www.4gamer.net/games/918/G091829/20261224002/",
+   "title": "「ペルソナ4 リバイバル」，副島成記氏による描き下ろしイラストを公開。コスチュームバリエーション映像の第2弾も",
+   "summary": "アトラスは本日，「ペルソナ4リバイバル」の最新情報を公開した。本作のウィッシュリスト登録数が200万を突破したことを記念した，副島成記氏による描き下ろしイラストが公開されている。さらに，「コスチュームバリエーション映像」第2弾も登場した。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-24T11:43:05+09:00"
+  },
+  {
+   "id": "1b22d6d40fe54cab",
+   "url": "https://www.4gamer.net/games/623/G062311/20261222038/",
+   "title": "250曲以上が追加料金なしで遊び放題！ iPhoneやiPadでドンカッを楽しめる「太鼓の達人 Pop Tap Beat」（今日から始めろApple Arcade #93）",
+   "summary": "毎月4の付く日（4日，14日，24日）に掲載する連載「今日から始めろAppleArcade」では，「AppleArcade」で配信中の200タイトル以上のゲームのなかから毎回1本をチョイスし，オススメポイントを紹介していく。第93回では，「太鼓の達人PopTapBeat」を紹介する。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-24T11:00:00+09:00"
+  },
+  {
+   "id": "7532713f192ec7fa",
+   "url": "https://www.4gamer.net/games/040/G004083/20261222032/",
+   "title": "男色ディーノのゲイムヒヒョー ゼロ：第921回「男色ゲイム大賞2026」",
+   "summary": "今週の「男色ディーノのゲイムヒヒョーゼロ」は，毎年恒例の「男色ゲイム大賞」を発表します。ディーノ選手が2026年にプレイした作品のなかから，独断と気分で受賞作を選びます。権威も利権も忖度もなし。大賞に輝いたのはどのタイトルでしょうか。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-24T11:00:00+09:00"
+  },
+  {
+   "id": "028bd5b83819caca",
+   "url": "https://automaton-media.com/articles/newsjp/brotato-20261224-486833/",
+   "title": "「マルウェア入りMod」相次ぐSteamワークショップ、人気ポテトローグライク『Brotato』も被害に。新規投稿を一時凍結、 今後のModは“審査制”に移行",
+   "summary": "Evil Empireは12月23日、『Brotato』について、Steamワークショップが一時的に停止されていると発表した。いわゆる“マルウェア入りMod”の増加によるもので、今後は審査制を採るようだ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/brotato-20261224-486833-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-24T10:53:01+09:00"
+  },
+  {
+   "id": "84474304342ad3c1",
+   "url": "https://www.4gamer.net/games/476/G047609/20261223045/",
+   "title": "「プロセカ」，クリスマスログインキャンペーンを開催",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-24T10:00:00+09:00"
+  },
+  {
+   "id": "543458510de3ef4b",
+   "url": "https://www.4gamer.net/games/810/G081037/20261221006/",
+   "title": "スマホゲームのセルラン分析（2026年12月10日〜12月16日）。今週の1位は「ホワイトアウト・サバイバル」。2026年の年間国内収益ランキングも",
+   "summary": "世界有数のスマホゲーム大国である日本において，現在最も売れているタイトルをはじめ，さまざまなデータを毎週お届けする本連載。今週の国内収益ランキング1位は「ホワイトアウト・サバイバル」となった。今回は，2026年の年間国内収益ランキングも紹介しよう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-24T09:00:00+09:00"
+  },
   {
    "id": "9eff12de659d7fba",
    "url": "https://automaton-media.com/articles/newsjp/20261224-486805/",
@@ -1401,39 +1533,6 @@
    "published": "2026-12-21T20:25:28+09:00"
   },
   {
-   "id": "a85ef2dd3a72babc",
-   "url": "https://www.4gamer.net/games/915/G091522/20261221043/",
-   "title": "「セガ ウインターDLキャンペーン」，43型テレビなどが当たる抽選会を開始",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-21T20:16:16+09:00"
-  },
-  {
-   "id": "b7545d1d716167c9",
-   "url": "https://www.4gamer.net/games/840/G084066/20261221042/",
-   "title": "「ペルソナ５: The Phantom X」に「P3R」よりエリザベスが登場",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-21T20:13:55+09:00"
-  },
-  {
-   "id": "5095aa02db3cf03c",
-   "url": "https://www.4gamer.net/games/991/G999105/20261221030/",
-   "title": "わしゃがなTVの最新動画では，さとうけいいち監督のお店「オリーブ」で，ピザや季節のメニューを実食。アニメ業界に入ったきっかけなども語ってもらいました",
-   "summary": "本日，声優の中村悠一さんと，フリーライターのマフィア梶田さんによるWeb番組「わしゃがなTV」の最新動画が公開された。番組では，前回に引き続き，さとうけいいち監督がゲスト。さとう監督のお店で，さまざまなメニューを味わいます。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-21T20:00:00+09:00"
-  },
-  {
    "id": "af67eeb208e8a80c",
    "url": "https://automaton-media.com/articles/newsjp/20261221-486348/",
    "title": "「圧倒的に好評」“輪”リズムゲーム『Beatblock』正式リリース。ぐるぐるパドルでビートを刻む人気作、日本語テストも開始",
@@ -1443,61 +1542,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-21T19:46:51+09:00"
-  },
-  {
-   "id": "8e183e14f0454858",
-   "url": "https://www.4gamer.net/games/409/G040963/20261221039/",
-   "title": "「アーケードアーカイブス」年末年始セールがスタート。「エアーコンバット22」や「幕末浪漫第二幕 月華の剣士」など25作品が最大50％オフ",
-   "summary": "ハムスターは本日，「アーケードアーカイブス年末年始セール2026-2027」を開始した。「エアーコンバット22」などナムコの15作品が30％オフとなり，「幕末浪漫第二幕月華の剣士」など「アケアカNEOGEO」の10作品が50％オフとなる。セール期間は2027年1月8日23：59まで。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-21T19:40:14+09:00"
-  },
-  {
-   "id": "db18ec45e4d02ef3",
-   "url": "https://www.4gamer.net/games/068/G106889/20261221037/",
-   "title": "AIが演じる応募者を面接して，村の救世主を見つけ出す「ワケあり？即採用！〜村が地図から消えそうです！〜」，体験版をSteamで公開",
-   "summary": "VTuberの能丸メイト氏は本日，PC用ソフト「ワケあり？即採用！〜村が地図から消えそうです！〜」の体験版をSteamで公開した。本作は，このままでは地図から消えてしまう小さな村の村長として，村を救ってくれる人を採用していく村おこしシミュレーションゲームだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-21T19:27:14+09:00"
-  },
-  {
-   "id": "a73aa62db763e179",
-   "url": "https://www.4gamer.net/games/948/G094864/20261221035/",
-   "title": "要望の多かった“アンダーグロウ”カスタマイズが登場。「Forza Horizon 6」，シリーズ10の無料コンテンツを紹介する開発者動画を公開",
-   "summary": "PlaygroundGamesは2026年12月20日，「ForzaHorizon6」の最新動画「DevTalk:FreeContentUpdate?Underglow,Color-ShiftPaints,&More」を公開した。動画では，シニアゲームデザイナーのWillHume氏と車両デザインディレクターのGehanPathiraja氏が，「シリーズ10」の無料コンテンツを紹介している。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-21T19:07:01+09:00"
-  },
-  {
-   "id": "68e91577311fcd4a",
-   "url": "https://www.4gamer.net/games/068/G106888/20261221033/",
-   "title": "甲鉄城を守りながら各地を巡るタワーディフェンス「甲鉄城のカバネリ 鋼の誓い」が発表に。アニメ放送10周年の節目に事前登録開始",
-   "summary": "CTWは本日，新作ブラウザゲーム「甲鉄城のカバネリ鋼の誓い」を発表し，事前登録の受付を開始した。放送10周年を迎えたTVアニメ「甲鉄城のカバネリ」を題材としており，生駒や無名らとともに，迫りくるカバネを撃退しながら各地を旅するタワーディフェンスゲームだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-21T18:49:15+09:00"
-  },
-  {
-   "id": "36808a90b798824f",
-   "url": "https://www.4gamer.net/games/785/G078534/20261221032/",
-   "title": "開発者も「ほぼ不可能」と語っていた「Blue Prince」のローカライズに有志が挑戦。英語の言葉遊びを取り入れたパズルADVの非公式日本語化MODを公開",
-   "summary": "燻丸氏は2026年12月20日，パズルADV「BluePrince」の非公式日本語化MODをGitHubで公開した。ゲーム内テキストの日本語訳は約34万字に及び。英語の言葉遊びを取り入れたパズルの日本語化にも挑んでいる。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-21T18:42:58+09:00"
   },
   {
    "id": "1f764b394cdea810",
@@ -1531,28 +1575,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-21T17:00:02+09:00"
-  },
-  {
-   "id": "13f3157255515a6e",
-   "url": "https://www.4gamer.net/games/068/G106883/20261221028/",
-   "title": "「Vampire Survivors」のponcleが「Vampire Party」をサプライズリリース。最大4人で石を投げ合うアクション",
-   "summary": "poncleは，パーティーアクション「VampireParty」をSteamで発売した。初代PlayStation時代の「ポイッターズポイント」などに着想を得た作品で，最大4人のプレイヤーが石やミサイル，さらにはほかのプレイヤーを投げ合うドタバタした対戦を楽しめる。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-21T16:39:10+09:00"
-  },
-  {
-   "id": "15ec95150328188a",
-   "url": "https://www.4gamer.net/games/068/G106879/20261221026/",
-   "title": "主人公はデスゲームの犯人。ビジュアルノベルRPG「Sociopath」，日本語に対応した新バージョンの体験版を2027年3月上旬に公開予定",
-   "summary": "Kyaroruは，PC用ソフト「Sociopath」の体験版について，日本語に対応した新バージョンを2027年3月上旬に公開する。本作は，デスゲームの犯人目線で物語が描かれる，サイコホラー要素を含むビジュアルノベルRPGだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-21T16:28:00+09:00"
   },
   {
    "id": "025a65791909380d",
@@ -2180,28 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-17T20:13:52+09:00"
-  },
-  {
-   "id": "6aa7970467500cbd",
-   "url": "https://automaton-media.com/articles/newsjp/20261217-485702/",
-   "title": "基本プレイ無料・地形破壊STG『カオス★スマッシュ』クリスマスイベント開催。“限定武器”無料配布に5種のくじ、豪華聖夜仕様",
-   "summary": "ムーンラビットは12月17日、『カオス★スマッシュ』にてクリスマスイベント「聖夜のクリスマス祭」を開始した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261217-485702-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-17T19:45:15+09:00"
-  },
-  {
-   "id": "1a043e3437fb227c",
-   "url": "https://automaton-media.com/articles/newsjp/20261217-485624/",
-   "title": "2人協力ホラー『リアニマル』最近のレビューが「圧倒的に好評」に急上昇。新大型DLCも配信、今度は異形の会社員ひしめく廃墟ビルへ",
-   "summary": "THQ Nordicが販売する『REANIMAL（リアニマル）』が、発売から約10か月を経てさらに評価を高めている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261217-485624-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-17T19:31:56+09:00"
   }
  ]
 }
