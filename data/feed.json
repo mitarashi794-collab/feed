@@ -1,8 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T23:50:41+09:00",
+ "generated_at": "2026-12-26T05:36:40+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "c6f8149c65c17a93",
+   "url": "https://automaton-media.com/articles/newsjp/20261225-487244/",
+   "title": "タイムループ殺し屋FPS『DEATHLOOP』24時間限定で無料配布中、Epic Gamesストアにて。定価8778円の大作がタダ",
+   "summary": "Epic Gamesストアにて12月26日、『DEATHLOOP』の無料配布が開始された。配布期間は12月27日午前1時まで。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487244-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-26T01:00:07+09:00"
+  },
   {
    "id": "ba3cac02478705ea",
    "url": "https://www.4gamer.net/games/918/G091829/20261225073/",
@@ -13,6 +24,17 @@
    "source_id": "4gamer",
    "category": "news",
    "published": "2026-12-25T23:26:44+09:00"
+  },
+  {
+   "id": "b52e9b466a5ee3ef",
+   "url": "https://automaton-media.com/articles/newsjp/20261225-487229/",
+   "title": "PS5『地球防衛軍6.2』最新生放送まとめ。新生物「危険植物」の“ぞわぞわムーブ”初披露、既存ミッションも敵倍増リニューアル",
+   "summary": "『地球防衛軍6.2 INVADERS FROM ANOTHER WORLD』の既存ミッションの変化、新たな敵「危険植物」に関する新情報を発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487229-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-25T22:48:54+09:00"
   },
   {
    "id": "149becd2f45a1e0c",
@@ -112,6 +134,28 @@
    "source_id": "4gamer",
    "category": "news",
    "published": "2026-12-25T19:01:38+09:00"
+  },
+  {
+   "id": "8d179fc154b3cc21",
+   "url": "https://automaton-media.com/articles/newsjp/20261225-487183/",
+   "title": "文化庁など主催、Steamの国産インディーゲームイベント「JAPAN INDIE GAME 祭」来年3月に開催へ。参加費無料",
+   "summary": "日本のインディーゲーム作品を国内外のユーザーへ広く発信するSteam共同展示イベント「JAPAN INDIE GAME 祭」が実施される。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487183-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-25T18:52:16+09:00"
+  },
+  {
+   "id": "0685d01f3a08b21d",
+   "url": "https://automaton-media.com/articles/newsjp/20261225-487182/",
+   "title": "緊急メンテ中のCygames『アイドルマスター シンデレラガールズ スターライトステージ（デレステ）』12月28日ついにサービス再開へ。AWS移行含む復旧作業が進行中",
+   "summary": "Cygamesは12月25日、『アイドルマスター シンデレラガールズ スターライトステージ（デレステ）』について、12月28日のサービス再開を目指して復旧作業を進めていると告知した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487182-header-1.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-25T18:47:42+09:00"
   },
   {
    "id": "835d864df757f495",
@@ -224,11 +268,44 @@
    "published": "2026-12-25T17:53:59+09:00"
   },
   {
+   "id": "6e03d3f1485f713e",
+   "url": "https://automaton-media.com/articles/newsjp/20261225-487172/",
+   "title": "『パズドラ』の放置ゲーム『タスクバー＆ドラゴンズ』来年3月に「Steamコミュニティマーケット」対応へ。売れるし買える、みんなやりたかったやつ",
+   "summary": "2027年3月上旬には、Steamコミュニティマーケットへの対応が予定されているという。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487172-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-25T17:48:03+09:00"
+  },
+  {
+   "id": "9d39946ede7ae9df",
+   "url": "https://automaton-media.com/articles/newsjp/20261225-487145/",
+   "title": "『白銀の城』のドジっ子メイド「フウ」の“ちゃんと強い”戦法が話題に。顔面全弾ブチ込み反復縦跳び",
+   "summary": "『白銀の城』のプレイアブルキャラのひとり「フウ」について、再び一風変わった戦法が編み出された。実用的なテクニックに加え見た目のインパクトも相まって、SNS上で話題となっている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487145-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-25T17:39:21+09:00"
+  },
+  {
+   "id": "d1e42f5453f59ab1",
+   "url": "https://automaton-media.com/articles/newsjp/20261225-487147/",
+   "title": "『スーパーマリオブラザーズ』、AIによって「1分でいきなりエンディング」バグが発見される。RTA界も騒然、ただし“クリア”と呼べるか否か",
+   "summary": "エンディングに到達するまでのタイムを4分近く更新可能な「任意コード実行（ACE）」バグが発見され、コミュニティを騒がせている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487147-002.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-25T16:50:00+09:00"
+  },
+  {
    "id": "2906e8b89e11bf28",
    "url": "https://automaton-media.com/articles/newsjp/20261225-487135/",
    "title": "Steamの積みゲーを本気で崩そうと「1年で160本以上クリア」したゲーマーあらわる。頭脳と根性のスパルタ消化術、なお今年買ったゲームは100本以上",
    "summary": "“積みゲー”消化に本気で取り組み、1年で160本以上をクリアしたプレイヤーが現れた。しかし、今年新たに購入したゲームは100本以上あるそうだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487135-header.jpg",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487135-header-1.jpg",
    "source": "AUTOMATON",
    "source_id": "automaton",
    "category": "news",
@@ -2125,83 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-19T17:24:17+09:00"
-  },
-  {
-   "id": "02708ab9f2cebaa1",
-   "url": "https://automaton-media.com/articles/newsjp/20261219-486095/",
-   "title": "『League of Legends（LoL）』で勝敗を“事前情報だけで”AIが予測する研究。「3億試合以上」学習して正解率約61％、なんとも言えない",
-   "summary": "『League of Legends』の勝敗予測を、「ゲームが始まる前の事前情報」だけでAIに予測させる研究がおこなわれたという。正解率は61％ほどで、同様の研究から3％程度向上したとされている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261219-486095-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-19T16:10:07+09:00"
-  },
-  {
-   "id": "037ea2091cba3be7",
-   "url": "https://automaton-media.com/articles/newsjp/20261219-486088/",
-   "title": "上級騎士なるにぃ氏、クラファン5000万円集めた開発難航ゲーム『誓いノ淵』の“開発中止”を発表。「ゲーム制作は諦めない」と再起誓うも、発表タイミングなどには非難相次ぐ",
-   "summary": "上級騎士なるにぃ氏は12月18日、『誓いノ淵』の開発を一旦中止することを発表した。今後の対応方針も明かされているが、発表の一週間前に返金受け付けを締め切っていたことなどには批判も寄せられている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261219-486088-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-19T15:16:17+09:00"
-  },
-  {
-   "id": "4cf2a474057139ea",
-   "url": "https://automaton-media.com/articles/newsjp/20261219-486072/",
-   "title": "Steamウィンターセールで“ワケあり男”に堕ちるインディー恋愛ゲーム10選。言葉の通じない「ホラー男子」、勘で育てる「たぶん将来イケメン」、妙な恋に目覚めるチャンス",
-   "summary": "「Steamウィンターセール」の対象作品の中から、ひと癖もふた癖もある男性キャラクターが登場するインディーゲームを紹介していこう。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261219-486072-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-19T14:25:13+09:00"
-  },
-  {
-   "id": "ce7ee08dd091c05b",
-   "url": "https://automaton-media.com/articles/newsjp/20261219-486064/",
-   "title": "『ヴァンサバ』スピンオフ・マルチ対戦アクション『Vampire Party』、Steamにて48時間限定で無料配布中。ちょっと早めの“クリスマスプレゼント”",
-   "summary": "poncleは12月19日、Steamにて『Vampire Party』の無料配布を開始した。配布期間は12月21日午前1時までとなっている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261219-486064-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-19T12:54:14+09:00"
-  },
-  {
-   "id": "b7181834c981af41",
-   "url": "https://automaton-media.com/articles/newsjp/20261218-486004/",
-   "title": "新たなデッキ構築大型RPG『ミリアサンズ』発表。能登麻美子さん出演、ケモミミ騎士や目隠れ女王も出てくるフェチ濃いめ重厚ファンタジー",
-   "summary": "NYOTA GAMESは12月19日、ファンタジーデッキ構築RPG『ミリアサンズ』を発表した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261218-486004-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-19T12:00:00+09:00"
-  },
-  {
-   "id": "f130d3a533309d57",
-   "url": "https://automaton-media.com/articles/newsjp/raft-20261219-486057/",
-   "title": "イカダ漂流サバイバル『Raft』大型拡張「The Deep」発表、2027年初頭リリースへ。新たな舞台は海の底、危険と隣り合わせな沈没遺構探索",
-   "summary": "Redbeet Interactiveは12月19日、サバイバルゲーム『Raft』の新たな大型拡張となる「The Deep」を発表した。舞台を深海に移し、新たな物語が描かれるようだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/raft-20261219-486057-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-19T11:17:28+09:00"
-  },
-  {
-   "id": "07589d505b982d1c",
-   "url": "https://automaton-media.com/articles/newsjp/stonemachia-20261219-486050/",
-   "title": "「チェスの駒」が戦う高評価ソウルライク『Stonemachia』アプデで日本語対応。協力プレイにも対応、天界を目指すパリィしまくり“盤外チェスバトル”",
-   "summary": "Crossfall Gamesは12月18日、『Stonemachia』に向けて無料アップデートを配信した。アップデートでは日本語表示に対応している。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/stonemachia-20261219-486050-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-19T10:22:43+09:00"
   }
  ]
 }
