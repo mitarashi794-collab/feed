@@ -1,8 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T04:26:50+09:00",
+ "generated_at": "2026-12-27T08:44:07+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "1c7d8198bdda350b",
+   "url": "https://automaton-media.com/articles/newsjp/20261227-487324/",
+   "title": "スタイリッシュ荒ぶりリズムゲーム『UNBEATABLE』24時間限定で無料配布中、Epic Gamesストアにて。定価3200円の高評価ゲーム",
+   "summary": "Epic Gamesストアにて12月27日、『UNBEATABLE』の無料配布が開始された。配布期間は12月28日午前1時まで。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261227-487324-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-27T01:00:54+09:00"
+  },
   {
    "id": "b10fc85566daa34a",
    "url": "https://www.4gamer.net/games/013/G101360/20261225072/",
@@ -24,6 +35,28 @@
    "source_id": "4gamer",
    "category": "news",
    "published": "2026-12-26T21:00:00+09:00"
+  },
+  {
+   "id": "fd363511dba352bf",
+   "url": "https://automaton-media.com/articles/newsjp/20261226-487309/",
+   "title": "『Escape from Tarkov』シーズン2まもなく開幕、舞台は青ヘル「国連軍」が支配する“if世界”。新マップに新ボス、「歩きながら弾込め」など新要素も",
+   "summary": "Battlestate Gamesは12月26日、『Escape from Tarkov』のシーズン2「UNTAR Control」を開始した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261226-487309-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-26T19:53:42+09:00"
+  },
+  {
+   "id": "896bcde31e669b0a",
+   "url": "https://automaton-media.com/articles/columnjp/automaton-awards-2026-trophy-20261226-487255/",
+   "title": "​おまけだけど、やっぱり嬉しい、喜び方もいろいろ。AUTOMATONライター陣が選ぶ「2026年で一番嬉しかった実績（トロフィー）」 大賞",
+   "summary": "本稿では、年末企画第1弾としてAUTOMATONライター陣が「今年一番嬉しかった実績」をピックアップ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/automaton-awards-2026-trophy-20261226-487255-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-26T18:34:30+09:00"
   },
   {
    "id": "497b322e0b673b2c",
@@ -2169,39 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-20T14:43:29+09:00"
-  },
-  {
-   "id": "8a4eea92bff670fd",
-   "url": "https://automaton-media.com/articles/newsjp/20261220-486170/",
-   "title": "イカダ漂流サバイバル『Raft』に大型拡張追加へ、2027年初頭予定。『Elin』の世界を「3D化」した実験作『エリンリン(仮)』公開。『ヴァンサバ』今度は『テラリア』とコラボ。今週の見逃せないゲーム記事7選",
-   "summary": "今週のAUTOMATONにて反響の大きかったゲーム紹介系記事を中心に、7本の記事をピックアップ。今週は『Raft』のほか、『Bless You Again』などが話題となった。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261220-486170-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-20T13:23:42+09:00"
-  },
-  {
-   "id": "7a2c26f932d3086e",
-   "url": "https://automaton-media.com/articles/newsjp/20261218-486012/",
-   "title": "注目のデッキ構築大型RPG『ミリアサンズ』、破れタイツ海賊やケモミミ騎士など“太もも”多めなゲーム映像お披露目。戦闘はゴリゴリの戦略カードバトル",
-   "summary": "NYOTA GAMESは12月20日、ファンタジーデッキ構築RPG『ミリアサンズ』の実機プレイ映像を公開した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261218-486012-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-20T12:10:14+09:00"
-  },
-  {
-   "id": "24ce5a25fc7ea78a",
-   "url": "https://automaton-media.com/articles/interviewsjp/20261220-486096/",
-   "title": "『白銀の城』で描かれる「最新技術タイツ」はキャラごとにそれぞれ違うらしい、状況によって変化するらしい。しわタイツ、濡れタイツ、褪せタイツ、光タイツ",
-   "summary": "『白銀の城』のキャラクター「フェイス」に関して、開発チームにさまざまな\"こだわり\"を伺った。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261220-486096-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-20T12:06:33+09:00"
   }
  ]
 }
