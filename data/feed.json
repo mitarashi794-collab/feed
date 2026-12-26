@@ -1,8 +1,52 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T16:25:21+09:00",
+ "generated_at": "2026-12-26T23:56:46+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "b10fc85566daa34a",
+   "url": "https://www.4gamer.net/games/013/G101360/20261225072/",
+   "title": "TVアニメ「機動戦士ガンダムRG XARX-ZERO」，2027年4月放送開始。新作ゲーム「GUNDAM ROGUE ORBIT」と世界観を共有する“RGプロジェクト”の一環",
+   "summary": "フジテレビは本日（2026年12月26日），新作TVアニメ「機動戦士ガンダムRGXARX-ZERO（アレックスゼロ）」を2027年4月から全国ネットで放送すると発表した。本作は，新作アクションゲーム「GUNDAMROGUEORBIT」と世界観を共有する。新たなモビルスーツが登場するPV第2弾も公開された。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-26T22:30:00+09:00"
+  },
+  {
+   "id": "36752b58da4bdc4b",
+   "url": "https://www.4gamer.net/games/387/G038749/20261225030/",
+   "title": "「プリコネフェス2027」は2027年2月13日にオンライン開催。エウロスやラビリスタ（ニューイヤー），アネモネ（ニューイヤー）の発表も",
+   "summary": "Cygamesは本日，アニメRPG「プリンセスコネクト！Re:Dive」の公式番組「プリコネチャンネルRe:Dive第420回〜年末SP放送〜」にて，2027年2月13日にオンライン開催予定の「プリコネフェス2027Starring!」の最新情報を公開した。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-26T21:00:00+09:00"
+  },
+  {
+   "id": "497b322e0b673b2c",
+   "url": "https://automaton-media.com/articles/interviewsjp/20261226-487292/",
+   "title": "人気YouTuber・たっくー氏が作るホラーゲーム『八月三十二日』インタビュー。自身の祖母の家を忠実に再現、数千の怪談を語ってきた男が考える「怖いゲーム」とは",
+   "summary": "本稿では和風ホラーゲーム『八月三十二日』を手がけたたっくー氏にインタビューを実施。同氏はYouTubeチャンネル「たっくーTVれいでぃお」を運営している。YouTuberという立場の同氏がなぜゲーム制作に踏み込んだか、その詳細を訊いた。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261226-487292-image1.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-26T17:11:31+09:00"
+  },
+  {
+   "id": "da9687ffecf2e362",
+   "url": "https://automaton-media.com/articles/newsjp/20261226-487288/",
+   "title": "Steamで開発者の本人確認が「爆速化した」との報告相次ぐ、まずは段階的運用からか。「3か月待ちが5分で終わる」新システム、“審査遅れ”の解消に期待",
+   "summary": "Steamで、開発者の本人確認プロセスが刷新されたとの報告が上がり始めている。部分的な導入と見られるが、審査が速やかに終わるとしてすでに話題となっているようだ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261226-487288-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-26T16:54:35+09:00"
+  },
   {
    "id": "569d3361075db6ae",
    "url": "https://www.4gamer.net/games/375/G037564/20261225017/",
@@ -24,6 +68,28 @@
    "source_id": "4gamer",
    "category": "news",
    "published": "2026-12-26T15:00:00+09:00"
+  },
+  {
+   "id": "925e87030a53f246",
+   "url": "https://automaton-media.com/articles/newsjp/20261226-487281/",
+   "title": "因習村生活シム『ほの暮しの庭』、岐阜県各務原市の「ふるさと納税」の返礼品になる。実は日本一ソフトウェアと縁深い各務原市、寄附すればほのぼのホラー人気作がもらえる",
+   "summary": "日本一ソフトウェアは12月26日、岐阜県各務原市のふるさと納税返礼品に『ほの暮しの庭』が追加されたと発表した。約3万円の寄附をすることで、Nintendo Switch/Nintendo Switch 2/PS5版から選択し、ゲームソフトを受け取ることが可能となっている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261226-487281-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-26T14:28:16+09:00"
+  },
+  {
+   "id": "24def3380d9c8fbd",
+   "url": "https://automaton-media.com/articles/newsjp/20261226-487271/",
+   "title": "開発終了のステルスアクション『Thick As Thieves』、ソースコードをGitHubで公開。“オープンソース化”で作品の未来をコミュニティに託す",
+   "summary": "MegabitとOtherSide Entertainmentは12月23日、『Thick As Thieves』をオープンソース化すると発表した。本作は開発元の人員削減でサポート終了がアナウンスされていたが、ゲームの未来をコミュニティに託すために、オープンソース化したという。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261226-487271-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-26T12:04:02+09:00"
   },
   {
    "id": "a41ddf0c749ae1de",
@@ -1533,28 +1599,6 @@
    "published": "2026-12-23T19:10:20+09:00"
   },
   {
-   "id": "3abfef8379c9d5fd",
-   "url": "https://www.4gamer.net/games/387/G038749/20261223030/",
-   "title": "「プリンセスコネクト！Re:Dive」，12月24日12：00頃にサービス再開予定。お詫びと補てんでジュエル計1万7070個を配布",
-   "summary": "Cygamesは本日（2026年12月23日），12月7日から緊急メンテナンスが続く「プリンセスコネクト！Re:Dive」のサービスを12月24日12：00頃に再開する予定だと発表した。お詫びと補てんとしてジュエル計1万7070個などを配布するほか，対象ガチャを最大140連まで無料で引けるキャンペーンも実施する。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-23T19:08:21+09:00"
-  },
-  {
-   "id": "e92e7b60bcf12aaf",
-   "url": "https://www.4gamer.net/games/069/G106967/20261223029/",
-   "title": "3つのコースと腕前判定機能を備えた「コンソールアーカイブス 雷電DX」，12月24日配信。1997年発売の家庭用版を復刻",
-   "summary": "ハムスターは本日，「コンソールアーカイブス雷電DX」を2026年12月24日に配信すると発表した。セイブ開発が手掛けた縦スクロールシューティング「雷電DX」の家庭用版（1997年発売）を復刻した作品だ。内容の異なる3つのコースを収録し，それぞれに腕前判定機能を備えている。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-23T19:00:00+09:00"
-  },
-  {
    "id": "385fc8776e2ad1d7",
    "url": "https://automaton-media.com/articles/newsjp/20261223-486706/",
    "title": "『プリンセスコネクト！Re:Dive』は12月24日12時ごろサービス再開へ。『グラブル』『ウマ娘』に続き“詫び石”大量配布、無料10連も来る",
@@ -2158,50 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-20T12:06:33+09:00"
-  },
-  {
-   "id": "0aff7a3222f08181",
-   "url": "https://automaton-media.com/articles/newsjp/20261220-486138/",
-   "title": "SF終末世界ADV『1000xRESIST』24時間限定で無料配布中、Epic Gamesストアにて。「圧倒的に好評」博す作品が貰える",
-   "summary": "Epic Gamesストアにて『1000xRESIST』の無料配布が開始された。12月21日午前1時までの期間限定となる。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261220-486138-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-20T01:00:04+09:00"
-  },
-  {
-   "id": "8381822e26a9e604",
-   "url": "https://automaton-media.com/articles/newsjp/20261219-486120/",
-   "title": "Steamの「実績」機能を生かして“ゲーム改善”につなげた開発者の報告が話題に。「体験版の離脱ポイント特定」など、プレイヤーの行動分析に活用",
-   "summary": "海外のとあるゲーム開発者が、体験版に実績を導入したことでプレイ状況を分析でき、ゲーム改善に役立ったと報告。注目を集めている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/header-5.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-19T18:44:42+09:00"
-  },
-  {
-   "id": "a68e94969fda06a3",
-   "url": "https://automaton-media.com/articles/newsjp/20261219-486107/",
-   "title": "『Noita』の“難問目玉だらけ暗号”が6年越しに解読され大騒ぎ。AIの“最後のひと押し”でようやく解決も、「全部人の手で解き切りたかった」と悔しがる声も",
-   "summary": "『Noita』にて2020年の正式リリース時より存在していた暗号が、ついに解読されたとして話題になっている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261219-486107-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-19T18:02:20+09:00"
-  },
-  {
-   "id": "8fb8b60949a1ca0e",
-   "url": "https://automaton-media.com/articles/newsjp/20261219-486114/",
-   "title": "リリースから早速人気な『白銀の城』、★5恒常キャラを選んで貰えるアイテム配布へ。サービス開始直後の太っ腹対応とともに、今後の“積極的&継続的ブラッシュアップ”も誓う",
-   "summary": "Elementaは12月19日、『白銀の城』にて、★5キャラクターおよび★5モーティヴを選んで入手できるアイテムを配布すると発表した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/header-4.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-19T17:24:17+09:00"
   }
  ]
 }
