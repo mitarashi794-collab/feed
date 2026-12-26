@@ -1,8 +1,63 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T10:16:34+09:00",
+ "generated_at": "2026-12-26T16:25:21+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "569d3361075db6ae",
+   "url": "https://www.4gamer.net/games/375/G037564/20261225017/",
+   "title": "「Escape from Tarkov」のSeason2“UNTAR Control”が開幕。4Gamerプロモコード配布中",
+   "summary": "BattlestateGamesは，ハードコアタクティカルFPS「EscapefromTarkov」における大型アップデートおよびSeason2「UNTARControl」の実施を発表した。コンテンツとプレイフィールの両面で大きなテコ入れが行われる。あわせて，4Gamer読者向けのプロモコード配布も案内されている。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-26T16:00:00+09:00"
+  },
+  {
+   "id": "3b398fda0c3f1330",
+   "url": "https://www.4gamer.net/games/476/G047609/20261225054/",
+   "title": "「プロセカ」，総集編イベント「バーチャル・シンガー Memories」を開催",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-26T15:00:00+09:00"
+  },
+  {
+   "id": "a41ddf0c749ae1de",
+   "url": "https://www.4gamer.net/games/039/G103932/20261225032/",
+   "title": "都市伝説を拳で鎮圧せよ。「世界虚構管理連盟: WPCA」クローズドαテストで見えたハンティングアクションの気持ちよさ【プレイレポ】",
+   "summary": "都市伝説の怪異を鎮圧する協力ハンティングアクション「世界虚構管理連盟:WPCA」のクローズドαテストが実施された。本稿では，テスト内で確認できた内容をもとに，本作の舞台や怪異との戦い，2種類の武器の使い心地などを紹介したい。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-26T12:00:00+09:00"
+  },
+  {
+   "id": "249d3099143d11ca",
+   "url": "https://www.4gamer.net/games/448/G044868/20261221040/",
+   "title": "「GTA6」のバイスシティで昼飯にするなら？リトルキューバのパン屋を想像して作るキューバサンド。俺のコラボカフェ：Menu 095",
+   "summary": "毎月第4土曜日に掲載している連載「俺のコラボカフェ」は，現役シェフである大西哲也氏が，さまざまなゲームなどと勝手にコラボし，イメージしたレシピを紹介するというコーナーだ。今回のお題は，シリーズ13年ぶりの新作「GTA6」。作中の大都市バイスシティの街角を思い浮かべながら，ローストポークから手作りするマイアミ風のキューバサンドを教わった。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-26T11:15:00+09:00"
+  },
+  {
+   "id": "c406db9b327f05aa",
+   "url": "https://www.4gamer.net/games/456/G045622/20261225046/",
+   "title": "「勝利の女神：NIKKE」，新年SP放送を12月27日19：00から配信。冬の装いのラプンツェルと紅蓮を描いたビジュアルも公開",
+   "summary": "LevelInfiniteは本日，「勝利の女神：NIKKE」の新年SP放送「アークからの新春だより」を2026年12月27日19：00から配信すると発表した。公式Xアカウントでは，白いベレー帽をかぶった「ラプンツェル」と，赤と白の和装をまとった「紅蓮」のビジュアルも公開された。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-26T11:00:00+09:00"
+  },
   {
    "id": "c6f8149c65c17a93",
    "url": "https://automaton-media.com/articles/newsjp/20261225-487244/",
@@ -1511,17 +1566,6 @@
    "published": "2026-12-23T18:33:57+09:00"
   },
   {
-   "id": "5acd0711d846bed8",
-   "url": "https://www.4gamer.net/games/031/G103121/20261223028/",
-   "title": "「みんなで空気読み。ワールド 韓国Ver.」，発売日が2027年1月28日に決定。韓国の日常を題材にした問題で「空気読めてる度」を診断",
-   "summary": "グラビティゲームアライズは本日，PC/Switch2/Switch/iOS/Android向けの「みんなで空気読み。ワールド韓国Ver.」の発売日が2027年1月28日に決定したと発表した。本作は，日常の場面を描いた問題で「空気読めてる度」を診断するゲームシリーズの最新作で，韓国が舞台になっている。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-23T18:20:18+09:00"
-  },
-  {
    "id": "d2410e0fab489963",
    "url": "https://automaton-media.com/articles/special-column/20261223-486689/",
    "title": "基本プレイ無料『NTE』新キャラ「ニーシャ（CV若山詩音さん）」実装で、ついにビル街を「スイング移動」できる。戦闘でもぶん回す“万能ツインテール”少女",
@@ -1533,28 +1577,6 @@
    "published": "2026-12-23T18:11:58+09:00"
   },
   {
-   "id": "29ea277b82a6a519",
-   "url": "https://www.4gamer.net/games/790/G079033/20261223027/",
-   "title": "「Slay the Spire」シリーズ，Steamワークショップへのマルウェア投稿を受け，MODの自動審査を導入。新たな投稿ルールも案内",
-   "summary": "MegaCritは本日，「ネオーレター」12月号を公開した。マルウェアの投稿を受け，「SlaytheSpire」シリーズのSteamワークショップに導入したMODの自動審査システムについて改めて案内している。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-23T18:01:50+09:00"
-  },
-  {
-   "id": "b8aa5eaae224cfb8",
-   "url": "https://www.4gamer.net/games/069/G106956/20261223023/",
-   "title": "消防士を操り，敵が次々に生まれる火ダネを消せ。「アーケードアーカイブス2 ガズラー」，12月24日に配信",
-   "summary": "ハムスターは本日，「アーケードアーカイブス2ガズラー」を2026年12月24日に配信すると発表した。「ガズラー」は，1983年にテーカンから発売されたアクションゲームだ。消防士のガズラーを操作し，ステージ内で水を補給しながら，敵キャラクターの発生源となる火ダネを，次々に消していく。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-23T18:00:00+09:00"
-  },
-  {
    "id": "07163d7b1705ecc9",
    "url": "https://automaton-media.com/articles/newsjp/20261223-486675/",
    "title": "『ダンガンロンパ』の小高和剛氏率いるトゥーキョーゲームス、“クトゥルフ系の新作ゲーム”を開発中か。独創的な世界観で、「濃密な物語体験」になるらしい",
@@ -1564,28 +1586,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-23T17:35:47+09:00"
-  },
-  {
-   "id": "fde04654a4b497a8",
-   "url": "https://www.4gamer.net/games/050/G105040/20261223026/",
-   "title": "スマホ向け放置型シミュレーション「ガンダム ブリッツオーダー」，事前登録受付を開始。リリース時に登場予定の機体も一部公開",
-   "summary": "バンダイナムコエンターテインメントは本日，スマートフォンアプリ「ガンダムブリッツオーダー」の事前登録受付を開始した。本作は，「ガンダム」シリーズのモビルスーツや戦艦で部隊を編成して戦う放置型シミュレーションゲームだ。リリース時に登場予定の機体のうち，13作品の14機が公開された。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-23T17:23:18+09:00"
-  },
-  {
-   "id": "3d35238a26cb384f",
-   "url": "https://www.4gamer.net/games/069/G106951/20261223022/",
-   "title": "1993年にKONAMIが発売したファンタジーアクション「ガイアポリス 黄金鷹の剣」がアケアカに登場。12月24日配信",
-   "summary": "ハムスターは本日，「アーケードアーカイブス2ガイアポリス黄金鷹の剣」と「アーケードアーカイブスガイアポリス黄金鷹の剣」を2026年12月24日に配信すると発表した。1993年にKONAMIが発売したファンタジーアクションで，3人のキャラクターから1人を選び，装備や経験値で強化しながら世界各地を冒険する。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-23T17:00:00+09:00"
   },
   {
    "id": "480af72c2a4bbd8e",
