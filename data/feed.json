@@ -1,8 +1,52 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T03:55:02+09:00",
+ "generated_at": "2026-12-28T07:55:57+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "a1afbd2109573b2d",
+   "url": "https://www.4gamer.net/games/040/G004099/20261227002/",
+   "title": "4Gamerの1週間を振り返る「Weekly 4Gamer」，2026年12月21日〜12月27日",
+   "summary": "ジングルベルが鳴り響いた2026年12月21日〜12月27日，4Gamerに掲載された記事は238本でした。年内最後となるWeekly4Gamerですが，先週もいつものようにたくさんの記事が掲載されました。なので，こちらも負けずに4Gamerと世界のゲーム業界の1週間を振り返りますよ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-28T07:00:00+09:00"
+  },
+  {
+   "id": "cc8525ab89c3b7b9",
+   "url": "https://automaton-media.com/articles/newsjp/20261228-487419/",
+   "title": "だまし絵パズル『モニュメントバレー3』24時間限定で無料配布中、Epic Gamesストアにて。定価1460円の高評価ゲーム",
+   "summary": "Epic Gamesストアにて12月28日、『UNBEATABLE』の無料配布が開始された。配布期間は12月29日午前1時まで。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261228-487419-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-28T01:00:08+09:00"
+  },
+  {
+   "id": "fe5546f34f53e440",
+   "url": "https://automaton-media.com/articles/columnjp/20261227-487381/",
+   "title": "ゲームの「万人受けするかわからない、でも自分は好きすぎる要素」オブザイヤー。AUTOMATONライター陣が選ぶ、2026年屈指の“偏愛ポイント”",
+   "summary": "本稿では、年末企画第2弾としてAUTOMATONライター陣が「個人的に好きすぎてどうしても伝えたい要素」をピックアップ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261227-487381-header2.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-27T19:18:41+09:00"
+  },
+  {
+   "id": "074cc00c3022ac09",
+   "url": "https://automaton-media.com/articles/now-gaming/20261227-487383/",
+   "title": "『白銀の城』のストーリーがめちゃくちゃよかった。一夜限りの『VA-11 Hall-A』10周年記念ライブは暖かかった。今週のゲーミング",
+   "summary": "Now Gamingは毎週日曜日、各ライターがその週にプレイしたゲームについて、ゆるく書きちらすコーナーです。576回目です。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261227-487383-001.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-27T18:24:51+09:00"
+  },
   {
    "id": "b62a3bb4ed9bf158",
    "url": "https://automaton-media.com/articles/newsjp/20261227-487373/",
@@ -1687,17 +1731,6 @@
    "published": "2026-12-23T19:31:33+09:00"
   },
   {
-   "id": "d26ca1fd36247a26",
-   "url": "https://www.4gamer.net/games/069/G106972/20261223032/",
-   "title": "書いたことが現実になっていく。新聞記者として人面犬の噂を取材して，記事にする「Jinmenken | 人面犬」，Steamストアページを公開",
-   "summary": "RAYBISGAMESは本日，TADAIMAWORKSが開発するPC用ソフト「Jinmenken|人面犬」のSteamストアページを公開した。本作は，日本の地方都市を舞台に，新聞記者として都市伝説を取材する一人称視点の心理的ホラーゲームだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-23T19:22:21+09:00"
-  },
-  {
    "id": "385fc8776e2ad1d7",
    "url": "https://automaton-media.com/articles/newsjp/20261223-486706/",
    "title": "『プリンセスコネクト！Re:Dive』は12月24日12時ごろサービス再開へ。『グラブル』『ウマ娘』に続き“詫び石”大量配布、無料10連も来る",
@@ -2169,39 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-21T12:42:01+09:00"
-  },
-  {
-   "id": "be46bfd2edb77e7b",
-   "url": "https://automaton-media.com/articles/newsjp/20261221-486255/",
-   "title": "超リアル志向FPS『OPERATOR』ついにアルファ版卒業、過去最大の盛り上がり。車両運転システムや「リアルさ追求」新要素も大量で、人気急加速中",
-   "summary": "『OPERATOR』がアルファ版からベータ版へと移行した。本バージョンでは多くのプレイヤーが集まり、Steamにおける最大同時接続プレイヤー数は過去最高記録を大幅に超えている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261221-486255-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-21T12:16:12+09:00"
-  },
-  {
-   "id": "9948a52332d5b7a7",
-   "url": "https://automaton-media.com/articles/newsjp/20261221-486245/",
-   "title": "PS5/PS4向け「Big Winter Sale」開幕。『FFレゾナンス』が初セール、『バイオハザード レクイエム』『エースコンバット8』など今年の代表作もいろいろお安い",
-   "summary": "ソニー・インタラクティブエンタテインメントはPS StoreにてPS5/PS4向けタイトルを対象とした「Big Winter Sale」を開始した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261221-486245-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-21T11:58:50+09:00"
-  },
-  {
-   "id": "ac4b267f9a4d7f87",
-   "url": "https://automaton-media.com/articles/newsjp/20261221-486236/",
-   "title": "3D版ヴァンサバ『Megabonk』作者の正体、実は人気ゲーム開発系YouTuberだった。名前を隠して大ヒット、もう「知名度のおかげ」とは言わせない",
-   "summary": "登録者数378万人のゲーム開発系YouTuberであるDani氏が4年ぶりに動画を投稿。『Megabonk』の作者であることを明かした。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261221-486236-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-21T11:24:55+09:00"
   }
  ]
 }
