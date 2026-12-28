@@ -1,8 +1,41 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T07:55:57+09:00",
+ "generated_at": "2026-12-28T11:53:54+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "c322c12a24930fc4",
+   "url": "https://www.4gamer.net/games/223/G022384/20261225058/",
+   "title": "「チェンクロ」，ユニの生き別れの妹「ドゥエ」が登場するフェスを開催",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-28T11:00:00+09:00"
+  },
+  {
+   "id": "1c522846ce96a143",
+   "url": "https://www.4gamer.net/games/070/G107048/20261228001/",
+   "title": "「大阪ゲームダンジョン2」，作り手たちの年末。Nextフェス中止に悩む人，むしろ好機と見る人。東京の出展枠争いから，3日前に作り始めたゲーム，知事への感謝まで",
+   "summary": "2026年12月26日にマイドームおおさかで開催された「大阪ゲームダンジョン2」の会場レポートをお届けしよう。なぜ大阪に出展したのか，中止になった2月のSteamNextフェスをどう見ているのか。聞いたお話や気になったタイトルを紹介しよう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-28T10:30:00+09:00"
+  },
+  {
+   "id": "d8cf51c11ab385d8",
+   "url": "https://www.4gamer.net/games/036/G003691/20261225038/",
+   "title": "Access Accepted第884回：海外ゲーム通ならプレイしておくべき2026年のタイトル10選",
+   "summary": "2026年も残りわずかとなった。海外ゲーム産業の動向を伝えてきた本連載も，これが年内最後の掲載だ。今年は「グランド・セフト・オートVI」が歴史的な成功を収める一方，生成AIの活用など，ゲーム制作の在り方にも大きな変化が見られた。恒例の年末企画として，今後のゲームデザインや市場の動向を読み解くうえで触れておきたい海外産の10作品を紹介しておこう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-28T08:20:00+09:00"
+  },
   {
    "id": "a1afbd2109573b2d",
    "url": "https://www.4gamer.net/games/040/G004099/20261227002/",
@@ -1687,17 +1720,6 @@
    "published": "2026-12-23T19:46:05+09:00"
   },
   {
-   "id": "81da510f15678819",
-   "url": "https://www.4gamer.net/games/043/G104364/20261223035/",
-   "title": "「maimai でらっくす」，第2回キャラクター人気投票の結果を発表",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-23T19:39:13+09:00"
-  },
-  {
    "id": "afa740d86c931bc3",
    "url": "https://automaton-media.com/articles/newsjp/20261223-486719/",
    "title": "インテルのグラボ「Arc B580」、ドライバー成熟で初期よりも「平均30％」fps向上との検証。NVIDIAやAMDを横目に、“第3の選択肢”がひっそり強化か",
@@ -1707,28 +1729,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-23T19:38:00+09:00"
-  },
-  {
-   "id": "472b94249df942ad",
-   "url": "https://www.4gamer.net/games/387/G038732/20261223034/",
-   "title": "「マビノギモバイル」，賞品が当たる「マビモバ七福くじ」を開催",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-23T19:34:06+09:00"
-  },
-  {
-   "id": "ee15e0b7e8439b20",
-   "url": "https://www.4gamer.net/games/011/G001163/20261223033/",
-   "title": "「メイプルストーリー」，アニメ「キャッチ！ティニピン」とのコラボを開始",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-23T19:31:33+09:00"
   },
   {
    "id": "385fc8776e2ad1d7",
