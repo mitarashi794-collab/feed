@@ -1,8 +1,63 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T20:44:55+09:00",
+ "generated_at": "2026-12-29T07:36:47+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "cf9fafb60787aaa6",
+   "url": "https://automaton-media.com/articles/newsjp/20261229-487668/",
+   "title": "高知能エイリアンから逃げるホラー『エイリアン アイソレーション』24時間限定で無料配布中、Epic Gamesストアにて。定価3980円の高評価ゲーム",
+   "summary": "Epic Gamesストアにて12月29日、『Alien: Isolation（エイリアン アイソレーション）』の無料配布が開始された。配布期間は12月30日午前1時まで。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261229-487668-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-29T01:00:02+09:00"
+  },
+  {
+   "id": "16c980e65129b488",
+   "url": "https://www.4gamer.net/games/999/G999905/20261224028/",
+   "title": "4Gamer年末恒例の「ゲーム業界著名人コメント集」企画。194名のクリエイターや経営者が2026年を振り返り，2027年への抱負を語る",
+   "summary": "毎年恒例の4Gamer年末企画，「ゲーム業界著名人の年末コメント集」を今年もお届けします。本企画は，国内外の著名なクリエイターや経営者を幅広く取り上げて，その年に感心させられたタイトルや注目した人物，新年への抱負などを語ってもらうものです。今回は194名から届いたコメントを一挙掲載します。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T00:00:00+09:00"
+  },
+  {
+   "id": "d81102f69cda1b66",
+   "url": "https://automaton-media.com/articles/newsjp/20261228-487641/",
+   "title": "“運命を書き換える”恋愛ADV『ドリコの図書艦』Switch版来年4月29日発売へ。不良な同僚やレトロ警官、ふたつの時空を超えた恋に落ちる、“10年待った”Rejet完全新作",
+   "summary": "Rejetは12月28日、『ドリコの図書艦』を2027年4月29日にリリースすると発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261228-487641-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-28T21:07:48+09:00"
+  },
+  {
+   "id": "37ebc0d384552ae3",
+   "url": "https://www.4gamer.net/games/550/G055019/20261226001/",
+   "title": "PS5/PS4版「バトオペ2」に「∀ガンダム」と「ターンX」が12月31日に同時参戦。期間限定任務の達成でターンXを入手可能",
+   "summary": "バンダイナムコエンターテインメントは本日（2026年12月28日），PS5/PS4版「機動戦士ガンダムバトルオペレーション2」で，新機体「∀ガンダム」と「ターンX」を12月31日14：00に実装すると発表した。どちらも「月光蝶」を発動できる★5汎用機だ。期間限定の期間限定任務を達成すると，ターンXが手に入る。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-28T21:00:00+09:00"
+  },
+  {
+   "id": "4c66db7ed8114e9b",
+   "url": "https://automaton-media.com/articles/columnjp/20261228-487603/",
+   "title": "ゲームの「そんなことまで起こるのかよ」大賞。AUTOMATONライター陣が選ぶ、2026年最大のビックリ体験",
+   "summary": "本稿では、年末企画第3弾としてAUTOMATONライター陣が「2026年にゲームで味わった驚きの体験」をピックアップ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261228-487603-header3.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-28T20:57:43+09:00"
+  },
   {
    "id": "212d72197cdca4fc",
    "url": "https://www.4gamer.net/games/828/G082877/20261228036/",
@@ -13,6 +68,17 @@
    "source_id": "4gamer",
    "category": "news",
    "published": "2026-12-28T20:41:40+09:00"
+  },
+  {
+   "id": "316f302092ba9923",
+   "url": "https://automaton-media.com/articles/newsjp/20261228-487605/",
+   "title": "中世自由サンドボックスRPG『歴史の終わり』1月11日正式リリースへ。プレイヤーが何もしなくても歴史は動く、NPC世界「介入or見守り」ゲーム",
+   "summary": "インディーゲームレーベルWorldMapは12月28日、『歴史の終わり』を1月11日に正式リリースすると告知した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261228-487605-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-28T20:28:20+09:00"
   },
   {
    "id": "b4d75264d8bfb70d",
@@ -81,6 +147,17 @@
    "published": "2026-12-28T19:40:53+09:00"
   },
   {
+   "id": "dbcbf9a8f80019a7",
+   "url": "https://automaton-media.com/articles/interviewsjp/20261228-487552/",
+   "title": "ゲームをレビューする側から「開発する側」に。自作ゲームを出した老舗レビューサイト管理人にずばり訊く、どれだけ売れた？批評される気持ちは？レビューを書くとき優しくなった？",
+   "summary": "「レビュアー」から個人ゲーム開発者になったfpsunknown氏にインタビューを実施した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261228-487552-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-28T19:04:00+09:00"
+  },
+  {
    "id": "529f682de82de907",
    "url": "https://www.4gamer.net/games/975/G097539/20261228023/",
    "title": "「Finding Polka」が生まれるまでと，ゲームメディアが語るインディーゲームの届け方。第6回「吉Pラジオ・吉Pナイト」レポート",
@@ -112,6 +189,28 @@
    "source_id": "4gamer",
    "category": "news",
    "published": "2026-12-28T18:36:23+09:00"
+  },
+  {
+   "id": "dd0bee77d5520024",
+   "url": "https://automaton-media.com/articles/newsjp/elin-dayori-20261228-486750/",
+   "title": "Steam自由ローグライク『Elin』公式ニュースレター12月号公開。創刊1周年、冒険者諸氏に感謝を込めた“にゃんにゃん”な贈り物も",
+   "summary": "個人開発者noa氏は12月22日、『Elin』のSteamストアページにて「エリンだより – 2026年12月」を公開した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/Elindayori_header013_JP.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-28T18:35:29+09:00"
+  },
+  {
+   "id": "74f711d80d60b701",
+   "url": "https://automaton-media.com/articles/newsjp/20261228-487531/",
+   "title": "経済研究機関が作った国家再建シム『Boom and Bust』Steam版、「96%好評」の好発進。現実で使う経済シミュレーター搭載、書類一つで国が傾くリアルすぎ政治家体験",
+   "summary": "Valtice経済統計研究センターは12月27日、経済戦略シム『Boom and Bust: A Minister's Dilemma』をSteam向けに配信した。経済シミュレーターとしての奥深いリアルさが、さっそく好評を博している。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261228-487531-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-28T18:13:23+09:00"
   },
   {
    "id": "e55c8eba9dca817c",
@@ -1764,28 +1863,6 @@
    "published": "2026-12-24T12:21:19+09:00"
   },
   {
-   "id": "0c0beb11b47cf8d4",
-   "url": "https://www.4gamer.net/games/069/G106938/20261222002/",
-   "title": "フィンランドの“いつもの夏”をゲームに。「Finnish Cottage Simulator」開発者に聞く，故郷の暮らしを描く理由［インタビュー］",
-   "summary": "サウナに入り，釣りをして，ビールを飲む。「FinnishCottageSimulator」は，フィンランドのコテージ暮らしがテーマの生活シム。密造酒作りという要素もある本作は，どんな考えで作られたのか。開発元のRANELAGAMESに話を聞いた。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T12:00:00+09:00"
-  },
-  {
-   "id": "146d8ebe5955c2b0",
-   "url": "https://www.4gamer.net/games/069/G106976/20261224004/",
-   "title": "「WHITE ALBUM2 Visual Enhanced」，2027年3月25日に発売。イベントビジュアルを拡充し，Steam版は作品初の多言語対応",
-   "summary": "アクアプラスは本日，恋愛アドベンチャーゲーム「WHITEALBUM2VisualEnhanced」を2027年3月25日に発売すると発表した。イベントビジュアルを拡充し，追加ストーリー2作品，ドラマCD5作品，ノベル9作品も収録する。Steam版は作品初の多言語対応となる。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T12:00:00+09:00"
-  },
-  {
    "id": "028bd5b83819caca",
    "url": "https://automaton-media.com/articles/newsjp/brotato-20261224-486833/",
    "title": "「マルウェア入りMod」相次ぐSteamワークショップ、人気ポテトローグライク『Brotato』も被害に。新規投稿を一時凍結、 今後のModは“審査制”に移行",
@@ -2125,83 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-22T14:56:53+09:00"
-  },
-  {
-   "id": "273d7a75f6638894",
-   "url": "https://automaton-media.com/articles/reportjp/ake-20261222-486420/",
-   "title": "『アークナイツ：エンドフィールド』バージョン2.0先行プレイ感想。「辛さ」のあるストーリー、「理解しやすい」工業要素、「やり込みがいのある」新戦闘コンテンツ。自ら積み残した宿題に応える『エンドフィールド』新進化",
-   "summary": "サービス開始からまもなく1周年を迎えようとしている『アークナイツ：エンドフィールド』。過去最大のアップデートとなるバージョン2.0を先行してプレイする機会に恵まれたため、その模様をお届けしよう。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/arknights-endfield-v2-20261222-486420-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-22T13:00:15+09:00"
-  },
-  {
-   "id": "f2dd5b1fa889349b",
-   "url": "https://automaton-media.com/articles/reportjp/wuwa-20261222-486398/",
-   "title": "『鳴潮』Ver4.0実装予定の装着型メカを先行して体験してきた。空を飛んだり、海に潜ったり、実質的にバトルで4人目の存在となったりする頼もしいメカ",
-   "summary": "『鳴潮』のVer4.0をひと足早く体験する機会を得た。弊誌は中国・広州で行われたメディア向け試遊イベントに参加し、約2時間試遊した感想を本稿でお届けしたい。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/wuwa-20261222-486398-000.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-22T12:01:24+09:00"
-  },
-  {
-   "id": "2b727ea9cafe6a86",
-   "url": "https://automaton-media.com/articles/interviewsjp/runescape-dragonwilds-20261222-486338/",
-   "title": "マルチ対応サバイバルクラフト『RuneScape: Dragonwilds』で、声優・青木瑠璃子さんは魔法少女“プレイヤー02”になりたい。“全部魔法で解決する”サバクラを試遊",
-   "summary": "東京ゲームショウ2026会場で実施した、『RuneScape: Dragonwilds』のプレイヤーである声優・青木瑠璃子さんへのインタビュー内容をお届けしよう。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/runescape-dragonwilds-20261222-486338-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-22T12:00:17+09:00"
-  },
-  {
-   "id": "c1cd2484274336dd",
-   "url": "https://automaton-media.com/articles/newsjp/20261222-486378/",
-   "title": "東方二次創作“マッスル”対戦アクション『東方肉弾幕』無料版公開。みんな筋肉ムキムキの謎異変に拳で闘う“肉弾幕ごっこ”、製品版とも対戦できる",
-   "summary": "同人ゲームサークル領域ZEROの代表ずっき氏は12月22日、3D対戦アクションゲーム『東方肉弾幕』の無料プレイ版を公開した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486378-header.jpeg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-22T12:00:04+09:00"
-  },
-  {
-   "id": "beba0f1480bf30db",
-   "url": "https://automaton-media.com/articles/newsjp/20261222-486386/",
-   "title": "OpenAIの“3Dゲーム開発にも強い”最新AI「GPT-Ada」発表。2週間で作ったゲーム2本をいきなり無料公開",
-   "summary": "OpenAIは12月21日、3D表現に強い最新AIモデル「GPT-Ada」を発表した。あわせて、GPT-Adaを利用して2週間で作成したという2本のゲームがPC向けに無料公開されている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486386-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-22T11:31:09+09:00"
-  },
-  {
-   "id": "ec9af814cf975236",
-   "url": "https://automaton-media.com/articles/newsjp/20261222-486370/",
-   "title": "突如現れた『アランドラ』の怪しいSteam移植版、開発元マトリックスが「一切関与してない」と明言。“勝手移植”疑惑に、本家が動く",
-   "summary": "株式会社マトリックスは12月21日、先日突然公開された『ALUNDRA（アランドラ）』のSteamストアページについて声明を発表。同社が開発・販売等に一切関与していないことを明らかにした。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486370-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-22T10:28:04+09:00"
-  },
-  {
-   "id": "19d233ccf96f2156",
-   "url": "https://automaton-media.com/articles/newsjp/20261222-486360/",
-   "title": "ぶっ壊れ麻雀ローグライク『黄泉に落ちても麻雀』24時間限定で無料配布中、Epic Gamesストアにて。定価1650円の「圧倒的に好評」ゲーム",
-   "summary": "Epic Gamesストアにて12月22日、『黄泉に落ちても麻雀』の無料配布が開始された。中国式麻雀をベースにデッキ構築ローグライク要素を加えたゲームだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486360-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-22T01:00:57+09:00"
   }
  ]
 }
