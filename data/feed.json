@@ -1,8 +1,151 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T07:36:47+09:00",
+ "generated_at": "2026-12-29T13:40:45+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "e0548a80f115aee5",
+   "url": "https://www.4gamer.net/games/064/G106464/20261222040/",
+   "title": "ぽよぽよ，ぴょこぴょこ，大爆発！ 「タスクバー＆ドラゴンズ」で見つけた，眺めて楽しいモンスターたち",
+   "summary": "「パズル＆ドラゴンズ」のモンスターが画面の片隅で戦う放置ゲーム「タスクバー＆ドラゴンズ」。パズドラをほぼ知らない編集者3人が遊んだら，作業中でもつい見ちゃう！ モンスターの見た目や動き，推し，育て方を語り合いました。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T13:30:00+09:00"
+  },
+  {
+   "id": "4dd9a6df6d31f243",
+   "url": "https://www.4gamer.net/games/477/G047784/20261225033/",
+   "title": "大掃除からゾンビ退治まで。年末年始に遊んでほしいApple Arcadeの6タイトルをピックアップ（今日から始めろApple Arcade特別編）",
+   "summary": "毎月4の付く日に掲載している連載「今日から始めろAppleArcade」。今回は2026年に取り上げた作品のなかから，年末年始に遊んでほしい6タイトルを改めて紹介する。思い思いの年末年始をAppleArcadeで楽しもう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T13:00:00+09:00"
+  },
+  {
+   "id": "564dfd7dc2521d6d",
+   "url": "https://www.4gamer.net/games/048/G104888/20261225027/",
+   "title": "1990年代の中国を舞台とするホラーゲーム「叫魂」，体験版をSteamで本日配信。翡翠ホテルに隠された過去の秘密に迫る",
+   "summary": "中国・上海を拠点とするゲーム開発チーム12AMBLACKOUTは本日，新作ホラーゲーム「叫魂」のPC向け体験版をSteamで配信した。1990年代の中国を舞台に，当時の暮らしや民間信仰を織り交ぜながら恐怖を描く作品だ。体験版では，翡翠ホテルを探索し，そこに隠された過去の出来事を探っていく。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T12:00:00+09:00"
+  },
+  {
+   "id": "f893c2cd8d5d80d8",
+   "url": "https://www.4gamer.net/games/759/G075961/20261221054/",
+   "title": "友達と歩いた先に，こんな景色があったとは――「Big Walk」の衝撃を語らせてほしい",
+   "summary": "HouseHouseが生み出した協力型パズルアドベンチャー「BigWalk」は，世界中で大絶賛を受けたインディーゲームだ。ほかのマルチプレイゲームと何が違い，どんな体験が待っているのか。本作をまだ知らない読者に向けて，ネタバレを極力避けながら紹介したい。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T11:30:00+09:00"
+  },
+  {
+   "id": "5b58721e737c8533",
+   "url": "https://www.4gamer.net/games/038/G003821/20261221034/",
+   "title": "2026年のSteam新作リリース数が初の3万本突破。前年比約1.6倍の急増，調査データから見るPCゲーム市場の現在地",
+   "summary": "市場調査企業SensorTowerの「VideoGameInsights」の推定データから2026年のSteam市場を振り返る。新作リリース数は12月20日時点で初の3万本を突破し，前年比約1.6倍と急増した。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T11:00:00+09:00"
+  },
+  {
+   "id": "5f24bd20b2bc5aa4",
+   "url": "https://www.4gamer.net/games/521/G052100/20261225064/",
+   "title": "「NGS ヘッドライン WAVE」，本日21：00より配信。 1月のアップデート情報，2027年ロードマップを紹介",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T11:00:00+09:00"
+  },
+  {
+   "id": "8d968252c929dedc",
+   "url": "https://www.4gamer.net/games/029/G002975/20261219013/",
+   "title": "価格高騰でPC選びが難しい今こそお勧めしたい。ゲーム向けPC「GALLERIAスペシャルエディション」の魅力と実力【PR】",
+   "summary": "PCパーツの価格高騰が続き，ゲーム向けPCの購入を検討している人にとっては，ツラい昨今。選ぶなら，価格対性能比に優れるだけでなく，長く使える拡張性を持った製品を選びたい。そこで紹介したいのが，「GALLERIAスペシャルエディション」のエントリー向けモデルだ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T10:45:00+09:00"
+  },
+  {
+   "id": "d1e5e5bc25de9874",
+   "url": "https://www.4gamer.net/games/999/G999903/20261225012/",
+   "title": "年末年始に遊ぶ作品に迷う人へ。3000円以内で買えるオススメ作品17本を紹介する「Nintendo Switch 2＆Switch向けDLゲーム特集 2026」をお届け！",
+   "summary": "帰省の道中は「VampireSurvivors」，実家に着いたらみんなで「PICOPARK2」，残りの休みは「StardewValley」でスローライフ――この3本，まとめて買っても2959円！本稿では，3000円以内で買えるNintendoSwitch2＆Switch向けのオススメ作品17本をまとめてご紹介。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T10:30:00+09:00"
+  },
+  {
+   "id": "bfd356101680afcd",
+   "url": "https://www.4gamer.net/games/458/G045823/20261222015/",
+   "title": "30年来の壁を，たった1時間でクリア！ 「ぷよぷよ」プロ選手のアドバイスで，腕もやる気も上がったコーチングの模様をレポート【PR】",
+   "summary": "「ぷよぷよ」の腕がさっぱり上がらない編集者に，「プロ選手のコーチングを受けてみませんか」という話が舞い込んだ。それなら大きな連鎖を組めるかも……！ いや，さすがのプロも手の施しようがないのでは……？ そんな期待と不安が入り混じった指導の模様をレポートしよう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T10:15:00+09:00"
+  },
+  {
+   "id": "a043677702fb55d9",
+   "url": "https://www.4gamer.net/games/924/G092413/20261215032/",
+   "title": "「インディー」とは何か。なぜ大手は「インディー」にこだわるのか。渦中のScott Millard氏が語る，ゲーム業界の約30年と創作の自由の現在地［インタビュー］",
+   "summary": "業界の誰もが答えられない（答えたくない）「インディーとは何か」という問いに，真っ向から正面から答えてくれる人がいた。「これこそが正解である」と言うつもりはないが，筋の通った1つの意見として，ぜひお読みいただきたい。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T10:00:00+09:00"
+  },
+  {
+   "id": "cf19f7dde3f091da",
+   "url": "https://www.4gamer.net/games/991/G999106/20261210031/",
+   "title": "誰得かと思ったら発見だらけ！ 4Gamer女子部（仮）メンバー3人で語る「オタクの年末の過ごし方」",
+   "summary": "「年末はドールを作ります」「え……？」。過ごし方がバラバラな編集部の3人が，グッズ収納やぬいケア，コミケ，海外旅行，お守りまで，オタクの年末年始を語り合いました。今ってこんなものがあるんだ！ という発見も。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T09:00:00+09:00"
+  },
+  {
+   "id": "9c077a01092b74c7",
+   "url": "https://www.4gamer.net/games/038/G003821/20261223012/",
+   "title": "可処分時間があっというまに吹き飛んでいくインクリメンタルの世界。Steamで1000円以下で買える良作10本を紹介",
+   "summary": "数字が増える。その数字で，もっと数字を増やす。ただそれだけなのに，気づけば朝になっているのがインクリメンタルです。本稿では2026年に登場した新作を中心に，熱中必至の10タイトルを紹介します。年末年始の手持ち無沙汰な時間を，ドーパミンまみれにしてやりましょう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T08:00:00+09:00"
+  },
+  {
+   "id": "d78c171a32557a4e",
+   "url": "https://www.4gamer.net/games/421/G042182/20261228027/",
+   "title": "「TYPE-MOON Project 大晦日TVスペシャル2026」は12月31日に配信。忘れずに見たい「今週の公式配信番組」ピックアップ",
+   "summary": "テレビでも放送される番組「TYPE-MOONProject大晦日TVスペシャル2026」は，2026年12月31日22：00から配信予定だ。今回もこの1週間で予定されている，ゲームに関連した公式配信番組を中心に，いくつかをピックアップして紹介しよう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T08:00:00+09:00"
+  },
   {
    "id": "cf9fafb60787aaa6",
    "url": "https://automaton-media.com/articles/newsjp/20261229-487668/",
@@ -1588,17 +1731,6 @@
    "published": "2026-12-24T18:49:10+09:00"
   },
   {
-   "id": "c48e8f5878689f61",
-   "url": "https://www.4gamer.net/games/034/G103463/20261224030/",
-   "title": "「イントゥ・ザ・デッド：ダーケスト・デイズ」，6組12人の主人公やシェルター運営を紹介。物資が限られた街からの脱出を目指す",
-   "summary": "スパイク・チュンソフトは，2027年3月12日に発売予定の「イントゥ・ザ・デッド：ダーケスト・デイズ」の最新情報を公開した。主人公は，異なる能力や固有の物語を持つ6組12人だ。ゾンビがあふれる街での物資調達や，生存者に仕事を割り当てるシェルター運営といった仕組みが明らかになった。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T18:47:54+09:00"
-  },
-  {
    "id": "751118e40c5472d2",
    "url": "https://automaton-media.com/articles/newsjp/20261224-486910/",
    "title": "ゲームで敵から必死に逃げるのは不快……と思いきや「楽しい」可能性示す研究結果。敵が迫るほど“内心ノリノリ”か",
@@ -1608,61 +1740,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-24T18:35:30+09:00"
-  },
-  {
-   "id": "106d673cb0fc9e70",
-   "url": "https://www.4gamer.net/games/070/G107001/20261224027/",
-   "title": "精密エイムが求められる2Dガンアクション「Project Revenant」，PS5向け体験版の配信がスタート",
-   "summary": "MAYFLYは本日（2026年12月24日），開発中の2D横スクロールガンアクション「ProjectRevenant」のPS5向け体験版をPlayStationStoreで配信開始した。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T18:18:04+09:00"
-  },
-  {
-   "id": "0320bf5c470e1b1c",
-   "url": "https://www.4gamer.net/games/999/G999905/20261224026/",
-   "title": "任天堂，AIによる画像認識技術に長けたPUXの連結子会社化を発表。「ポケットモンスター X・Y」などに画像認識エンジン「FaceU」を提供している会社",
-   "summary": "任天堂は本日，ソフトウェア開発会社PUXを2027年4月に連結子会社化すると発表した。PUXはAIを活用した画像認識技術に強みを持ち，「ポケットモンスターX・Y」などに画像認識エンジン「FaceU」を提供している。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T18:12:22+09:00"
-  },
-  {
-   "id": "81286654768807c9",
-   "url": "https://www.4gamer.net/games/037/G103778/20261224023/",
-   "title": "育成シミュレーション「グリザイア 集結の百果」，スマホ向けにリリース。初代主人公の娘を名乗る6人の少女が，20年後の未来から現れる",
-   "summary": "CLYREは本日，スマートフォンアプリ「グリザイア集結の百果」のAndroid版をリリースした。iOS版は12月21日から配信されている。本作は，「グリザイア」シリーズの歴代キャラクターが集う育成シミュレーションゲームだ。すごろく形式のトレーニングでキャラクターを育て，5人を選んでバトルに挑む。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T18:07:02+09:00"
-  },
-  {
-   "id": "6f47c573f8a90c1a",
-   "url": "https://www.4gamer.net/games/068/G106818/20261215036/",
-   "title": "自分の台詞と行動で運命を切り拓く。自由入力で物語を動かせる対話型ストーリーアプリ「ISEKAI ZERO」の遊び方を教えます【PR】",
-   "summary": "用意された選択肢から答えを選ぶのではなく，主人公の台詞や行動を日本語で自由に入力して物語を楽しめる。対話型ストーリー（AIロールプレイ）アプリ「ISEKAIZERO」の基本的な遊び方，入力によって変わる会話，そして注目の作品では「どんな役になって，何を体験できるか」をまとめて紹介しよう。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T18:00:00+09:00"
-  },
-  {
-   "id": "682bd0a4083d968f",
-   "url": "https://www.4gamer.net/games/999/G999905/20261224024/",
-   "title": "「ドラゴンボールZ」のトランプ全6種がクラウドファンディング中。香港のTCCが公式ライセンス取得をアナウンス",
-   "summary": "香港のトランプメーカーTCCは，公式ライセンスを取得したとする「ドラゴンボールZ」のトランプ「DragonBallZPlayingCards」のクラウドファンディングを実施している。期間は2027年1月4日23：58まで。悟空の変身やアニメの名シーン，フリーザ編などをテーマとした全6種が用意される。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T17:58:07+09:00"
   },
   {
    "id": "45f01e074fe4db29",
@@ -1676,28 +1753,6 @@
    "published": "2026-12-24T17:57:16+09:00"
   },
   {
-   "id": "d3e040517ca5fedf",
-   "url": "https://www.4gamer.net/games/999/G999902/20261224022/",
-   "title": "ホロライブ「一伊那尓栖」コラボデザインのピラーレスPCケースやキーキャップ＆マウスパッドの第2次予約受付がスタート",
-   "summary": "2026年12月24日，リンクスインターナショナルは，「ホロライブ」所属の一伊那尓栖さんと，PC周辺機器メーカーのHYTEがコラボしたPCケース「HYTEY70TINinomaeIna'nis」および，キーキャップ＆マウスパッドのセットの第2次予約受付を開始した。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T17:42:48+09:00"
-  },
-  {
-   "id": "9f6b258cc293ab86",
-   "url": "https://www.4gamer.net/games/999/G999902/20261222044/",
-   "title": "「ウルトラワイドディスプレイ」って実際どうなの？ PCゲーマーなら一度は抱く疑問を「INNOCN 49Q1R」で確かめてみた",
-   "summary": "「一度使うとやめられない」という話をよく耳にするウルトラワイドディスプレイ。49インチサイズで解像度5120×1440ドット，横幅120cmを超える湾曲型ディスプレイ「INNOCN49Q1R」で確かめてみた。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T17:00:00+09:00"
-  },
-  {
    "id": "365b9fe2a2a8a064",
    "url": "https://automaton-media.com/articles/newsjp/20261224-486908/",
    "title": "Nintendo Switch 2/Switch向けセール、約730本の大量追加。Switch 2版『ヒューマン フォール フラット』が初セール、『HADES II』『Unrailed 2』が最安値級などいろいろお安い",
@@ -1707,17 +1762,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-24T16:55:48+09:00"
-  },
-  {
-   "id": "bf54fa18cdbf0643",
-   "url": "https://www.4gamer.net/games/069/G106995/20261224021/",
-   "title": "「みんなで探せ！マドリカ不動産の出口」，Switch2向けに本日発売。画面を見る1人の言葉を頼りに，紙のタイルで間取り図を作る協力パズル",
-   "summary": "ギフトテンインダストリは本日，Switch2向けソフト「みんなで探せ！マドリカ不動産の出口」を発売した。本作は，2人から4人でテーブルを囲んで遊ぶ協力パズルゲームだ。迷宮になったオフィスから友人を助け出すため，画面を見る1人は中の様子を言葉で伝え，ほかの人は印刷した紙のタイルで間取り図を作る。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T16:45:48+09:00"
   },
   {
    "id": "17cc2cd04534a655",
@@ -1742,28 +1786,6 @@
    "published": "2026-12-24T16:16:33+09:00"
   },
   {
-   "id": "b2ceb495646904b0",
-   "url": "https://www.4gamer.net/games/960/G096075/20261224019/",
-   "title": "「銀魂 すまほ ばとるくろにくる」，2027年2月24日12：00にサービス終了。最終日まで復刻ガチャや覚醒イベントを開催予定",
-   "summary": "セガは2026年12月23日，スマートフォン向けコマンドバトルRPG「銀魂すまほばとるくろにくる」のサービスを2027年2月24日12：00に終了すると発表した。2026年2月4日のサービス開始から約1年での終了となる。残りの期間は復刻ガチャや覚醒イベントが開催される予定だ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T16:06:16+09:00"
-  },
-  {
-   "id": "5aa357706700ba21",
-   "url": "https://www.4gamer.net/games/069/G106990/20261224017/",
-   "title": "「明日こそダイエットだ」を137回繰り返したら，親切な悪魔が減量プランを用意してくれた。デッキ構築型ストラテジー「食与罪 Feast&Sin」発表，Steamストアページを公開",
-   "summary": "BigDaeHwaeLabは本日，PC向け新作「食与罪Feast&Sin」を発表した。悪魔と28日間のダイエット契約を結んだ主人公が，摂取カロリーに気を配りながら，料理カードでポーカーの役を作り，食欲を満たしていく。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T15:52:14+09:00"
-  },
-  {
    "id": "7ee4f8aa50d46afe",
    "url": "https://automaton-media.com/articles/newsjp/20261224-486898/",
    "title": "『ウィザードリィVI 禁断の魔筆』Steam移植版、“選べる冒険モード”など新要素お披露目。味わいそのまま、ちゃんと現代仕様に",
@@ -1773,28 +1795,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-24T15:37:35+09:00"
-  },
-  {
-   "id": "5db69ca29dd934cd",
-   "url": "https://www.4gamer.net/games/760/G076023/20261224018/",
-   "title": "巨人警官の監視から逃れる脱出シム「Militsioner」の体験版がアップデート。雪に覆われた街からの脱出に挑め",
-   "summary": "TALLBOYSは，CRITICALREFLEXがパブリッシングを行う一人称視点の脱出シミュレーション「Militsioner」のPC向け体験版をアップデートした。街全体が雪に覆われたほか，巨人警官をひどく失望させると猛吹雪が発生するようになり，1分ごとの自動セーブも実装された。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T15:04:32+09:00"
-  },
-  {
-   "id": "fc49aca057f50b47",
-   "url": "https://www.4gamer.net/games/069/G106984/20261224016/",
-   "title": "スマホ向け謎解きゲーム「コードギアス 反逆のルルーシュ ゼロからの指令」，本日発売。黒の騎士団の一員として，ゼロが出す謎に挑む",
-   "summary": "TIAMは本日，スマートフォンアプリ「コードギアス反逆のルルーシュゼロからの指令」を発売した。本作は，アニメ「コードギアス反逆のルルーシュ」をもとにした謎解きゲームだ。プレイヤーは，仮面の男・ゼロが出す謎を解き，ゼロの信頼を得ていく。謎は，松丸亮吾氏が率いる「RIDDLER」が制作した。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T14:41:45+09:00"
   },
   {
    "id": "40c9ec83c90d0c32",
