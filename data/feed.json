@@ -1,8 +1,96 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T13:40:45+09:00",
+ "generated_at": "2026-12-29T22:38:27+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "3aee9e91021908f0",
+   "url": "https://www.4gamer.net/games/521/G052100/20261228033/",
+   "title": "「PSO2 NGS」，2027年前半ロードマップや1月アップデート情報を公開。6〜7月に4年ぶりとなる新クラス追加",
+   "summary": "セガは本日（2026年12月29日），オンラインRPG「PSO2ニュージェネシスver.2」の公式番組「NGSHeadlineWAVE」を配信した。番組で案内された2027年1月のアップデート内容および2027年の展開方針の要点をまとめよう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T22:30:00+09:00"
+  },
+  {
+   "id": "e7edcb2f83852124",
+   "url": "https://www.4gamer.net/games/635/G063504/20261229002/",
+   "title": "プロシーンで活躍する格闘ゲーマーに聞く，2026年の振り返りと2027年への抱負。今年は過去最多となる計120人が参加",
+   "summary": "年末の恒例企画「プロシーンで活躍する格闘ゲーマーアンケート」をお届けする。世界規模の大会で若手選手の躍進が目立ち，新たな競技タイトルも登場するなど，格闘ゲームシーンがさらなる広がりを見せた2026年。今年は計120人の選手に，この1年を振り返ってもらうとともに，2027年に向けての抱負を聞いた。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T20:00:00+09:00"
+  },
+  {
+   "id": "d73020f76f4026b9",
+   "url": "https://www.4gamer.net/games/009/G100911/20261229001/",
+   "title": "「ガールズフロントライン：ブルーコブナント」，公式サイトで事前登録の受付を開始。コミックマーケット109にも出展中",
+   "summary": "サンボーンジャパンは本日（2026年12月29日），シリーズ最新作の協力型PVEシューター「ガールズフロントライン：ブルーコブナント」（PC/iOS/Android）の事前登録受付を公式サイトで開始した。2027年内の配信を予定している。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T16:39:40+09:00"
+  },
+  {
+   "id": "3f93dc9dad5470f4",
+   "url": "https://www.4gamer.net/games/991/G999110/20261228025/",
+   "title": "移動距離は40万km。2026年の海外取材，1月のソウルから12月のロサンゼルスまでを振り返る",
+   "summary": "2026年，4Gamerのスタッフは海外取材に36回出かけました。行き先は12の国と地域で，移動距離はおよそ40万km。地球から月までの距離を超えました。ゲームショウに開発者会議，スタジオ訪問，発売前のタイトルの先行体験会と，現地で取材して掲載した記事を1月から順に振り返ります。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T16:00:00+09:00"
+  },
+  {
+   "id": "c22b9690796b10ef",
+   "url": "https://www.4gamer.net/games/393/G039361/20261225050/",
+   "title": "「D2メガテン」，公式番組「9周年記念悪魔登場スペシャル」を12月30日に配信",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T16:00:00+09:00"
+  },
+  {
+   "id": "9385887487e64dc0",
+   "url": "https://www.4gamer.net/games/226/G022697/20261225047/",
+   "title": "「セガNET麻雀 MJ」，番組「2027新春！MJ王決定戦」を1月6日に配信",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T15:00:00+09:00"
+  },
+  {
+   "id": "f7ce9d27e68eab71",
+   "url": "https://www.4gamer.net/games/476/G047609/20261225055/",
+   "title": "「プロセカ」，“行く年来る年毎日楽曲追加キャンペーン”を開催",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-29T15:00:00+09:00"
+  },
+  {
+   "id": "01dc3f1867b86662",
+   "url": "https://automaton-media.com/articles/newsjp/20261229-487723/",
+   "title": "美少女RTS『政剣マニフェスティア』Steam版、突然のアプデ再開。「サービス終了」「運営元解散」を乗り越えたゲーム",
+   "summary": "デベロッパーの三輪光氏は12月29日、戦略シミュレーションゲーム『政剣マニフェスティア』向けに大型アップデートを配信した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261229-487723-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-29T13:57:45+09:00"
+  },
   {
    "id": "e0548a80f115aee5",
    "url": "https://www.4gamer.net/games/064/G106464/20261222040/",
@@ -26,6 +114,28 @@
    "published": "2026-12-29T13:00:00+09:00"
   },
   {
+   "id": "e47c0a0aa255038c",
+   "url": "https://automaton-media.com/articles/newsjp/20261229-487711/",
+   "title": "SF恋愛美少女ゲーム『アインシュタインより愛を込めて＋APOLLOCRISIS』Nintendo Switch向けに来年4月15日発売へ。壮大な夏のSFラブストーリーが「全年齢版」に",
+   "summary": "株式会社プロトタイプは12月29日、『アインシュタインより愛を込めて＋APOLLOCRISIS』を2027年4月15日に発売すると告知した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261229-487711-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-29T12:25:08+09:00"
+  },
+  {
+   "id": "fd4135dcfed674b4",
+   "url": "https://automaton-media.com/articles/reportjp/jiaohun-20261229-487688/",
+   "title": "新たなサイコホラー『叫魂JIAOHUN』先行プレイ感想。美しさは不穏さに、オリエンタルは不気味さに、ディテールで勝負する写実派ホラーゲーム",
+   "summary": "『叫魂JIAOHUN』の試遊会に参加する機会に恵まれたため、そのプレイフィールをお伝えする。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261229-487688-001.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-29T12:00:41+09:00"
+  },
+  {
    "id": "564dfd7dc2521d6d",
    "url": "https://www.4gamer.net/games/048/G104888/20261225027/",
    "title": "1990年代の中国を舞台とするホラーゲーム「叫魂」，体験版をSteamで本日配信。翡翠ホテルに隠された過去の秘密に迫る",
@@ -46,6 +156,17 @@
    "source_id": "4gamer",
    "category": "news",
    "published": "2026-12-29T11:30:00+09:00"
+  },
+  {
+   "id": "6d41c083126e24a8",
+   "url": "https://automaton-media.com/articles/columnjp/20261228-487654/",
+   "title": "気づけばこんなに時間溶けてた。AUTOMATONライター陣が振り返る「2026年一番長く遊んだゲーム」",
+   "summary": "本稿では、年末企画第4弾としてAUTOMATONライター陣が「2026年に一番長く遊んだゲーム」をピックアップ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261228-487654-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-29T11:27:57+09:00"
   },
   {
    "id": "5b58721e737c8533",
@@ -1621,17 +1742,6 @@
    "published": "2026-12-24T20:50:16+09:00"
   },
   {
-   "id": "d1b84208583fc1aa",
-   "url": "https://www.4gamer.net/games/070/G107006/20261224038/",
-   "title": "仲間と一緒に地球をまるごと剥がす。インクリメンタルゲーム「Peel the Earth」，体験版をSteamで公開",
-   "summary": "LoertingGamesは本日，kohlgamesが開発したPC用ソフト「PeeltheEarth」の体験版をSteamで公開した。最大4人で遊べる本作は，仲間とともに「地球をまるごと剥がす」という途方もない仕事に挑むゲームだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T20:23:38+09:00"
-  },
-  {
    "id": "54155abd276e60bd",
    "url": "https://automaton-media.com/articles/newsjp/20261224-486977/",
    "title": "『Slay the Spire 2』、通常アセンション10で「絶対に勝てないシード」が報告される。何をしても敗北待ったなし、強制“ほぼ無強化”一本道",
@@ -1641,50 +1751,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-24T20:02:48+09:00"
-  },
-  {
-   "id": "f6fe8dd58e8ad90f",
-   "url": "https://www.4gamer.net/games/991/G999103/20261224010/",
-   "title": "わしゃがなTVの最新動画では，レジェンドの安彦良和氏がゲスト出演。新マンガ誌「ON THE CORNER」の新作連載や「ガンダム」について語る",
-   "summary": "本日（2026年12月24日），声優の中村悠一さんと，フリーライターのマフィア梶田さんによるWeb番組「わしゃがなTV」の最新動画が公開された。今回は，ゲストに安彦良和氏を招いて，新マンガ誌「ONTHECORNER」でスタートする新連載について語ってもらう。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T20:00:00+09:00"
-  },
-  {
-   "id": "e4e873ed496c79cc",
-   "url": "https://www.4gamer.net/games/002/G100266/20261224033/",
-   "title": "「PUKEY GODDESS SHOT TRICK」，酒の悪魔「ファム・スール」1/7スケールフィギュアのデコマスを12月26日から開催のPOP UP STOREで展示",
-   "summary": "飲みサバイバルゲーム「PUKEYGODDESSSHOTTRICK」の「ファム・スール」1/7スケールフィギュアが，フリューのホビーブランド「F:NEX」で企画進行中だ。そのデコマスを神奈川・横浜スカイビルで2026年12月26日から開催の「PUKEYGODDESSSHOTTRICK」単独POPUPSTOREで展示する。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T19:48:09+09:00"
-  },
-  {
-   "id": "2ac834155c7db1ba",
-   "url": "https://www.4gamer.net/games/999/G999905/20261224034/",
-   "title": "迷宮を作り，シナリオを達成して得点を競う「ソーサリアン・ザ・ボードゲーム」，2027年1月発売。「ソーサリアン」生誕40周年記念作品",
-   "summary": "日本ファルコムは本日，アクションRPG「ソーサリアン」の生誕40周年を記念した対戦型ボードゲーム「ソーサリアン・ザ・ボードゲーム」を2027年1月に発売すると発表した。迷宮タイルを並べてシナリオの達成を目指し，得点を競う作品で，秘蔵アレンジ曲を収録した音楽CDが付属する。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T19:37:03+09:00"
-  },
-  {
-   "id": "5e67635af6acc556",
-   "url": "https://www.4gamer.net/games/476/G047609/20261224035/",
-   "title": "「プロセカ」，「HAPPY ANNIVERSARY 鏡音リン・鏡音レン 2026」を開催",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T19:37:03+09:00"
   },
   {
    "id": "21b2eb0292daa968",
@@ -1698,17 +1764,6 @@
    "published": "2026-12-24T19:29:29+09:00"
   },
   {
-   "id": "2c597c0ba2d0e3d4",
-   "url": "https://www.4gamer.net/games/070/G107002/20261224032/",
-   "title": "パーティ構築型ローグライク「Vivid World」，Switch2/Switch版を本日発売。宝石になった仲間を集め，オートバトルで冥界のダンジョンに挑む",
-   "summary": "アソビズムは本日，「VividWorld」のSwitch2/Switch版を発売した。本作は，「ビビッドナイト」の続編にあたるパーティ構築型ローグライクで，PC版は2025年11月に発売されている。プレイヤーは，宝石になった仲間を売り買いし，合体させて強化しながら，入るたびに構造が変わるダンジョンに挑む。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T19:28:15+09:00"
-  },
-  {
    "id": "1c5ee9c5364e7700",
    "url": "https://automaton-media.com/articles/newsjp/20261224-486952/",
    "title": "Steam協力マルチ対応“絡まりケーブル”解消ゲーム『Untangle The Internet』来年1月14日配信へ。なんでここまで絡まった、地獄の現場で追求する配線美",
@@ -1718,17 +1773,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-24T19:10:10+09:00"
-  },
-  {
-   "id": "9aa1330b9f2fef72",
-   "url": "https://www.4gamer.net/games/999/G999905/20261224029/",
-   "title": "10代女性の約85％に「推し」がいる。全国の15〜59歳の男女を対象にNTTドコモが「推し活」に関する調査を実施",
-   "summary": "NTTドコモのモバイル社会研究所は本日（2026年12月24日），「推し活」に関する調査結果を公開した。調査によると，15〜59歳の男女のうち，自分の「推し」がいる人は44.8％だった。年代別では10代が75.8％と最も高く，特に10代女性は84.6％に達している。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T18:49:10+09:00"
   },
   {
    "id": "751118e40c5472d2",
@@ -2158,50 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-22T18:00:03+09:00"
-  },
-  {
-   "id": "9372c9d779bd1982",
-   "url": "https://automaton-media.com/articles/newsjp/20261222-486478/",
-   "title": "Epic Games、利用規約の“AI学習禁止”条項に「ダブルスタンダード」との批判殺到。CEOは「深読みしすぎ」と反論",
-   "summary": "Epic Gamesが、2027年1月21日より発効予定の同社のサービス利用規約の改定版を公開。既に存在した“AI学習の禁止”に関する条項が改めて注目され、物議を醸している。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486478-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-22T16:52:19+09:00"
-  },
-  {
-   "id": "cb7e62da6b3f30b0",
-   "url": "https://automaton-media.com/articles/newsjp/20261222-486463/",
-   "title": "ゲーム音楽の名手・古代祐三氏、最新AIで「約18年前の自分の曲」復刻に挑む。本人ですら“再現ほぼ不可能”だった曲が、蘇る",
-   "summary": "「GPT-6.3 Astra」を用いて、すでにファイルが完全な状態で残っていない旧作のサウンドトラックを復元する試みが注目を集めている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486463-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-22T16:02:55+09:00"
-  },
-  {
-   "id": "6b9a7590a5b47be1",
-   "url": "https://automaton-media.com/articles/newsjp/20261222-486464/",
-   "title": "『原神』ピンばあや、約6年越しにまさかのプレイアブル実装か。「歌塵浪市真君」こと萍末（ピンマ）のキャラクター紹介が公開",
-   "summary": "HoYoverseは12月22日、『原神』の最新情報を公開した。公式X（旧Twitter）アカウントなどにて、「萍末（ピンマ）」のキャラクター紹介を公開した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486464-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-22T15:49:14+09:00"
-  },
-  {
-   "id": "11c48a2fff43f0b3",
-   "url": "https://automaton-media.com/articles/newsjp/20261222-486453/",
-   "title": "ゲーム制作ツール「アクションゲームツクール G」大型アプデで、「オンラインマルチ」「物理演算」など解禁。初の“Godot採用”ツクール、進化続く",
-   "summary": "Gotcha Gotcha Gamesは12月22日、ゲーム制作ツール「アクションゲームツクール G」向けに大型アップデートVer.2.2を配信した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486453-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-22T14:56:53+09:00"
   }
  ]
 }
