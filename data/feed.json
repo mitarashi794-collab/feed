@@ -1,8 +1,41 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:38:27+09:00",
+ "generated_at": "2026-12-30T06:16:22+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "2be75cc3ae22b187",
+   "url": "https://automaton-media.com/articles/newsjp/20261229-487790/",
+   "title": "最大4人協力・サル使役サバイバルクラフト『The Survivalists』24時間限定で無料配布中、Epic Gamesストアにて。定価2570円のゲーム",
+   "summary": "Epic Gamesストアにて12月30日、『The Survivalists』の無料配布が開始された。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261229-487790-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-30T01:01:12+09:00"
+  },
+  {
+   "id": "4bb91b9853d117df",
+   "url": "https://www.4gamer.net/games/056/G105650/20261208039/",
+   "title": "「4Gamer歌謡祭 2026」が開幕。アーティスト80組・約470名によるステージと一部出演者からのコメントをお届け",
+   "summary": "年の瀬といえば，歌番組！ というわけで今年も「4Gamer歌謡祭」，開幕です。アイドルもバンドもVTuberも，キャラクターたちのコメントと一緒に全6部でお届け。こたつでみかんを食べながら，のんびり最後までお付き合いください！",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-30T00:00:00+09:00"
+  },
+  {
+   "id": "917ad948581106a3",
+   "url": "https://automaton-media.com/articles/newsjp/20261229-487776/",
+   "title": "『アークナイツ：エンドフィールド』Ver.2.0は1周年にふさわしい“特盛”。新オペレーター「ワルファリン」「ナンチー」登場、戦艦ロドスで行く白亜原の旅では「3つの新エリア」へ。予告特別番組まとめ",
+   "summary": "HypergryphおよびGRYPHLINEは12月29日、運営中の『アークナイツ：エンドフィールド』に向けたバージョン2.0「蒼白の終焉」の詳細を発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261229-487776-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-29T23:18:07+09:00"
+  },
   {
    "id": "3aee9e91021908f0",
    "url": "https://www.4gamer.net/games/521/G052100/20261228033/",
@@ -15,6 +48,28 @@
    "published": "2026-12-29T22:30:00+09:00"
   },
   {
+   "id": "4ff63ec18d3d14f0",
+   "url": "https://automaton-media.com/articles/newsjp/20261229-487759/",
+   "title": "Nintendo Switch『デュアルオーブコレクション』正式発表、来年3月18日発売へ。「日本一ソフトウェア」が黎明期に手がけたRPG2作、令和に甦る",
+   "summary": "メビウスは12月29日、『デュアルオーブコレクション』を2027年3月18日にNintendo Switch向けに発売すると正式に発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261229-487759-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-29T22:12:06+09:00"
+  },
+  {
+   "id": "c7bac4db15ca3ac5",
+   "url": "https://automaton-media.com/articles/newsjp/20261229-487750/",
+   "title": "新たなSteam放置RPG『TBC: Task Bar Chronicle』発表、来年1月12日配信へ。『タスクバーヒーロー』開発元の初パブリッシング作品",
+   "summary": "Nugem Studioは12月29日、Newcore Gamesが手がける放置型RPG『TBC: Task Bar Chronicle』を発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261229-487750-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-29T21:22:05+09:00"
+  },
+  {
    "id": "e7edcb2f83852124",
    "url": "https://www.4gamer.net/games/635/G063504/20261229002/",
    "title": "プロシーンで活躍する格闘ゲーマーに聞く，2026年の振り返りと2027年への抱負。今年は過去最多となる計120人が参加",
@@ -24,6 +79,17 @@
    "source_id": "4gamer",
    "category": "news",
    "published": "2026-12-29T20:00:00+09:00"
+  },
+  {
+   "id": "7b185fd40a1cd99a",
+   "url": "https://automaton-media.com/articles/newsjp/20261229-487733/",
+   "title": "『VRChat』Steam版で過去最高同接「約9万人」を記録。オンラインライブに年越しイベント、“話題作”と共鳴する仮想世界",
+   "summary": "12月26日、『VRChat』Steam版の同時接続プレイヤー数が過去最高となる約9万人を記録した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261229-487733-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-29T17:08:21+09:00"
   },
   {
    "id": "d73020f76f4026b9",
@@ -1731,17 +1797,6 @@
    "published": "2026-12-24T21:00:00+09:00"
   },
   {
-   "id": "492a7213dc5c0c59",
-   "url": "https://www.4gamer.net/games/022/G102284/20261224041/",
-   "title": "「hololive Dreams」，自作譜面で対戦できる新モード「バラエティバトル」を12月25日に実装。26日からは最大100連分の無料ガチャがスタート",
-   "summary": "QualiArtsは2026年12月23日，リズム＆RPG「hololiveDreams」の公式番組で，12月25日に大型アップデートを実施すると発表した。新モード「バラエティバトル」では，ミスの少なさや入力の正確さなどを競う5つのルールで対戦できる。プレイヤーが作成した譜面も使用可能だ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-24T20:50:16+09:00"
-  },
-  {
    "id": "54155abd276e60bd",
    "url": "https://automaton-media.com/articles/newsjp/20261224-486977/",
    "title": "『Slay the Spire 2』、通常アセンション10で「絶対に勝てないシード」が報告される。何をしても敗北待ったなし、強制“ほぼ無強化”一本道",
@@ -2147,61 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-22T20:51:31+09:00"
-  },
-  {
-   "id": "5e4c133775b1520c",
-   "url": "https://automaton-media.com/articles/guide/20261222-486503/",
-   "title": "基本プレイ無料『白銀の城』の意外と知らない便利機能いろいろ紹介。宝箱は近づく必要なし、郵便ポストは漁り得",
-   "summary": "『白銀の城』のフィールド探索を快適にする便利な要素をまとめて紹介していきたい。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486503-002.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-22T20:06:22+09:00"
-  },
-  {
-   "id": "2d3b44f5611c39a2",
-   "url": "https://automaton-media.com/articles/newsjp/20261222-486489/",
-   "title": "『Destiny』元ゲームデザイナーいわく、「熱心なファンの声に応じたゲーム作り」は危険。“プレイをやめた人”は意見を送らないという罠",
-   "summary": "元Bungieで『Destiny 2』のゲームデザイナーを務めたMax Nichols氏は熱心なファンの意見によってゲームデザインを決定することは、非常に危険であると警告している。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486489-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-22T19:42:48+09:00"
-  },
-  {
-   "id": "c40fb2032f3fb43f",
-   "url": "https://automaton-media.com/articles/newsjp/20261222-486496/",
-   "title": "明日サービス再開の『ウマ娘』、「ジュエル最大7000個超」の“詫び配布”決定。これまた豪華",
-   "summary": "12月23日11時ごろにサービス再開予定。ジュエル最大7000個以上などを含むお詫びおよび補てんの内容も明かされている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486496-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-22T18:47:25+09:00"
-  },
-  {
-   "id": "ca6b0f442fe9d2ef",
-   "url": "https://automaton-media.com/articles/reportjp/shinobigami-20261222-486442/",
-   "title": "忍者TRPG「シノビガミ」新ルール「標」は“うちよそ”が捗りそう。忍者と“戦わない相棒”でタッグ、新サプリ「万戦集怪」を一足先に体験してきた",
-   "summary": "忍術バトルRPG「シノビガミ」の追加サプリメント「万戦集怪」の掲載「標（しるべ）」ルールの先行プレイレポ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/shinobigami-20261222-486442-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-22T18:11:28+09:00"
-  },
-  {
-   "id": "0aee0bf87f081c3d",
-   "url": "https://automaton-media.com/articles/newsjp/20261222-486431/",
-   "title": "『シャドウバース ワールズビヨンド』新カードパック「トゥインクル・スノーフェスタ」より、エルフの新カード「アイスハレーション・リリィ」を独占公開。器用な3コストフォロワー、スノーマンたちを従えて環境で活躍できるか",
-   "summary": "本稿では新カードパック「トゥインクル・スノーフェスタ ～不思議で素敵な贈り物～」より、「アイスハレーション・リリィ」の情報をお届けする。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486431-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-22T18:00:03+09:00"
   }
  ]
 }
