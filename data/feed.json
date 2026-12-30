@@ -1,8 +1,52 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T02:43:37+09:00",
+ "generated_at": "2026-12-31T08:42:35+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "bcc54841326b94ff",
+   "url": "https://automaton-media.com/articles/newsjp/20261231-487913/",
+   "title": "ヤドカリソウルライク『Another Crab’s Treasure』が24時間限定で無料配布中、Epic Gamesストアにて。定価3300円の人気ゲーム",
+   "summary": "Epic Gamesストアにて12月31日、『Another Crab's Treasure』の無料配布が開始された。配布期間は1月1日午前1時まで。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261231-487913-He.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-31T01:00:13+09:00"
+  },
+  {
+   "id": "2d1f97ab4dc56330",
+   "url": "https://automaton-media.com/articles/newsjp/20261230-487906/",
+   "title": "中国で“VRAM 96GB”のグラボが発表、「RTX 5090」の3倍という業務用級大容量。メーカーは「現時点でプレイできないゲームはない」と豪語",
+   "summary": "中国のMoore Threadsは12月29日、グラフィックボード「MTT S180」を発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261230-487906-He.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-30T19:54:42+09:00"
+  },
+  {
+   "id": "f9f6efd0ef680b33",
+   "url": "https://automaton-media.com/articles/newsjp/20261230-487896/",
+   "title": "メモリ・SSDの高騰で、PCメーカーが「在庫を抱えまくってる」との報道。物はあるのに“高くて買えない”フェーズに",
+   "summary": "PC本体やパーツの価格が高騰するなか、需要の低迷や事前調達の影響で、メーカーが保有する在庫が膨れ上がっているようだ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261230-487896-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-30T19:02:23+09:00"
+  },
+  {
+   "id": "d0031b412a06444e",
+   "url": "https://automaton-media.com/articles/columnjp/20261230-487809/",
+   "title": "パブリッシャー付いてない、大規模宣伝されてないゲームも良作いっぱい。AUTOMATONが選ぶ、2026年よかった国産小規模開発ゲーム8本",
+   "summary": "本稿では、年末企画第5弾としてAUTOMATONライター陣が「2026年国産&パブリッシャーなしのベストインディーゲーム」をピックアップ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261230-487809-header-1.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-30T18:01:58+09:00"
+  },
   {
    "id": "8ae0187b51e48a1d",
    "url": "https://www.4gamer.net/games/402/G040221/20261225068/",
@@ -24,6 +68,17 @@
    "source_id": "4gamer",
    "category": "news",
    "published": "2026-12-30T17:41:46+09:00"
+  },
+  {
+   "id": "e24655b029a5d680",
+   "url": "https://automaton-media.com/articles/newsjp/20261230-487865/",
+   "title": "チンピラをふっ飛ばして稼ぐゲーム『KUMITE: LAUNCH』発表、来年4月1日配信へ。華麗にボコしてより遠くへ、街破壊しまくり“人間ホームランコンテスト”",
+   "summary": "Esoteric Gamesは12月30日、格闘インクリメンタルゲーム『KUMITE: LAUNCH』を発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261230-487865-header.jpeg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-30T17:10:24+09:00"
   },
   {
    "id": "8fff8436ec55eafc",
@@ -2147,61 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-23T14:08:47+09:00"
-  },
-  {
-   "id": "353de8992c86ef93",
-   "url": "https://automaton-media.com/articles/newsjp/20261223-486607/",
-   "title": "『マイクラ』生みの親Notch氏の無料クラフトゲーム『santasfactory』公開。「AI拒絶」から一転、“バイブコーディング”で新作を出す",
-   "summary": "Notch氏は12月23日、『santasfactory』を発表、無料で公開した。本作はバイブコーディングで手がけられたというクラフトゲームだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261223-486607-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-23T13:40:26+09:00"
-  },
-  {
-   "id": "5464ec25c5e8c0a8",
-   "url": "https://automaton-media.com/articles/reportjp/wuwa-20261223-486593/",
-   "title": "『鳴潮』のキャラの動きはここで生まれる。KURO GAMES自社モーションキャプチャースタジオ潜入記事――熾霞の待機モーション再現から“フローヴァ版「良い旅を」”まで",
-   "summary": "KURO GAMESが自社で有するモーションキャプチャースタジオを見学する機会を得た。モーションキャプチャーを用いた撮影風景や、俳優とエンジニアへのインタビューの内容を本稿でお伝えしたい。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/wuwa-20261223-486593-000.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-23T13:35:04+09:00"
-  },
-  {
-   "id": "4df63e003fdc4334",
-   "url": "https://automaton-media.com/articles/newsjp/20261223-486575/",
-   "title": "今年のSteamは「大ヒットインディーゲーム」が多めとの調査報告。『めっちゃカメレオン』『How to Fish』などわいわいマルチゲームを中心に、ミリオンヒット続々",
-   "summary": "ゲーム市場調査会社GameDiscoverCoの推計では、Steamでの販売本数ランキングで昨年以上にインディーゲームが上位にランクインしている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261223-486575-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-23T12:48:40+09:00"
-  },
-  {
-   "id": "9e9be1ad60326df5",
-   "url": "https://automaton-media.com/articles/newsjp/20261223-486534/",
-   "title": "基本プレイ無料『タスクバー＆ドラゴンズ』、Steamで早期アクセス配信開始。『パズドラ』のガンホーが放つスピンオフ放置ゲーム",
-   "summary": "ガンホー・オンライン・エンターテイメントは12月23日、放置ディフェンスゲーム『タスクバー＆ドラゴンズ』の早期アクセス配信を開始した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261223-486534-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-23T11:57:49+09:00"
-  },
-  {
-   "id": "2034efe9ddc78b7a",
-   "url": "https://automaton-media.com/articles/newsjp/20261223-486565/",
-   "title": "最大4人協力・“野菜にも襲われる“お料理アクション『Hunt Me a Meal』発表。シカや「ニンジンボクサー」が生えるフシギな畑で、命がけ食材調達",
-   "summary": "Abjad Gamesは、『Hunt Me a Meal』を発表した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261223-486565-header-1.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-23T11:11:32+09:00"
   }
  ]
 }
