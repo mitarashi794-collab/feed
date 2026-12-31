@@ -1,8 +1,30 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T15:40:19+09:00",
+ "generated_at": "2027-01-01T00:23:18+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "087808091eeedd3e",
+   "url": "https://www.4gamer.net/games/414/G041434/20261231001/",
+   "title": "「ウマ娘 プリティーダービー」，新ウマ娘「モーリス」（CV：水野 朔）を発表。年明けと同時に育成ウマ娘として実装予定",
+   "summary": "Cygamesは本日（2026年12月31日），スマートフォン向けアプリ「ウマ娘プリティーダービー」の新ウマ娘「モーリス」（CV：水野朔）を発表した。2027年1月1日0：00にスタートするガチャで，早くも育成ウマ娘「★3",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-31T23:15:08+09:00"
+  },
+  {
+   "id": "e7ab4518dc137159",
+   "url": "https://www.4gamer.net/games/520/G052062/20261228030/",
+   "title": "「Fate/EXTRA Record」のオープニング映像を公開。主題歌はsaecoさんの「月翳」。コラボアニメ第1話も",
+   "summary": "アニプレックスは本日，「Fate/EXTRARecord」のオープニング映像を公開した。主題歌はsaecoさんによる「月翳」で，照井順政氏が作詞・作曲・編曲を担当した。また，岸波白野が藤丸立香に本作の情報を教える，全3話構成のコラボアニメの第1話も公開された。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-31T22:35:00+09:00"
+  },
   {
    "id": "a02257a13255d15a",
    "url": "https://www.4gamer.net/games/040/G004099/20261227004/",
@@ -1806,28 +1828,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-25T12:45:04+09:00"
-  },
-  {
-   "id": "f3e8fbf8cad6204c",
-   "url": "https://www.4gamer.net/games/067/G106793/20261225011/",
-   "title": "ゴミ屋敷を片付け，閉店したラーメン屋の厨房を磨く。清掃シム「Japanese Cleaning Simulator」，発売日が2027年1月12日に決定",
-   "summary": "RAYBISGAMESは本日，SLOWDAYWORKSが開発中のPCゲーム「JapaneseCleaningSimulator」の発売日が2027年1月12日に決定したと発表した。本作は，ゴミ屋敷や閉店したラーメン屋，旅館の貸切風呂を，汚れに合った道具と洗剤できれいにしていく清掃シミュレーションゲームだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T12:30:19+09:00"
-  },
-  {
-   "id": "0dee68fff5b2b1f6",
-   "url": "https://www.4gamer.net/games/070/G107012/20261225006/",
-   "title": "だんじりを絶妙なバランスで乗りこなすアクションゲーム「だんじり野郎」，Steamで配信開始。リリース記念セールで40％オフ",
-   "summary": "euphonicは本日，PC用ソフト「だんじり野郎」の配信をSteamで開始した。本作は，日本の祭り文化「だんじり」を題材にしたアクションゲームだ。空中からの着地，急勾配の坂道，コーナーでのドリフト。息をのむ瞬間が次々と訪れる。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T12:27:41+09:00"
   },
   {
    "id": "9527e3e8a0f9e945",
