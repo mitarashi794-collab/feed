@@ -1,8 +1,129 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T08:42:35+09:00",
+ "generated_at": "2026-12-31T15:40:19+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "a02257a13255d15a",
+   "url": "https://www.4gamer.net/games/040/G004099/20261227004/",
+   "title": "4Gamerの1年を振り返る，Annual 4Gamer 2026。ポケモンと犬を抑えて，ムズカシイ横文字博士になれるゲームデバイスの用語解説が第1位！",
+   "summary": "2026年の4Gamerを締めくくるのは，この1年間によく読まれた記事をランキング形式で振り返る恒例企画「Annual4Gamer」でございます。1年間にわたって東奔西走して載せまくった記事数は実に1万5613本！1位に輝いたのは，新デバイスの購入にあたって現れる呪文の数々を解説したあの記事でした！",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-31T15:00:00+09:00"
+  },
+  {
+   "id": "9fb8e0b0dfe4dc61",
+   "url": "https://www.4gamer.net/games/476/G047609/20261225069/",
+   "title": "「プロセカ」，イベント「新春！すまいる大作戦☆」を開催。「[2027新春]ブルームフェスティバルガチャ」も実施",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-31T15:00:00+09:00"
+  },
+  {
+   "id": "2ab97988adb70f6b",
+   "url": "https://automaton-media.com/articles/special-column/trickcal-20261231-487928/",
+   "title": "『トリッカル』は2027年も「セラピー」でいられるのか？ シーズン2開幕＆新使徒「ラン」登場で、もちほっぺに隠された歴史がついに明らかに",
+   "summary": "本稿では、年末年始アップデートの目玉となるメインストーリー・シーズン2と新使徒「ラン」を中心に、これからの『トリッカル』の行く末について考えたい。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/trickcal-20261231-487928-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-31T14:36:53+09:00"
+  },
+  {
+   "id": "6e56b6496de59a87",
+   "url": "https://www.4gamer.net/games/758/G075860/20261224025/",
+   "title": "さようなら2026年。サービス終了を告げたタイトルにもお別れを",
+   "summary": "スマートフォン向けを中心に運営型ゲームの終了が相次いだ2026年。一方Steamでは，年間の新作数が初めて3万本を超え，小規模チームのインディーゲームが大きなヒットを記録した。遊びの場が移り変わる一年に，サービスを終えたタイトルを振り返り，その記録を残しておきたい。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-31T13:00:00+09:00"
+  },
+  {
+   "id": "4239af3f3421318c",
+   "url": "https://www.4gamer.net/games/648/G064898/20261225002/",
+   "title": "「ダレカレ」「Finding Polka」「シュレディンガーズ・コール」「Öoo」。2026年，海外のアワードで評価された日本のインディーゲームを振り返る",
+   "summary": "サンフランシスコで，サンパウロで，ケルンで。2026年は，海外のゲームイベントやアワードを追うなかで，日本の小規模な開発チームが手がけた作品への関心の高まりを感じる1年だった。なかでも印象に残った作品と，その魅力を紹介したい。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-31T12:00:00+09:00"
+  },
+  {
+   "id": "e95c64ec08fee098",
+   "url": "https://www.4gamer.net/games/095/G009575/20261230003/",
+   "title": "【ミートたけし】みんな俺のことが好きだった2026年",
+   "summary": "ミートたけしこと川村竜さんによる連載，「ミートたけしの『世界の平和が俺を守る！』」。第37回では，「50万再生はバズとは言わない」と豪語するショート動画の魔術師・ちゃあさんとの動画制作の舞台裏をお届けします。誰の動画でもバズらせてみせるというちゃあさん。果たして，ミートたけしさんをバズらせることはできたのでしょうか。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-31T12:00:00+09:00"
+  },
+  {
+   "id": "c504b54453816f60",
+   "url": "https://www.4gamer.net/games/979/G097904/20261209009/",
+   "title": "ステージの舞台裏に触れ，彼らの素顔を垣間見る。「スタートゥユー（StarToU）」の新アイドルグループ「PH:X（PHtoX／ファイトゥエックス）」の5人を紹介。CBT参加者も募集中",
+   "summary": "Elementaが開発中の没入型共感3Dアイドルゲーム「スタートゥユー（StarToU）」に，新グループ「PH:X（フィックス）」が登場した。本稿では，5人のプロフィールやグループのコンセプトを紹介するほか，現在参加者を募集中のCBT情報もお届けする。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-31T11:30:00+09:00"
+  },
+  {
+   "id": "cc98445b2e5e6878",
+   "url": "https://www.4gamer.net/games/040/G004083/20261230001/",
+   "title": "男色ディーノのゲイムヒヒョー ゼロ：第922回「どれだけ楽しい時間を増やせるか」",
+   "summary": "2026年最後の「男色ディーノのゲイムヒヒョーゼロ」は，来年50歳を迎えるディーノ選手が，人生における時間の使い方について語ります。プロレスや愛犬ハクに費やす時間が増え，ゲイムをプレイする時間はずいぶん減ったそうですが，そんな今だからこそ思うことがあるようです。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-31T11:00:00+09:00"
+  },
+  {
+   "id": "8c5c6a8583255897",
+   "url": "https://automaton-media.com/articles/newsjp/the-seven-deadly-sins-origin-20261231-487864/",
+   "title": "基本プレイ無料『七つの大罪：Origin』大型アプデがめちゃくちゃデカい。ついに「殲滅状態（アサルトモード）」メリオダス実装、初の“SSRピックアップキャラ選択チケット”配布で新規・復帰勢も嬉しい、Ver.3.0情報まとめ",
+   "summary": "『七つの大罪：Origin』Ver.3.0大型アップデート「New Year's Festival」では多種多様な新要素が実装された。本稿でその内容を紹介しよう。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261230-487864-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-31T10:01:04+09:00"
+  },
+  {
+   "id": "3e0c96c75ca6f88c",
+   "url": "https://automaton-media.com/articles/newsjp/psplus-20261231-487922/",
+   "title": "PS5/PS4向け「PS Plusフリープレイ」1月はなんと協力マルチ『ゴースト・オブ・ヨウテイ Legends／冥人奇譚』など配布へ。豪華4本立て",
+   "summary": "ソニー・インタラクティブエンタテインメントは12月31日、PlayStation Plus加入者向けの2027年1月のフリープレイ提供コンテンツ情報を公開した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/psplus-20261231-487922-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2026-12-31T09:34:42+09:00"
+  },
+  {
+   "id": "5ac340d7fc23cabb",
+   "url": "https://www.4gamer.net/games/266/G026651/20261228006/",
+   "title": "スマホゲームのセルラン分析（2026年12月17日〜12月23日）。今週の1位は「FGO」。2026年の年間グローバル収益ランキングも紹介",
+   "summary": "世界有数のスマホゲーム大国である日本において，現在最も売れているタイトルをはじめ，さまざまなデータを毎週お届けする本連載。今週の国内収益ランキング1位は「Fate/GrandOrder」となった。今回は，2026年の年間グローバル収益ランキングも紹介しよう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2026-12-31T09:00:00+09:00"
+  },
   {
    "id": "bcc54841326b94ff",
    "url": "https://automaton-media.com/articles/newsjp/20261231-487913/",
@@ -1709,28 +1830,6 @@
    "published": "2026-12-25T12:27:41+09:00"
   },
   {
-   "id": "dd3afece49b539e5",
-   "url": "https://www.4gamer.net/games/476/G047609/20261224031/",
-   "title": "「プロセカ」，youまん氏の書き下ろし楽曲提供や年末年始キャンペーン情報など新情報を公開",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T12:23:36+09:00"
-  },
-  {
-   "id": "5afe7e9e6110120f",
-   "url": "https://www.4gamer.net/games/040/G004020/20261225009/",
-   "title": "「planetarian」シリーズの「ほしのゆめみ」がボーカロイド化決定。2027年春に発売予定",
-   "summary": "ビジュアルアーツのゲームブランド「Key」は本日（2026年12月25日），「planetarian」シリーズに登場する「ほしのゆめみ」のボーカロイド化が決定したことを発表した。2027年春の発売を予定しており，VOCALOID7に対応する。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T12:15:22+09:00"
-  },
-  {
    "id": "9527e3e8a0f9e945",
    "url": "https://automaton-media.com/articles/newsjp/snkco-20261225-486817/",
    "title": "SNKオールスターRPG『SNKクロスオーバー』は、コンテンツ何でもありで“もはやカオス”。京もテリーも舞もアテナも、1チームに詰め込んで戦闘・探索・デート",
@@ -1740,28 +1839,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-25T12:11:21+09:00"
-  },
-  {
-   "id": "31cfa3dad161363a",
-   "url": "https://www.4gamer.net/games/515/G051559/20261225008/",
-   "title": "「クロノ・トリガー」や「スーパーマリオRPG」に影響を受け，往年の名作を現代風にアレンジしたターン制RPG「Sea of Stars: Sunset Edition」，Epic Games Storeで無料配布中",
-   "summary": "EpicGamesは，PCゲーム配信プラットフォームEpicGamesStoreにて，「SeaofStars:SunsetEdition」の無料配布を実施している。期間は2026年12月26日1：00まで。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T12:03:47+09:00"
-  },
-  {
-   "id": "1a19caff4dfa8307",
-   "url": "https://www.4gamer.net/games/070/G107014/20261225007/",
-   "title": "ゼウスやアテナなど50体以上の英霊を育成する学園放置RPG「神契学園」，G123で本日正式サービス開始",
-   "summary": "CTWは本日，ブラウザゲーム「神契学園」の正式サービスをG123で開始した。ゼウスやアテナ，イシュタルなど，世界各地の神話に登場する神々の名を持つ50体以上の英霊を集めて育成する学園放置RPGだ。バトルで獲得したアイテムを使い，女神との交流を楽しむ要素も用意されている。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T12:02:51+09:00"
   },
   {
    "id": "d98a733b6d1c556f",
@@ -1784,50 +1861,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-25T12:00:01+09:00"
-  },
-  {
-   "id": "a62b66c186debd07",
-   "url": "https://www.4gamer.net/games/061/G106184/20261221048/",
-   "title": "KOFからサムスピ，そしてメタルスラッグまで。SNKキャラが総登場するスマホ向けRPG「SNKクロスオーバー」本日サービス開始【PR】",
-   "summary": "SNKの人気キャラクターたちが総登場するスマホ向け新作RPG「SNKクロスオーバー」の正式サービスが本日（2026年12月25日），スタートした。「ザ・キング・オブ・ファイターズ」や「餓狼伝説」「サムライスピリッツ」といった往年のSNKキャラたちが一堂に会する本作の魅力を，バトルシステムを中心に紹介していこう。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T12:00:00+09:00"
-  },
-  {
-   "id": "a8f0fe3e1ae7e3db",
-   "url": "https://www.4gamer.net/games/458/G045823/20261215014/",
-   "title": "プロ選手による指導で，「ぷよぷよ」の世界が広がる。コーチングイベントを推進する理由をセガに聞く【PR】",
-   "summary": "セガは，オンラインイベント「ぷよぷよブートキャンプ」を，2026年12月25日と26日に開催する。ここでは，プロ選手から直接アドバイスを受けられる「コーチング」と，プロ選手と対戦できる「プロチャレンジ」を実施予定だ。セガがコーチングに力を入れる理由を，細山田水紀氏と五十嵐勝氏に聞いた。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T12:00:00+09:00"
-  },
-  {
-   "id": "eed5efd1f5248499",
-   "url": "https://www.4gamer.net/games/045/G104527/20261221018/",
-   "title": "キツネやカラスたちが13番目の干支を目指す！「13Z -十三座戦記-」は何度倒れても挑みたくなる，爽快なローグライクアクションだ【PR】",
-   "summary": "MixedRealmsが開発する「13Z-十三座戦記-」が，2027年1月14日にリリースされる。本作は，動物の精霊たちが十二支の守護者に挑んで13番目の干支の座を目指すローグライクアクションだ。本稿では現在配信中のPS5向け体験版をプレイして，スピーディーなバトルと毎回変わるビルドの楽しさを紹介しよう。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T12:00:00+09:00"
-  },
-  {
-   "id": "a075c225001e610a",
-   "url": "https://www.4gamer.net/games/018/G001877/20261215024/",
-   "title": "20年以上続くMMORPG「RED STONE」，戦闘システムを根幹から見直しへ。キャラクターバランスとPvPの調整に，新コンテンツの投下も【PR】",
-   "summary": "PCMMORPG「REDSTONE」でキャラクターを育てていると，レベルや装備だけでなく，職業やスキルの特性まで考え込むようになる。狩りに適した装備を探す過程も，ギルド戦や攻城戦に備えて育成する過程も，この作品の楽しみ方だ。キャラクターバランスとPvPを立て直すための\"土台づくり\"。2027年の開発方針を読み解きます。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T12:00:00+09:00"
   },
   {
    "id": "b7d01665e78695a0",
@@ -2169,39 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-23T15:32:23+09:00"
-  },
-  {
-   "id": "236f37ad5ac76970",
-   "url": "https://automaton-media.com/articles/newsjp/20261223-486641/",
-   "title": "ぶっ壊れ麻雀ローグライク『黄泉に落ちても麻雀』、まさかのオンライン対戦実装へ。フレンド相手にイカサマ合戦、Mod対応で“オリジナル麻雀”も楽しめる",
-   "summary": "Boxed Lighting Gamesは12月22日、『黄泉に落ちても麻雀』向けに第4弾大型無料アップデートを配信すると発表した。同アップデートではオンライン対戦などの追加を予定しており、来年の春節頃までに配信される見込みだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261223-486641-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-23T15:12:25+09:00"
-  },
-  {
-   "id": "dab31fc885e14e18",
-   "url": "https://automaton-media.com/articles/newsjp/20261223-486633/",
-   "title": "来月サービス終了のMMORPG『New World』、非公式存続プロジェクトが「権利元の要請」受け中止に。それでも今度は“完全新作”として再始動",
-   "summary": "Amazon Gamesが運営するMMORPG『New World: Aeternum』のサービス終了発表を受け、非公式の存続プロジェクトが登場していた。しかし、権利元からの要請を受けてプロジェクトが終了することになった。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261223-486633-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-23T14:34:30+09:00"
-  },
-  {
-   "id": "4a0f243e1b92cb68",
-   "url": "https://automaton-media.com/articles/reportjp/taskbar-dragons-20261223-486614/",
-   "title": "『タスクバー＆ドラゴンズ』先行プレイ感想。PCの画面端で『パズドラ』のモンスターたちが奮闘、放っておけるのについ構いたくなる",
-   "summary": "設定次第ではPCのタスクバーに収まるほどの小さな画面で、おなじみのモンスターたちが勝手にダンジョンを攻略してくれる。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/taskbar-dragons-20261223-486614-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-23T14:08:47+09:00"
   }
  ]
 }
