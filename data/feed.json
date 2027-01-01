@@ -1,13 +1,134 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T11:48:48+09:00",
+ "generated_at": "2027-01-01T20:17:59+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "be1480b904539b4b",
+   "url": "https://www.4gamer.net/games/521/G052100/20261225063/",
+   "title": "「NGS ver.2」，ニューイヤーキャンペーンを開催",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2027-01-01T17:00:00+09:00"
+  },
+  {
+   "id": "6a1781e5a50f9535",
+   "url": "https://www.4gamer.net/games/842/G084212/20261225041/",
+   "title": "「ソニックランブル パーティ」，アニメ「ソニックプライム」イベントを開催",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2027-01-01T17:00:00+09:00"
+  },
+  {
+   "id": "207737285f5a262e",
+   "url": "https://www.4gamer.net/games/202/G020261/20261225052/",
+   "title": "「ぷよぷよ!!クエスト」，イベント「はつらつの初春！おめでたいハント」を開催",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2027-01-01T16:00:00+09:00"
+  },
+  {
+   "id": "2478c0673ba2eeb4",
+   "url": "https://www.4gamer.net/games/070/G107084/20270101005/",
+   "title": "PC＆スマホ向け「五等分の花嫁 クインテットメモリアル」が2027年にリリース予定。中野家の五つ子との日々をオリジナルストーリーで描く",
+   "summary": "enishは本日（2027年1月1日），アニメ「五等分の花嫁」を題材とした完全新作ゲーム「五等分の花嫁クインテットメモリアル」の制作決定を発表した。対応機種はPCとスマートフォンで，2027年にリリースされる予定だ。中野家の五つ子と過ごす日々が，ゲームオリジナルのストーリーで描かれる。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2027-01-01T14:24:34+09:00"
+  },
+  {
+   "id": "754207cedaec4e6f",
+   "url": "https://automaton-media.com/articles/newsjp/20270101-488077/",
+   "title": "Steamではここ最近「1日平均160本」も新作ゲームが出ていた。過半数がAI使用を開示、激変の3か月",
+   "summary": "SteamDBを見ると、10月～12月にかけて1日あたり平均約160本ものゲームが発売されていたことが確認できる。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2027/01/20270101-488077-header2.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2027-01-01T13:55:32+09:00"
+  },
+  {
+   "id": "417810be11a9de0b",
+   "url": "https://www.4gamer.net/games/042/G104241/20270101004/",
+   "title": "かつて「ハローマック」の店舗があった場所がゲーム内スポットに。「雨のちハレ女」で「おもちゃのハローマック」とのコラボがスタート",
+   "summary": "ゲームフリークは本日（2027年1月1日），スマートフォン向けアプリ「雨のちハレ女」で，玩具専門店「おもちゃのハローマック」とのコラボイベント「雨のちハローマック」を開始した。かつて店舗があった場所にゲーム内のスポットが出現するほか，店から逃げ出したおもちゃを追う全7話のストーリーを楽しめる。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2027-01-01T13:48:02+09:00"
+  },
+  {
+   "id": "7e124d82fa2b5f20",
+   "url": "https://www.4gamer.net/games/991/G999101/20261228008/",
+   "title": "で，それ何MB？ ロゼッタストーンからPS5まで，石に刻んでSSDに泣く「ストレージ」の歴史",
+   "summary": "石に刻み，竹を束ね，紙に書き，穴を開け，テープに録り，円盤に焼いた。人類はいつの時代も「置き場所が足りない」と言い続けてきた。その変遷をたどってみよう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2027-01-01T13:00:00+09:00"
+  },
+  {
+   "id": "a69ac79d1deddb53",
+   "url": "https://www.4gamer.net/games/025/G102515/20261225028/",
+   "title": "食べようお寿司，遊ぼうお寿司！ あけましておめでとうな今こそお届けしたい，世界各地で続々と握られている“おすしのゲーム”特集",
+   "summary": "おすしを握る，食べる，走らせる，戦わせる。ここ何年かで，とくにインディーゲーム界隈でちょっとした盛り上がりを見せているおすしのゲーム。あけましておめでたいこの機会に，世界各地で握られた個性豊かな10本を紹介しよう。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2027-01-01T12:00:00+09:00"
+  },
+  {
+   "id": "dd9bed0efaf7e8f2",
+   "url": "https://www.4gamer.net/games/991/G999111/20270101003/",
+   "title": "「ぶいすぽっ！フェス 2027」が10月9日から11日にかけて開催へ。会場はGMOアリーナさいたま",
+   "summary": "Bravegroupは本日（2027年1月1日），VTuberグループ「ぶいすぽっ！」のイベント「ぶいすぽっ！フェス2027」を，10月9日から11日にかけてGMOアリーナさいたまで開催すると発表した。グループ初の全国キャラバンでは，7月に北海道，8月に福岡，9月に名古屋で参加無料のイベントが予定されている。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2027-01-01T11:52:23+09:00"
+  },
+  {
+   "id": "98e5a71b0dddcdee",
+   "url": "https://automaton-media.com/articles/newsjp/20270101-488069/",
+   "title": "『フォールアウト4』の「幻の没エンディング」が今になって再現される。もっとやばい地球で目覚める“二度寝エンド”",
+   "summary": "『フォールアウト4（Fallout 4）』にて“幻のバッドエンド”を再現したという動画が注目を集めている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2027/01/20270101-488069-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2027-01-01T11:23:10+09:00"
+  },
   {
    "id": "2e36868ea744e5d5",
    "url": "https://www.4gamer.net/games/038/G003821/20261216052/",
    "title": "Steamフェスやインディーイベントのスケジュールを今から押さえよう！ 2027年上半期ゲームイベントカレンダー",
    "summary": "2027年1月から6月までに予定されているSteamのフェスや国内のゲームイベントなどを，時系列でまとめて紹介する。Steamの各フェスには，参加してくれたらうれしいタイトルも勝手にピックアップしてみたので，上半期の予定を立てるお供にどうぞ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2027-01-01T10:00:00+09:00"
+  },
+  {
+   "id": "5057fee5b5f5bac8",
+   "url": "https://www.4gamer.net/games/223/G022384/20261225059/",
+   "title": "「チェンクロ」，晴れ着姿の「ミゼリア」が登場する新年記念フェスを開催",
+   "summary": "",
    "thumbnail": "",
    "source": "4Gamer.net",
    "source_id": "4gamer",
@@ -26,15 +147,15 @@
    "published": "2027-01-01T10:00:00+09:00"
   },
   {
-   "id": "5057fee5b5f5bac8",
-   "url": "https://www.4gamer.net/games/223/G022384/20261225059/",
-   "title": "「チェンクロ」，晴れ着姿の「ミゼリア」が登場する新年記念フェスを開催",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
+   "id": "caf045c3bdd9d852",
+   "url": "https://automaton-media.com/articles/newsjp/20270101-488062/",
+   "title": "PS5のSIEなどソニーグループ5社が「アメリカ政府」を訴える。任天堂に続き、トランプ関税の“全額返還”を求めて",
+   "summary": "ソニーグループの5社が現地時間2026年12月28日、米国政府を相手取る訴訟を提起していたことが明らかになった。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2027/01/20270101-488062-header2.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
    "category": "news",
-   "published": "2027-01-01T10:00:00+09:00"
+   "published": "2027-01-01T09:46:31+09:00"
   },
   {
    "id": "80795ee93783bba5",
@@ -1731,94 +1852,6 @@
    "published": "2026-12-25T18:41:51+09:00"
   },
   {
-   "id": "ae7f89a0521af4c6",
-   "url": "https://www.4gamer.net/games/693/G069335/20261225039/",
-   "title": "「P5X」，Ver.5.1アップデートで「P3R」のエリザベスが登場",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T18:29:03+09:00"
-  },
-  {
-   "id": "7c67bb28e3d581ee",
-   "url": "https://www.4gamer.net/games/991/G999110/20261225035/",
-   "title": "「WePlay Expo JAPAN 2027」，「インディー出展」のエントリー受付を開始",
-   "summary": "WePlayExpoJAPAN実行委員会は，2027年4月2日から4日まで幕張メッセで開催するゲームとカルチャーの祭典「WePlayExpoJAPAN2027」について，「インディー出展」のエントリー受付を開始した。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T18:25:18+09:00"
-  },
-  {
-   "id": "251906978ab70431",
-   "url": "https://www.4gamer.net/games/999/G999902/20261225037/",
-   "title": "Switch2用ゲームパッドやPC用レバーレスコントローラが入ったホリの福袋3種類の予約受付を開始。各150セット限定",
-   "summary": "2026年12月25日，ホリは，同社製のゲーム周辺機器を詰め合わせた「HORIの福袋2027」の予約受付を，直販サイト「ホリストア」で開始した。ラインナップは全3種類で，それぞれ150セット限定となる。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T18:22:40+09:00"
-  },
-  {
-   "id": "ef5f46a837c30322",
-   "url": "https://www.4gamer.net/games/521/G052100/20261225036/",
-   "title": "「NGS ver.2」，クリスマスの特別実況生放送を本日20：00に配信",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T18:21:47+09:00"
-  },
-  {
-   "id": "376e95e02a6e1a93",
-   "url": "https://www.4gamer.net/games/991/G999101/20261221029/",
-   "title": "ゲームはないのにPVできた。AIビジュアル制作エンジン「TapNow」で冒険者ギルドを作ったら，猛烈にゲームが作りたくなった【PR】",
-   "summary": "AIビジュアルコンテンツ制作エンジン「TapNow」は，多彩なクリエイティブ機能が詰まった生成AIサービスだ。画像・動画の生成はもちろん，3Dワールドも声だけで構築できる。今回は，脳内にあった“冒険者ギルド”を再現し，PVを作ってみた。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T18:00:00+09:00"
-  },
-  {
-   "id": "a843f3f6839e2854",
-   "url": "https://www.4gamer.net/games/002/G100241/20261225015/",
-   "title": "「ワロタ、俺の家のとなり魔王城www」，2027年11月頃の製品版発売に向けたロードマップを公開。第2章やクリエイトモードの追加も",
-   "summary": "ワンオアエイトは本日，早期アクセス中の「ワロタ、俺の家のとなり魔王城www」について，2027年11月頃の製品版発売に向けたロードマップを公開した。5月頃に第2章とほかのプレイヤーの村を訪問できる機能，7月頃にクリエイトモードや服の制作機能を追加する予定だ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T18:00:00+09:00"
-  },
-  {
-   "id": "1f3f9e2baf607854",
-   "url": "https://www.4gamer.net/games/061/G106184/20261225034/",
-   "title": "スマホ向けRPG「SNKクロスオーバー」，本日サービス開始。草薙京，テリー・ボガード，ナコルルら歴代キャラ50人以上からチームを編成",
-   "summary": "INDEXGは本日，スマートフォンアプリ「SNKクロスオーバー」の正式サービスを開始した。本作は，「THEKINGOFFIGHTERS」「餓狼伝説」「サムライスピリッツ」など，SNKの歴代作品から50人以上のキャラクターが集まるRPGだ。異なる作品のキャラクターでチームを組める。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T17:58:01+09:00"
-  },
-  {
-   "id": "f6429c94f7dbdea9",
-   "url": "https://www.4gamer.net/games/070/G107040/20261225029/",
-   "title": "際限なく増殖する少女と，彼女を殺すために送り込まれた兵器の物語。大量殲滅ローグライトFPS「NECROFESTMASSACRE」，2027年1月5日に発売予定",
-   "summary": "Crush-vAdinは，PC向けローグライトFPS「NECROFESTMASSACRE」を2027年1月5日に発売すると発表した。四脚の殺害兵器「炎腔の巫女」を操り，際限なく増殖する少女「蛆姫リリィ」を1万体撃破する。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T17:53:59+09:00"
-  },
-  {
    "id": "6e03d3f1485f713e",
    "url": "https://automaton-media.com/articles/newsjp/20261225-487172/",
    "title": "『パズドラ』の放置ゲーム『タスクバー＆ドラゴンズ』来年3月に「Steamコミュニティマーケット」対応へ。売れるし買える、みんなやりたかったやつ",
@@ -2169,39 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-24T12:46:40+09:00"
-  },
-  {
-   "id": "dc11d9ebc896648e",
-   "url": "https://automaton-media.com/articles/newsjp/20261224-486844/",
-   "title": "セガサターンの“盤面傾け”落ちものパズル『モンスタースライダー』が約30年ぶりに復活、Steamで配信開始。「ソースコードが見つかったから」始まった復刻、勢い余って新要素いっぱい",
-   "summary": "ダットジャパンは12月24日、『モンスタースライダーRE』を発売した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261224-486844-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-24T12:21:19+09:00"
-  },
-  {
-   "id": "028bd5b83819caca",
-   "url": "https://automaton-media.com/articles/newsjp/brotato-20261224-486833/",
-   "title": "「マルウェア入りMod」相次ぐSteamワークショップ、人気ポテトローグライク『Brotato』も被害に。新規投稿を一時凍結、 今後のModは“審査制”に移行",
-   "summary": "Evil Empireは12月23日、『Brotato』について、Steamワークショップが一時的に停止されていると発表した。いわゆる“マルウェア入りMod”の増加によるもので、今後は審査制を採るようだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/brotato-20261224-486833-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-24T10:53:01+09:00"
-  },
-  {
-   "id": "9eff12de659d7fba",
-   "url": "https://automaton-media.com/articles/newsjp/20261224-486805/",
-   "title": "現代兵器戦略シム『大戦略SSB2』は来年も毎月アプデ、1月に新マップ2つ登場。“ゲリラ戦”がカギの「エチオピア」シナリオマップ、極寒の「北極海周辺」フリーマップ実装へ",
-   "summary": "システムソフト・ベータは12月24日、戦略シム『大戦略SSB2』向けのアップデートを2027年1月28日に配信することを発表した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261224-486805-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-24T08:00:06+09:00"
   }
  ]
 }
