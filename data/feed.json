@@ -1,8 +1,41 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T06:54:30+09:00",
+ "generated_at": "2027-01-01T11:48:48+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "2e36868ea744e5d5",
+   "url": "https://www.4gamer.net/games/038/G003821/20261216052/",
+   "title": "Steamフェスやインディーイベントのスケジュールを今から押さえよう！ 2027年上半期ゲームイベントカレンダー",
+   "summary": "2027年1月から6月までに予定されているSteamのフェスや国内のゲームイベントなどを，時系列でまとめて紹介する。Steamの各フェスには，参加してくれたらうれしいタイトルも勝手にピックアップしてみたので，上半期の予定を立てるお供にどうぞ。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2027-01-01T10:00:00+09:00"
+  },
+  {
+   "id": "0c7b9213f6032152",
+   "url": "https://www.4gamer.net/games/393/G039361/20261225066/",
+   "title": "「D2メガテン」，新★5悪魔「女魔 アグラト」と「女魔 エイシェト」が登場",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2027-01-01T10:00:00+09:00"
+  },
+  {
+   "id": "5057fee5b5f5bac8",
+   "url": "https://www.4gamer.net/games/223/G022384/20261225059/",
+   "title": "「チェンクロ」，晴れ着姿の「ミゼリア」が登場する新年記念フェスを開催",
+   "summary": "",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2027-01-01T10:00:00+09:00"
+  },
   {
    "id": "80795ee93783bba5",
    "url": "https://www.4gamer.net/games/019/G101928/20270101002/",
@@ -1839,39 +1872,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-25T15:28:34+09:00"
-  },
-  {
-   "id": "93e6a2f4486737a2",
-   "url": "https://www.4gamer.net/games/070/G107029/20261225022/",
-   "title": "VTuberの鮫升コモリさんが主演するノベルゲーム「青春コモリウタ」，2027年春に発売。名前を呼んでもらえる特別仕様のパッケージ版も",
-   "summary": "サイバーステップは本日，VTuberの鮫升コモリさんが主演するASMR付きノベルゲーム「青春コモリウタ -みずちま海中診療所 ユメ色処方箋-」を2027年春に発売すると発表した。ゲーム内で自分の名前を呼んでもらえる特別仕様のパッケージ版も用意される。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T14:37:26+09:00"
-  },
-  {
-   "id": "f6c57d760aa212f3",
-   "url": "https://www.4gamer.net/games/070/G107026/20261225018/",
-   "title": "デスクトップでペンギンたちの島暮らしを眺める放置ゲーム「Penguin's Little Island」，Steamストアページを公開中",
-   "summary": "デベロッパのAyumiFujino氏は，日本語対応のPCゲーム「Penguin'sLittleIsland」のSteamストアページを公開している。本作は，ペンギンたちの暮らす小さな島を眺める放置ゲームだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T14:10:03+09:00"
-  },
-  {
-   "id": "b81babad3b5b646a",
-   "url": "https://www.4gamer.net/games/060/G106037/20261225010/",
-   "title": "人類を救うか，消耗品として扱うか。創世の女神となって信者の人生に介入する女性向けADV「Absence of The Divine」，Steamストアページを公開",
-   "summary": "ChongqingQuexiGameTechnologyは2026年12月24日，女性向け恋愛ADV「AbsenceofTheDivine」のSteamストアページを公開した。創世の女神となり，信者の祈りに耳を傾け，一人ひとりの運命に介入できる作品だ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T13:45:36+09:00"
   },
   {
    "id": "c508fd792a8efd8b",
