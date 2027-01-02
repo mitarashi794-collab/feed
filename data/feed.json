@@ -1,8 +1,85 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-02T10:14:54+09:00",
+ "generated_at": "2027-01-02T16:51:21+09:00",
  "errors": [],
  "items": [
+  {
+   "id": "d6c18c43b48bd60b",
+   "url": "https://automaton-media.com/articles/newsjp/20270102-488165/",
+   "title": "『白銀の城』次なるストーリー展開を示唆する隠しイベントが発見される。“眠り姫”モチーフと噂される少女の、謎の行動",
+   "summary": "『白銀の城』にて、メインストーリー第一章のクリア後に、次章の展開を予感させる隠しイベントが用意されているようだ。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2027/01/20270102-488165-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2027-01-02T14:41:37+09:00"
+  },
+  {
+   "id": "8e79b36d95e7cdd0",
+   "url": "https://www.4gamer.net/games/794/G079439/20270102001/",
+   "title": "「VRChat」，年越しイベントで同時接続が20万人を突破。過去最高の記録に",
+   "summary": "VRChatは本日（2027年1月2日），同社が運営する「VRChat」の同時接続者数が年越しイベントで過去最高の20万人以上に達したと公式Blueskyで発表した。前年の年越しと比べて約5万人の増加となる。ログインなどに一時的な障害が発生したが，すでに復旧している。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2027-01-02T13:19:37+09:00"
+  },
+  {
+   "id": "bc48dcd284be8461",
+   "url": "https://automaton-media.com/articles/newsjp/20270102-488158/",
+   "title": "『パズドラ』放置ゲーム『タスクバー＆ドラゴンズ』継続的に“1万人”に遊ばれ、年末年始のSteamで存在感示す。山本Pは「TOP10入り」目指す宣言",
+   "summary": "ガンホーが早期アクセス配信中の『タスクバー＆ドラゴンズ』が、年末年始にかけて多くのプレイヤーで賑わっている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2027/01/20270102-488158-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2027-01-02T12:38:04+09:00"
+  },
+  {
+   "id": "6e553b7ee75618f5",
+   "url": "https://www.4gamer.net/games/945/G094545/20261228017/",
+   "title": "「ファイアーエムブレム 万紫千紅」の感想。私はたぶん，このゲームがけっこう嫌いだが，かなり大好きだ",
+   "summary": "Switch2「ファイアーエムブレム万紫千紅」の感想を語る。1週間で100時間遊んだゲームは人生初かもしれない。クリアは約3週間で計218時間。なお，本稿は“クリアした人にだけ”向けるので，未クリア者はよせ行くなバッカニア。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2027-01-02T12:00:00+09:00"
+  },
+  {
+   "id": "b777563dea01c98e",
+   "url": "https://automaton-media.com/articles/newsjp/20270102-488139/",
+   "title": "今回のSteamウィンターセールでは『バルダーズ・ゲート 3』『エルデンリング』が売上トップ2との調査報告。リリースから3年以上経っても売れまくり",
+   "summary": "Alinea Analyticsは独自の分析に基づき、「Steam ウィンターセール 2026」開催期間中の1週間に、特に売上が好調だったゲームを発表した。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2027/01/20270102-488139-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2027-01-02T11:12:03+09:00"
+  },
+  {
+   "id": "1e330f7371afde81",
+   "url": "https://www.4gamer.net/games/758/G075801/20261224040/",
+   "title": "「グランド・セフト・オートVI」が描く「もうひとつの現実」。現実味を増したオープンワールドは，なぜ賛否を呼ぶのか",
+   "summary": "2026年，最大の注目作といえば「グランド・セフト・オートVI」だろう。名実ともにオープンワールドの歴史的到達点として称賛されている一方，プレイヤーの反応は一様ではない。オープンワールドゲームが辿り着いた最先端について考察してみたい。",
+   "thumbnail": "",
+   "source": "4Gamer.net",
+   "source_id": "4gamer",
+   "category": "news",
+   "published": "2027-01-02T11:00:00+09:00"
+  },
+  {
+   "id": "15384555d569b626",
+   "url": "https://automaton-media.com/articles/newsjp/spla-20260102-488132/",
+   "title": "『スプラトゥーン』公式アカウントが投稿した動画に「4」という数字があると話題に。続編の匂わせか、集団幻覚か",
+   "summary": "任天堂は1月1日、スプラトゥーン公式アカウントに新年を祝う動画を投稿した。その動画に「4」の数字が含まれているのではとプレイヤーの間で騒ぎが巻き起こっている。",
+   "thumbnail": "https://automaton-media.com/wp-content/uploads/2027/01/spla-20260102-488132-header.jpg",
+   "source": "AUTOMATON",
+   "source_id": "automaton",
+   "category": "news",
+   "published": "2027-01-02T10:14:49+09:00"
+  },
   {
    "id": "b1129a7c6dc7b119",
    "url": "https://www.4gamer.net/games/005/G000546/20270101006/",
@@ -1830,28 +1907,6 @@
    "published": "2026-12-25T19:28:52+09:00"
   },
   {
-   "id": "c383ffc4eee496a2",
-   "url": "https://www.4gamer.net/games/905/G090534/20261225049/",
-   "title": "実写群像劇ADV「シブヤスクランブルストーリーズ」，クラウドファンディングの支援額が開始7日目に1000万円突破。累計1億4000万円を超え，国内の完全新作ゲーム開発で最高記録を更新",
-   "summary": "イシイジロウ氏は本日，実写群像劇ADV「シブヤスクランブルストーリーズ」のクラウドファンディングで，支援額が募集開始から7日目に1000万円を突破したと発表した。過去3回分を含む累計支援額は1億4000万円を超えた。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T19:28:29+09:00"
-  },
-  {
-   "id": "2a0f46c13a404ef9",
-   "url": "https://www.4gamer.net/games/223/G022384/20261225048/",
-   "title": "「チェンクロ」，メインストーリー「ミレニアムの未来 III」を追加",
-   "summary": "",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T19:01:38+09:00"
-  },
-  {
    "id": "8d179fc154b3cc21",
    "url": "https://automaton-media.com/articles/newsjp/20261225-487183/",
    "title": "文化庁など主催、Steamの国産インディーゲームイベント「JAPAN INDIE GAME 祭」来年3月に開催へ。参加費無料",
@@ -1872,17 +1927,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-25T18:47:42+09:00"
-  },
-  {
-   "id": "835d864df757f495",
-   "url": "https://www.4gamer.net/games/070/G107045/20261225043/",
-   "title": "心霊系配信者として都市伝説「ワタヌキさん」の真相を確かめる。一人称視点の3Dホラーゲーム「怖録」，早期アクセスを開始",
-   "summary": "アイロリ・エンタテインメントは本日，PC用ソフト「怖録」の早期アクセスを開始した。本作は，心霊系配信者として都市伝説「ワタヌキさん」の真相を確かめる一人称視点の3Dホラーゲームだ。",
-   "thumbnail": "",
-   "source": "4Gamer.net",
-   "source_id": "4gamer",
-   "category": "news",
-   "published": "2026-12-25T18:42:30+09:00"
   },
   {
    "id": "6e03d3f1485f713e",
@@ -2158,50 +2202,6 @@
    "source_id": "automaton",
    "category": "news",
    "published": "2026-12-24T16:40:45+09:00"
-  },
-  {
-   "id": "73eb6224897c6aaf",
-   "url": "https://automaton-media.com/articles/newsjp/20261224-486881/",
-   "title": "今年Steamでリリースされた新作ゲーム3万5000本のうち、“10本に1本”がインクリメンタルの模様。「数を増やすゲーム」の数も増えまくる",
-   "summary": "2026年にSteamでリリースされたゲームは3万5000本超のうち、10本に1本はインクリメンタルゲームだ。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261224-486881-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-24T16:16:33+09:00"
-  },
-  {
-   "id": "7ee4f8aa50d46afe",
-   "url": "https://automaton-media.com/articles/newsjp/20261224-486898/",
-   "title": "『ウィザードリィVI 禁断の魔筆』Steam移植版、“選べる冒険モード”など新要素お披露目。味わいそのまま、ちゃんと現代仕様に",
-   "summary": "ドリコムは12月24日、2027年の発売を予定している『ウィザードリィVI 禁断の魔筆』のPC（Steam）向け復刻版の続報を公開した。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261224-486898-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-24T15:37:35+09:00"
-  },
-  {
-   "id": "40c9ec83c90d0c32",
-   "url": "https://automaton-media.com/articles/newsjp/20261224-486889/",
-   "title": "『GTA6』、パッケージ版が早くもプレミア化の兆し。“コード使用済み”ですら3000円で売られる",
-   "summary": "『グランド・セフト・オートVI（GTA6）』のPS5パッケージ版が、フリマサイトにて早くも通常価格よりも高額で出品されていることが話題となっている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261224-486889-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-24T14:34:29+09:00"
-  },
-  {
-   "id": "d61e99b9347f59a5",
-   "url": "https://automaton-media.com/articles/newsjp/20261224-486873/",
-   "title": "NVIDIAグラボの“SSD酷使”不具合、今度は「NVIDIA アプリ」で発生中とのユーザー報告。知らぬ間に消耗してるかも",
-   "summary": "「NVIDIA Overlay」を起動するたびに、SSDに大量のデータが書き込まれる不具合が生じている可能性があると、ユーザーから報告されている。",
-   "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261224-486873-header.jpg",
-   "source": "AUTOMATON",
-   "source_id": "automaton",
-   "category": "news",
-   "published": "2026-12-24T13:41:51+09:00"
   }
  ]
 }
